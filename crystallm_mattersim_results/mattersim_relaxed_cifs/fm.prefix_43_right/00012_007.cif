@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.07084271
+_cell_length_b   12.07082501
+_cell_length_c   9.31425649
+_cell_angle_alpha   90.00029235
+_cell_angle_beta   89.99982999
+_cell_angle_gamma   120.00011446
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1175.31118370
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53048409  0.46948416  0.32125252  1.0
+  Cs  Cs1  1  0.06099676  0.53048249  0.82125131  1.0
+  Cs  Cs2  1  0.93899857  0.46948359  0.32125080  1.0
+  Cs  Cs3  1  0.46951512  0.93899697  0.82125139  1.0
+  Cs  Cs4  1  0.53048023  0.06099376  0.32125241  1.0
+  Cs  Cs5  1  0.46948669  0.53048203  0.82125305  1.0
+  Cs  Cs6  1  0.86657440  0.73314816  0.01090176  1.0
+  Cs  Cs7  1  0.13341563  0.86656746  0.51090766  1.0
+  Cs  Cs8  1  0.86657345  0.13341403  0.01090838  1.0
+  Cs  Cs9  1  0.73315196  0.86657004  0.51089652  1.0
+  Cs  Cs10  1  0.13341856  0.26683670  0.51090318  1.0
+  Cs  Cs11  1  0.26684054  0.13341207  0.01089712  1.0
+  Al  Al12  1  0.66666424  0.33332856  0.71636983  1.0
+  Al  Al13  1  0.33333098  0.66666186  0.21636985  1.0
+  Te  Te14  1  0.78900323  0.57800641  0.62026399  1.0
+  Te  Te15  1  0.21099239  0.78900013  0.12026240  1.0
+  Te  Te16  1  0.78899908  0.21098451  0.62027047  1.0
+  Te  Te17  1  0.57801200  0.78899797  0.12027364  1.0
+  Te  Te18  1  0.21099009  0.42197998  0.12028023  1.0
+  Te  Te19  1  0.42198097  0.21098714  0.62028165  1.0
+  Te  Te20  1  0.66666569  0.33332787  0.01083016  1.0
+  Te  Te21  1  0.33332886  0.66666121  0.51083016  1.0
+  Br  Br22  1  -0.00000505  -0.00000357  0.76982079  1.0
+  Br  Br23  1  0.00000153  -0.00000353  0.26982077  1.0

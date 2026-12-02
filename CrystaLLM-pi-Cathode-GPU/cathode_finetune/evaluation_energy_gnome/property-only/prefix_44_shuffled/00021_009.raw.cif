@@ -1,0 +1,47 @@
+
+data_Na1Y1Mo4Se8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Na 0.9300 1.8000 1.1600
+ Y 1.2200 1.8000 1.0400
+ Mo 2.1600 1.4500 0.7750
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 6.4345
+_cell_length_b 6.9042
+_cell_length_c 7.5598
+_cell_angle_alpha 88.5803
+_cell_angle_beta 89.1752
+_cell_angle_gamma 89.6480
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural NaY(MoSe2)4
+_chemical_formula_sum 'Na1 Y1 Mo4 Se8'
+_cell_volume 336.3769
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Na Na0 1 0.0000 0.5000 0.0000 1.0
+ Y Y1 1 0.0000 0.0000 0.5000 1.0
+ Mo Mo2 2 0.3784 0.0413 0.1724 1.0
+ Mo Mo3 2 0.3817 0.5420 0.3277 1.0
+ Se Se4 2 0.1914 0.7961 0.7880 1.0
+ Se Se5 2 0.1928 0.3004 0.7023 1.0
+ Se Se6 2 0.3042 0.8328 0.2817 1.0
+ Se Se7 2 0.3106 0.3285 0.2003 1.0
+

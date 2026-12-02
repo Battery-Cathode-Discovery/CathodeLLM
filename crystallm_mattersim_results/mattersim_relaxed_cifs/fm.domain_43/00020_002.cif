@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_CaTb5DyIrBr12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.24244063
+_cell_length_b   9.23427320
+_cell_length_c   9.22704584
+_cell_angle_alpha   106.67101071
+_cell_angle_beta   107.08147488
+_cell_angle_gamma   106.81319702
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaTb5DyIrBr12
+_chemical_formula_sum   'Ca1 Tb5 Dy1 Ir1 Br12'
+_cell_volume   658.40594281
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.49984012  0.49992462  0.49960929  1.0
+  Tb  Tb1  1  0.02704219  0.31011509  0.10016789  1.0
+  Tb  Tb2  1  0.10128291  0.02634051  0.31171303  1.0
+  Tb  Tb3  1  0.31268470  0.10087552  0.02856820  1.0
+  Tb  Tb4  1  0.68846522  0.89905221  0.97116852  1.0
+  Tb  Tb5  1  0.90010257  0.97407325  0.68826200  1.0
+  Dy  Dy6  1  0.97345859  0.68896531  0.89971003  1.0
+  Ir  Ir7  1  0.00048913  0.99916153  0.99963182  1.0
+  Br  Br8  1  0.07306954  0.68463774  0.22476807  1.0
+  Br  Br9  1  0.15545451  0.37732483  0.45600810  1.0
+  Br  Br10  1  0.22669863  0.07305335  0.68662705  1.0
+  Br  Br11  1  0.31268837  0.77355343  0.92708769  1.0
+  Br  Br12  1  0.37764456  0.45487120  0.15383668  1.0
+  Br  Br13  1  0.45657701  0.15500494  0.38056046  1.0
+  Br  Br14  1  0.54538660  0.84567610  0.61934355  1.0
+  Br  Br15  1  0.62439927  0.54538984  0.84628127  1.0
+  Br  Br16  1  0.68574470  0.22472939  0.07217218  1.0
+  Br  Br17  1  0.77542436  0.92763323  0.31368167  1.0
+  Br  Br18  1  0.84595248  0.62193307  0.54587039  1.0
+  Br  Br19  1  0.92699453  0.31628484  0.77403209  1.0

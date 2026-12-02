@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ba2NaTl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.62326671
+_cell_length_b   7.22619738
+_cell_length_c   6.69505468
+_cell_angle_alpha   89.99999407
+_cell_angle_beta   89.58005593
+_cell_angle_gamma   89.99999656
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2NaTl6
+_chemical_formula_sum   'Ba4 Na2 Tl12'
+_cell_volume   610.69454557
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.16324903  0.50000000  0.81705046  1.0
+  Ba  Ba1  1  0.66324904  0.00000002  0.81705047  1.0
+  Ba  Ba2  1  0.83675097  0.50000000  0.18294955  1.0
+  Ba  Ba3  1  0.33675097  0.00000001  0.18294953  1.0
+  Na  Na4  1  -0.00000001  0.00000001  0.00000002  1.0
+  Na  Na5  1  0.50000000  0.49999999  -0.00000002  1.0
+  Tl  Tl6  1  0.09279155  0.72949440  0.32490755  1.0
+  Tl  Tl7  1  0.59279156  0.77050560  0.32490753  1.0
+  Tl  Tl8  1  0.90720845  0.27050558  0.67509246  1.0
+  Tl  Tl9  1  0.90720845  0.72949442  0.67509247  1.0
+  Tl  Tl10  1  0.09279155  0.27050560  0.32490752  1.0
+  Tl  Tl11  1  0.40720844  0.77050559  0.67509244  1.0
+  Tl  Tl12  1  0.40720843  0.22949439  0.67509248  1.0
+  Tl  Tl13  1  0.59279156  0.22949440  0.32490756  1.0
+  Tl  Tl14  1  0.18297151  -0.00000001  0.67673112  1.0
+  Tl  Tl15  1  0.68297150  0.50000000  0.67673110  1.0
+  Tl  Tl16  1  0.81702850  0.00000002  0.32326886  1.0
+  Tl  Tl17  1  0.31702849  0.50000001  0.32326890  1.0

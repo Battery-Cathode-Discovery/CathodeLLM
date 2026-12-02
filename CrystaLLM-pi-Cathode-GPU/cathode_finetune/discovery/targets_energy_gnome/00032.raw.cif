@@ -1,0 +1,50 @@
+
+data_K16Li8Tb4As16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ K 0.8200 2.2000 1.5200
+ Li 0.9800 1.4500 0.9000
+ Tb 1.1000 1.7500 0.9815
+ As 2.1800 1.1500 0.6600
+
+_symmetry_space_group_name_H-M Cc
+_cell_length_a 10.0908
+_cell_length_b 16.8997
+_cell_length_c 7.5246
+_cell_angle_alpha 90.0000
+_cell_angle_beta 92.7962
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 9
+_chemical_formula_structural K4Li2TbAs4
+_chemical_formula_sum 'K16 Li8 Tb4 As16'
+_cell_volume 1284.8534
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ K K0 4 0.0049 0.0371 0.2233 1.0
+ K K1 4 0.1845 0.4283 0.9994 1.0
+ K K2 4 0.2943 0.0691 0.9981 1.0
+ K K3 4 0.4942 0.2005 0.3894 1.0
+ Li Li4 4 0.1860 0.1693 0.5868 1.0
+ Li Li5 4 0.3206 0.3305 0.5662 1.0
+ Tb Tb6 4 0.4998 0.1636 0.8405 1.0
+ As As7 4 0.0119 0.1656 0.9100 1.0
+ As As8 4 0.1977 0.2357 0.2402 1.0
+ As As9 4 0.3020 0.2646 0.7648 1.0
+ As As10 4 0.4934 0.0162 0.7204 1.0
+

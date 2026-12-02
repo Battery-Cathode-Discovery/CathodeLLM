@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CaPr(Al2Rh)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.18147045
+_cell_length_b   4.25662194
+_cell_length_c   10.48201939
+_cell_angle_alpha   90.00000312
+_cell_angle_beta   90.00000364
+_cell_angle_gamma   90.00000013
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaPr(Al2Rh)2
+_chemical_formula_sum   'Ca2 Pr2 Al8 Rh4'
+_cell_volume   320.42280310
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.00000000  -0.00000000  0.43946910  1.0
+  Ca  Ca1  1  -0.00000001  0.49999999  0.93946911  1.0
+  Pr  Pr2  1  0.49999999  -0.00000000  0.55884961  1.0
+  Pr  Pr3  1  0.49999999  0.50000000  0.05884961  1.0
+  Al  Al4  1  0.19215252  -0.00000000  0.16080495  1.0
+  Al  Al5  1  0.19215253  0.49999999  0.66080494  1.0
+  Al  Al6  1  0.80784749  0.00000001  0.16080493  1.0
+  Al  Al7  1  0.80784746  0.50000002  0.66080492  1.0
+  Al  Al8  1  0.30261856  0.00000000  0.84025687  1.0
+  Al  Al9  1  0.30261854  0.50000000  0.34025689  1.0
+  Al  Al10  1  0.69738146  -0.00000001  0.84025689  1.0
+  Al  Al11  1  0.69738146  0.50000000  0.34025691  1.0
+  Rh  Rh12  1  0.00000001  0.00000001  0.71539787  1.0
+  Rh  Rh13  1  -0.00000000  0.49999999  0.21539788  1.0
+  Rh  Rh14  1  0.50000001  -0.00000000  0.28445978  1.0
+  Rh  Rh15  1  0.50000001  0.50000000  0.78445977  1.0

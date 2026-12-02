@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_YHoMgMoO12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.98364706
+_cell_length_b   6.44952571
+_cell_length_c   8.91022065
+_cell_angle_alpha   71.42191885
+_cell_angle_beta   114.74854183
+_cell_angle_gamma   93.91272879
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YHoMgMoO12
+_chemical_formula_sum   'Y1 Ho1 Mg1 Mo1 O12'
+_cell_volume   295.15678577
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.04707304  0.89481187  0.79574640  1.0
+  Ho  Ho1  1  0.41484145  0.35728840  0.73733703  1.0
+  Mg  Mg2  1  1.11252590  0.27479277  1.00020319  1.0
+  Mo  Mo3  1  0.34535256  0.94902626  0.47512890  1.0
+  O  O4  1  0.26607016  0.56711862  -0.01915525  1.0
+  O  O5  1  0.26848494  0.13083542  0.90110915  1.0
+  O  O6  1  0.24352249  0.08233145  0.59205400  1.0
+  O  O7  1  0.24889657  0.67613919  0.50321000  1.0
+  O  O8  1  0.24841563  0.60753872  0.80433871  1.0
+  O  O9  1  0.21724712  1.10270235  0.25004025  1.0
+  O  O10  1  0.77330294  0.17868016  0.78668754  1.0
+  O  O11  1  0.70425837  0.35536318  0.63275818  1.0
+  O  O12  1  0.78117850  0.43151669  0.94682094  1.0
+  O  O13  1  0.67392055  0.92676493  0.55720792  1.0
+  O  O14  1  0.82420903  0.77412118  -0.02424752  1.0
+  O  O15  1  0.80740073  0.56276880  1.05496056  1.0

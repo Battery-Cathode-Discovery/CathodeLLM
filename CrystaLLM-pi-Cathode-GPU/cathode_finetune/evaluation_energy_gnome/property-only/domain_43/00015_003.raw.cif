@@ -1,0 +1,46 @@
+
+data_Cs2Rb2Si2Te4Se2
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Si 1.9000 1.1000 0.5400
+ Te 2.1000 1.4000 1.2933
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 7.6030
+_cell_length_b 8.2281
+_cell_length_c 9.4233
+_cell_angle_alpha 74.6476
+_cell_angle_beta 68.7449
+_cell_angle_gamma 63.5172
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural CsRbSiTe2Se
+_chemical_formula_sum 'Cs2 Rb2 Si2 Te4 Se2'
+_cell_volume 484.1386
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.4220 0.3038 0.8452 1.0
+ Rb Rb1 2 0.1743 0.9544 0.6879 1.0
+ Si Si2 2 0.1181 0.4493 0.3385 1.0
+ Te Te3 2 0.0866 0.7171 0.0924 1.0
+ Te Te4 2 0.2826 0.1326 0.2747 1.0
+ Se Se5 2 0.2478 0.5181 0.5123 1.0
+

@@ -1,0 +1,45 @@
+
+data_Dy12Tm4Al4Bi4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Dy 1.2200 1.7500 1.1310
+ Tm 1.2500 1.7500 1.0950
+ Al 1.6100 1.2500 0.6750
+ Bi 2.0200 1.6000 1.0350
+
+_symmetry_space_group_name_H-M Ama2
+_cell_length_a 6.4298
+_cell_length_b 8.6009
+_cell_length_c 10.4151
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 40
+_chemical_formula_structural Dy3TmAlBi
+_chemical_formula_sum 'Dy12 Tm4 Al4 Bi4'
+_cell_volume 576.7374
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Dy Dy0 4 0.2500 0.2206 0.5067 1.0
+ Dy Dy1 4 0.2500 0.3778 0.1879 1.0
+ Dy Dy2 4 0.2500 0.3909 0.8038 1.0
+ Tm Tm3 4 0.0000 0.0000 0.9904 1.0
+ Al Al4 4 0.2500 0.2012 0.0002 1.0
+ Bi Bi5 4 0.2500 0.1972 0.7988 1.0
+

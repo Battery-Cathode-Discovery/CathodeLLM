@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_MgFe2PtO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.15810000
+_cell_length_b   5.18900000
+_cell_length_c   5.43160000
+_cell_angle_alpha   62.28130000
+_cell_angle_beta   89.83730000
+_cell_angle_gamma   61.19070000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgFe2PtO6
+_chemical_formula_sum   'Mg1 Fe2 Pt1 O6'
+_cell_volume   108.07960433
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.18800000  0.62120000  0.57090000  1.0
+  Fe  Fe1  1  0.48300000  0.03590000  0.43130000  1.0
+  Fe  Fe2  1  0.98190000  0.02880000  0.94770000  1.0
+  Pt  Pt3  1  0.67870000  0.63220000  0.03320000  1.0
+  O  O4  1  0.07660000  0.12500000  0.24740000  1.0
+  O  O5  1  0.28740000  0.12340000  0.74970000  1.0
+  O  O6  1  0.40640000  0.53040000  0.25080000  1.0
+  O  O7  1  0.56910000  0.53770000  0.75620000  1.0
+  O  O8  1  0.77530000  0.84770000  0.24850000  1.0
+  O  O9  1  0.89710000  0.85110000  0.76060000  1.0

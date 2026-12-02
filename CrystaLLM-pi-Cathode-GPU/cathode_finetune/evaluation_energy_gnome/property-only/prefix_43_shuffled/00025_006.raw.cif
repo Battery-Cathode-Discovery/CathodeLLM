@@ -1,0 +1,44 @@
+
+data_La2Pr4Al4Cu8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ La 1.1000 1.9500 1.1720
+ Pr 1.1300 1.8500 1.0600
+ Al 1.6100 1.2500 0.6750
+ Cu 1.9000 1.3500 0.8200
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 10.2438
+_cell_length_b 4.3141
+_cell_length_c 8.5182
+_cell_angle_alpha 90.0000
+_cell_angle_beta 98.8399
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural LaPr2(AlCu2)2
+_chemical_formula_sum 'La2 Pr4 Al4 Cu8'
+_cell_volume 373.9725
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ La La0 2 0.0000 0.0000 0.0000 1.0
+ Pr Pr1 4 0.1240 0.5000 0.3817 1.0
+ Al Al2 4 0.1783 0.5000 0.7834 1.0
+ Cu Cu3 4 0.0831 0.0000 0.6380 1.0
+ Cu Cu4 4 0.2365 0.5000 0.0834 1.0
+

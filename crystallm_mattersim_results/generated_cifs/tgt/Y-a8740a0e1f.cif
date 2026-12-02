@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Y8ReOsI8
+_symmetry_space_group_name_H-M   C2
+_cell_length_a   16.41150025
+_cell_length_b   16.03091643
+_cell_length_c   6.18751703
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.03517028
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   5
+_chemical_formula_structural   Y8ReOsI8
+_chemical_formula_sum   'Y16 Re2 Os2 I16'
+_cell_volume   1627.88214314
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, y, -z'
+  3  'x+1/2, y+1/2, z'
+  4  '-x+1/2, y+1/2, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  4  0.05692550  0.85874950  0.75162600  1.0
+  Y  Y1  4  0.05692950  0.14122450  0.25028100  1.0
+  Y  Y2  4  0.13621750  0.94158550  0.24957600  1.0
+  Y  Y3  4  0.13625050  0.05842550  0.75085500  1.0
+  Re  Re4  2  0.00000000  0.00008500  0.00000000  1.0
+  Os  Os5  2  0.00000000  0.99991900  0.50000000  1.0
+  I  I6  4  0.10171850  0.25341150  0.74100100  1.0
+  I  I7  4  0.10175500  0.74658000  0.24147000  1.0
+  I  I8  4  0.24648200  0.89556100  0.74465300  1.0
+  I  I9  4  0.24649450  0.10446050  0.24495600  1.0

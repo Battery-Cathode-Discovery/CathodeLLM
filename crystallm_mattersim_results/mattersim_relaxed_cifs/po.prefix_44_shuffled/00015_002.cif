@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CsRbSiTe2Se
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.52779158
+_cell_length_b   8.43452956
+_cell_length_c   9.30711668
+_cell_angle_alpha   76.64069132
+_cell_angle_beta   69.14972313
+_cell_angle_gamma   67.13937230
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsRbSiTe2Se
+_chemical_formula_sum   'Cs2 Rb2 Si2 Te4 Se2'
+_cell_volume   505.90217973
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.80559742  0.07456801  0.31419130  1.0
+  Cs  Cs1  1  0.19440175  0.92543230  0.68580859  1.0
+  Rb  Rb2  1  0.57845037  0.69227871  0.14445822  1.0
+  Rb  Rb3  1  0.42154936  0.30772144  0.85554211  1.0
+  Si  Si4  1  0.89028371  0.54978652  0.66865093  1.0
+  Si  Si5  1  0.10971752  0.45021474  0.33134843  1.0
+  Te  Te6  1  0.88704261  0.33093258  0.89980646  1.0
+  Te  Te7  1  0.11295675  0.66906852  0.10019189  1.0
+  Te  Te8  1  0.70606915  0.85470760  0.73006731  1.0
+  Te  Te9  1  0.29392923  0.14529208  0.26993321  1.0
+  Se  Se10  1  0.77941850  0.48148672  0.49186841  1.0
+  Se  Se11  1  0.22058367  0.51851077  0.50813313  1.0

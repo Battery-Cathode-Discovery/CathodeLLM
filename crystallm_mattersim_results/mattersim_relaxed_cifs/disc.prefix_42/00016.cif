@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CsRbHfTe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.30598380
+_cell_length_b   7.68743546
+_cell_length_c   8.72496753
+_cell_angle_alpha   90.00001411
+_cell_angle_beta   108.53028827
+_cell_angle_gamma   89.99998137
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsRbHfTe3
+_chemical_formula_sum   'Cs2 Rb2 Hf2 Te6'
+_cell_volume   528.22150882
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.16504457  0.25000002  0.49218328  1.0
+  Cs  Cs1  1  0.83495544  0.74999998  0.50781669  1.0
+  Rb  Rb2  1  0.51172150  0.74999999  0.81279021  1.0
+  Rb  Rb3  1  0.48827852  0.25000002  0.18720978  1.0
+  Hf  Hf4  1  0.07789992  0.75000003  0.08582061  1.0
+  Hf  Hf5  1  0.92210012  0.24999997  0.91417937  1.0
+  Te  Te6  1  0.16177443  0.99887849  0.87772466  1.0
+  Te  Te7  1  0.83822553  0.00112153  0.12227538  1.0
+  Te  Te8  1  0.83822561  0.49887845  0.12227543  1.0
+  Te  Te9  1  0.16177441  0.50112148  0.87772458  1.0
+  Te  Te10  1  0.33073324  0.75000004  0.36999321  1.0
+  Te  Te11  1  0.66926673  0.24999999  0.63000681  1.0

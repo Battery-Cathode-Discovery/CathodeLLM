@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_CaYV4O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.33691313
+_cell_length_b   7.27190848
+_cell_length_c   5.68316809
+_cell_angle_alpha   90.00000210
+_cell_angle_beta   85.37232172
+_cell_angle_gamma   89.99997762
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaYV4O12
+_chemical_formula_sum   'Ca1 Y1 V4 O12'
+_cell_volume   219.84213605
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  -0.03076150  0.49999994  0.07773244  1.0
+  Y  Y1  1  0.49653070  -0.00000008  0.39792880  1.0
+  V  V2  1  0.45817957  0.75699241  0.94754525  1.0
+  V  V3  1  0.45817982  0.24300682  0.94754528  1.0
+  V  V4  1  0.96687035  0.74111490  0.52631435  1.0
+  V  V5  1  0.96687010  0.25888487  0.52631425  1.0
+  O  O6  1  0.24195409  0.78900049  0.19895504  1.0
+  O  O7  1  0.24195399  0.21099982  0.19895500  1.0
+  O  O8  1  0.31059913  0.79958302  0.69262305  1.0
+  O  O9  1  0.31059913  0.20041699  0.69262307  1.0
+  O  O10  1  0.73468185  0.72078465  0.33037752  1.0
+  O  O11  1  0.73468170  0.27921551  0.33037746  1.0
+  O  O12  1  0.80555233  0.70605826  0.80717151  1.0
+  O  O13  1  0.80555220  0.29394199  0.80717140  1.0
+  O  O14  1  0.08615510  0.50000000  0.48204105  1.0
+  O  O15  1  0.42648639  0.50000013  0.97085781  1.0
+  O  O16  1  0.58694399  0.00000016  -0.00241950  1.0
+  O  O17  1  0.94007113  0.00000010  0.51928627  1.0

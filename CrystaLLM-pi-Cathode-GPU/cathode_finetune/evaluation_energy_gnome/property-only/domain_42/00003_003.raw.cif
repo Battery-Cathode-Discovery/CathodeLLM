@@ -1,0 +1,50 @@
+
+data_Cs4Pr2Sm2V4N12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Pr 1.1300 1.8500 1.0600
+ Sm 1.1700 1.8500 1.2290
+ V 1.6300 1.3500 0.7775
+ N 3.0400 0.6500 0.6300
+
+_symmetry_space_group_name_H-M Cm
+_cell_length_a 10.9905
+_cell_length_b 6.1981
+_cell_length_c 7.8481
+_cell_angle_alpha 90.0000
+_cell_angle_beta 122.7579
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 8
+_chemical_formula_structural Cs2PrSm(VN3)2
+_chemical_formula_sum 'Cs4 Pr2 Sm2 V4 N12'
+_cell_volume 450.7913
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.0731 0.0000 0.8179 1.0
+ Cs Cs1 2 0.4333 0.5000 0.1764 1.0
+ Pr Pr2 2 0.2923 0.0000 0.3385 1.0
+ Sm Sm3 2 0.1970 0.5000 0.6262 1.0
+ V V4 2 0.0010 0.5000 0.0166 1.0
+ V V5 2 0.4962 0.0000 0.5186 1.0
+ N N6 4 0.0809 0.2699 0.1520 1.0
+ N N7 4 0.4180 0.2316 0.8043 1.0
+ N N8 2 0.2069 0.0000 0.5629 1.0
+ N N9 2 0.2909 0.5000 0.4352 1.0
+

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_NaFe4NiP2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.52936425
+_cell_length_b   3.49003957
+_cell_length_c   18.45417266
+_cell_angle_alpha   90.00000155
+_cell_angle_beta   89.99999790
+_cell_angle_gamma   89.99999751
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaFe4NiP2
+_chemical_formula_sum   'Na2 Fe8 Ni2 P4'
+_cell_volume   227.31150243
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  -0.00000003  -0.00000002  0.97632715  1.0
+  Na  Na1  1  -0.00000006  0.49999998  0.47632716  1.0
+  Fe  Fe2  1  -0.00000002  -0.00000001  0.31586626  1.0
+  Fe  Fe3  1  0.00000000  0.50000000  0.81586625  1.0
+  Fe  Fe4  1  0.00000001  0.00000000  0.71603690  1.0
+  Fe  Fe5  1  0.00000001  0.50000000  0.21603693  1.0
+  Fe  Fe6  1  0.50000001  0.00000000  0.21604276  1.0
+  Fe  Fe7  1  0.50000002  0.50000001  0.71604278  1.0
+  Fe  Fe8  1  0.50000000  -0.00000001  0.81544655  1.0
+  Fe  Fe9  1  0.49999999  0.50000001  0.31544656  1.0
+  Ni  Ni10  1  0.49999999  0.00000000  0.61181574  1.0
+  Ni  Ni11  1  0.50000004  0.50000004  0.11181575  1.0
+  P  P12  1  0.00000002  0.00000001  0.12863706  1.0
+  P  P13  1  0.00000002  0.50000000  0.62863705  1.0
+  P  P14  1  0.49999997  -0.00000002  0.39382757  1.0
+  P  P15  1  0.50000001  0.49999999  0.89382755  1.0

@@ -1,0 +1,54 @@
+
+data_Rb8Zr4Al2S16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Zr 1.3300 1.5500 0.8600
+ Al 1.6100 1.2500 0.6750
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 10.1132
+_cell_length_b 10.2033
+_cell_length_c 10.6467
+_cell_angle_alpha 105.4632
+_cell_angle_beta 102.2931
+_cell_angle_gamma 104.0413
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Rb4Zr2AlS8
+_chemical_formula_sum 'Rb8 Zr4 Al2 S16'
+_cell_volume 980.3021
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 2 0.0514 0.4142 0.7450 1.0
+ Rb Rb1 2 0.2372 0.0007 0.5270 1.0
+ Rb Rb2 2 0.3523 0.3157 0.3725 1.0
+ Rb Rb3 2 0.3549 0.3162 0.8745 1.0
+ Zr Zr4 2 0.1089 0.8698 0.8848 1.0
+ Zr Zr5 2 0.3465 0.7289 0.2666 1.0
+ Al Al6 2 0.2187 0.6798 0.6619 1.0
+ S S7 2 0.0071 0.7865 0.6828 1.0
+ S S8 2 0.0703 0.1736 0.9762 1.0
+ S S9 2 0.0935 0.5995 0.4151 1.0
+ S S10 2 0.2358 0.7015 0.0542 1.0
+ S S11 2 0.2614 0.9299 0.2557 1.0
+ S S12 2 0.3144 0.5865 0.7814 1.0
+ S S13 2 0.4016 0.9782 0.8608 1.0
+ S S14 2 0.4116 0.3649 0.6668 1.0
+

@@ -1,0 +1,52 @@
+
+data_Cs24Rb16Nb4Al4As24
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Nb 1.6000 1.4500 0.8200
+ Al 1.6100 1.2500 0.6750
+ As 2.1800 1.1500 0.6600
+
+_symmetry_space_group_name_H-M C222_1
+_cell_length_a 7.4428
+_cell_length_b 22.3651
+_cell_length_c 17.1541
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 20
+_chemical_formula_structural Cs6Rb4NbAlAs6
+_chemical_formula_sum 'Cs24 Rb16 Nb4 Al4 As24'
+_cell_volume 2847.9181
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 8 0.2213 0.2497 0.5639 1.0
+ Cs Cs1 8 0.2211 0.0800 0.9200 1.0
+ Cs Cs2 8 0.2217 0.4190 0.9230 1.0
+ Rb Rb3 4 0.0000 0.0020 0.7500 1.0
+ Rb Rb4 4 0.0000 0.1727 0.7500 1.0
+ Rb Rb5 4 0.0000 0.3257 0.7500 1.0
+ Rb Rb6 4 0.0000 0.4992 0.7500 1.0
+ Nb Nb7 4 0.0000 0.1657 0.2500 1.0
+ Al Al8 4 0.0000 0.3327 0.2500 1.0
+ As As9 8 0.2061 0.2490 0.3325 1.0
+ As As10 8 0.2074 0.0946 0.1630 1.0
+ As As11 8 0.2114 0.4039 0.1603 1.0
+

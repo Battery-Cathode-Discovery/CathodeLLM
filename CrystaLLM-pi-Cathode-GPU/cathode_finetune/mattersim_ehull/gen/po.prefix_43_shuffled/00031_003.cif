@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Rb2TmU(CuSe3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   15.79810000
+_cell_length_b   4.09150000
+_cell_length_c   10.47420000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.08560000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2TmU(CuSe3)2
+_chemical_formula_sum   'Rb4 Tm2 U2 Cu4 Se12'
+_cell_volume   677.02981050
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.24290000  0.50000000  0.23980000  1.0
+  Rb  Rb0  1  0.74290000  0.00000000  0.23980000  1.0
+  Rb  Rb0  1  0.75710000  0.50000000  0.76020000  1.0
+  Rb  Rb0  1  0.25710000  0.00000000  0.76020000  1.0
+  Tm  Tm1  1  0.00000000  0.00000000  0.00000000  1.0
+  Tm  Tm1  1  0.50000000  0.50000000  0.00000000  1.0
+  U  U2  1  0.00000000  0.00000000  0.50000000  1.0
+  U  U2  1  0.50000000  0.50000000  0.50000000  1.0
+  Cu  Cu3  1  0.03370000  0.50000000  0.74790000  1.0
+  Cu  Cu3  1  0.53370000  0.00000000  0.74790000  1.0
+  Cu  Cu3  1  0.96630000  0.50000000  0.25210000  1.0
+  Cu  Cu3  1  0.46630000  0.00000000  0.25210000  1.0
+  Se  Se4  1  0.05990000  0.00000000  0.25480000  1.0
+  Se  Se4  1  0.55990000  0.50000000  0.25480000  1.0
+  Se  Se4  1  0.94010000  0.00000000  0.74520000  1.0
+  Se  Se4  1  0.44010000  0.50000000  0.74520000  1.0
+  Se  Se5  1  0.11320000  0.50000000  0.55640000  1.0
+  Se  Se5  1  0.61320000  0.00000000  0.55640000  1.0
+  Se  Se5  1  0.88680000  0.50000000  0.44360000  1.0
+  Se  Se5  1  0.38680000  0.00000000  0.44360000  1.0
+  Se  Se6  1  0.11580000  0.50000000  0.93550000  1.0
+  Se  Se6  1  0.61580000  0.00000000  0.93550000  1.0
+  Se  Se6  1  0.88420000  0.50000000  0.06450000  1.0
+  Se  Se6  1  0.38420000  0.00000000  0.06450000  1.0

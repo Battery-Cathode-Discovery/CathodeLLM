@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ce4Al2(ReRu)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.19570000
+_cell_length_b   9.01500000
+_cell_length_c   5.28760000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   119.70460000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce4Al2(ReRu)3
+_chemical_formula_sum   'Ce4 Al2 Re3 Ru3'
+_cell_volume   215.12163192
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.34110000  0.81280000  0.67030000  1.0
+  Ce  Ce0  1  0.34110000  0.18720000  0.67030000  1.0
+  Ce  Ce1  1  0.66320000  0.68630000  0.32920000  1.0
+  Ce  Ce1  1  0.66320000  0.31370000  0.32920000  1.0
+  Al  Al2  1  0.17320000  0.50000000  0.34040000  1.0
+  Al  Al3  1  0.33420000  0.00000000  0.17150000  1.0
+  Re  Re4  1  0.99620000  0.74980000  0.99480000  1.0
+  Re  Re4  1  0.99620000  0.25020000  0.99480000  1.0
+  Re  Re5  1  0.83120000  0.00000000  0.66900000  1.0
+  Ru  Ru6  1  0.17070000  0.50000000  0.83280000  1.0
+  Ru  Ru7  1  0.67270000  0.50000000  0.84120000  1.0
+  Ru  Ru8  1  0.83100000  0.00000000  0.17190000  1.0

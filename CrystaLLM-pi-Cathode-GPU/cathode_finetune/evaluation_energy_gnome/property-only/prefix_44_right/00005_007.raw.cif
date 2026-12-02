@@ -1,0 +1,54 @@
+
+data_Al21Rh3Au3N21
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Al 1.6100 1.2500 0.6750
+ Rh 2.2800 1.3500 0.7450
+ Au 2.5400 1.3500 1.0700
+ N 3.0400 0.6500 0.6300
+
+_symmetry_space_group_name_H-M R3m
+_cell_length_a 2.9931
+_cell_length_b 2.9931
+_cell_length_c 71.5293
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 160
+_chemical_formula_structural Al7RhAuN7
+_chemical_formula_sum 'Al21 Rh3 Au3 N21'
+_cell_volume 551.5605
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Al Al0 3 0.0000 0.0000 0.0688 1.0
+ Al Al1 3 0.0000 0.0000 0.1661 1.0
+ Al Al2 3 0.0000 0.0000 0.2725 1.0
+ Al Al3 3 0.0000 0.0000 0.3953 1.0
+ Al Al4 3 0.0000 0.0000 0.4879 1.0
+ Al Al5 3 0.0000 0.0000 0.5843 1.0
+ Al Al6 3 0.0000 0.0000 0.6675 1.0
+ Rh Rh7 3 0.0000 0.0000 0.8691 1.0
+ Au Au8 3 0.0000 0.0000 0.9986 1.0
+ N N9 3 0.0000 0.0000 0.1301 1.0
+ N N10 3 0.0000 0.0000 0.2798 1.0
+ N N11 3 0.0000 0.0000 0.4297 1.0
+ N N12 3 0.0000 0.0000 0.5667 1.0
+ N N13 3 0.0000 0.0000 0.6639 1.0
+ N N14 3 0.0000 0.0000 0.7717 1.0
+

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_KCrWO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.25370000
+_cell_length_b   9.23070000
+_cell_length_c   5.94270000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.61520000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KCrWO6
+_chemical_formula_sum   'K2 Cr2 W2 O12'
+_cell_volume   288.17657664
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.50000000  0.49970000  0.00000000  1.0
+  K  K0  1  0.00000000  0.99970000  0.00000000  1.0
+  Cr  Cr1  1  0.50000000  0.82640000  0.50000000  1.0
+  Cr  Cr1  1  0.00000000  0.32640000  0.50000000  1.0
+  W  W2  1  0.50000000  0.17370000  0.50000000  1.0
+  W  W2  1  0.00000000  0.67370000  0.50000000  1.0
+  O  O3  1  0.39190000  0.00010000  0.32930000  1.0
+  O  O3  1  0.89190000  0.50010000  0.32930000  1.0
+  O  O3  1  0.60810000  0.00010000  0.67070000  1.0
+  O  O3  1  0.10810000  0.50010000  0.67070000  1.0
+  O  O4  1  0.29410000  0.70690000  0.32140000  1.0
+  O  O4  1  0.79410000  0.20690000  0.32140000  1.0
+  O  O4  1  0.70590000  0.70690000  0.67860000  1.0
+  O  O4  1  0.20590000  0.20690000  0.67860000  1.0
+  O  O5  1  0.28130000  0.29460000  0.31690000  1.0
+  O  O5  1  0.78130000  0.79460000  0.31690000  1.0
+  O  O5  1  0.71870000  0.29460000  0.68310000  1.0
+  O  O5  1  0.21870000  0.79460000  0.68310000  1.0

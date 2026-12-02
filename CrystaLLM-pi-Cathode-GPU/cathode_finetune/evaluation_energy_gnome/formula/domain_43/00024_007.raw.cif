@@ -1,0 +1,49 @@
+
+data_Cs4Tb10Dy2Te20
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Tb 1.1000 1.7500 0.9815
+ Dy 1.2200 1.7500 1.1310
+ Te 2.1000 1.4000 1.2933
+
+_symmetry_space_group_name_H-M 3.9497
+_cell_length_b 23.3854
+_cell_length_c 15.2531
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Cs2Tb5DyTe10
+_chemical_formula_sum 'Cs4 Tb10 Dy2 Te20'
+_cell_volume 1414.0972
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0000 0.2039 0.2038 1.0
+ Tb Tb1 4 0.0000 0.0831 0.5441 1.0
+ Tb Tb2 4 0.0000 0.4168 0.0441 1.0
+ Tb Tb3 2 0.0000 0.0000 0.0000 1.0
+ Dy Dy4 2 0.0000 0.5000 0.5000 1.0
+ Te Te5 4 0.0000 0.0431 0.3572 1.0
+ Te Te6 4 0.0000 0.1648 0.9233 1.0
+ Te Te7 4 0.0000 0.3187 0.4715 1.0
+ Te Te8 4 0.0000 0.3863 0.7500 1.0
+ Te Te9 2 0.0000 0.0000 0.5000 1.0
+ Te Te10 2 0.0000 0.5000 0.0000 1.0
+

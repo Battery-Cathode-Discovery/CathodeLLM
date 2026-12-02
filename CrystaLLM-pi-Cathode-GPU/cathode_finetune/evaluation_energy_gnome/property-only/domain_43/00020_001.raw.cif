@@ -1,0 +1,49 @@
+
+data_Y4Ta1Al1Ir4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Ta 1.5000 1.4500 0.8200
+ Al 1.6100 1.2500 0.6750
+ Ir 2.2000 1.3500 0.7650
+
+_symmetry_space_group_name_H-M Pm
+_cell_length_a 5.5214
+_cell_length_b 4.3950
+_cell_length_c 9.4912
+_cell_angle_alpha 90.0000
+_cell_angle_beta 95.6556
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 6
+_chemical_formula_structural Y4TaAlIr4
+_chemical_formula_sum 'Y4 Ta1 Al1 Ir4'
+_cell_volume 229.7345
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 1 0.1721 0.5000 0.0969 1.0
+ Y Y1 1 0.3784 0.5000 0.6671 1.0
+ Y Y2 1 0.6268 0.0000 0.3340 1.0
+ Y Y3 1 0.8777 0.0000 0.8974 1.0
+ Ta Ta4 1 0.1270 0.0000 0.4327 1.0
+ Al Al5 1 0.8757 0.5000 0.5648 1.0
+ Ir Ir6 1 0.1245 0.0000 0.7209 1.0
+ Ir Ir7 1 0.3574 0.5000 0.3840 1.0
+ Ir Ir8 1 0.6594 0.0000 0.6482 1.0
+ Ir Ir9 1 0.8561 0.5000 0.2622 1.0
+

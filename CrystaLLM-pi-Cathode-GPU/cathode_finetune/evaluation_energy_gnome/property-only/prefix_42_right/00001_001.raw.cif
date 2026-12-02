@@ -1,0 +1,52 @@
+
+data_Al32Zn2Ni2Au2
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Al 1.6100 1.2500 0.6750
+ Zn 1.6500 1.3500 0.8800
+ Ni 1.9100 1.3500 0.7400
+ Au 2.5400 1.3500 1.0700
+
+_symmetry_space_group_name_H-M Cm
+_cell_length_a 9.6197
+_cell_length_b 13.6315
+_cell_length_c 5.1872
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.3370
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 8
+_chemical_formula_structural Al16ZnNiAu
+_chemical_formula_sum 'Al32 Zn2 Ni2 Au2'
+_cell_volume 679.0657
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Al Al0 4 0.0002 0.3164 0.3310 1.0
+ Al Al1 4 0.0005 0.3147 0.8323 1.0
+ Al Al2 4 0.1447 0.1427 0.2516 1.0
+ Al Al3 4 0.1467 0.1446 0.7506 1.0
+ Al Al4 4 0.3537 0.3557 0.7507 1.0
+ Al Al5 4 0.3553 0.3533 0.2502 1.0
+ Al Al6 2 0.1264 0.5000 0.9993 1.0
+ Al Al7 2 0.1814 0.5000 0.5019 1.0
+ Al Al8 2 0.3183 0.0000 0.4981 1.0
+ Al Al9 2 0.3746 0.0000 0.9986 1.0
+ Zn Zn10 2 0.3716 0.5000 0.4998 1.0
+ Ni Ni11 2 0.4989 0.5000 0.0001 1.0
+ Au Au12 2 0.0000 0.0000 0.5008 1.0
+

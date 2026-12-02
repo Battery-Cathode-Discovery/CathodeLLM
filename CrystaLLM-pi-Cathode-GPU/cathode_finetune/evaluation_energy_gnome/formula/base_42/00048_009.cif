@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Rb6TbRhF12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.35140000
+_cell_length_b   6.80010000
+_cell_length_c   8.64770000
+_cell_angle_alpha   89.67070000
+_cell_angle_beta   89.89420000
+_cell_angle_gamma   89.80620000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb6TbRhF12
+_chemical_formula_sum   'Rb6 Tb1 Rh1 F12'
+_cell_volume   373.48657594
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.99590000  0.98320000  0.73680000  1.0
+  Rb  Rb0  1  0.00410000  0.01680000  0.26320000  1.0
+  Rb  Rb1  1  0.51180000  0.48680000  0.74140000  1.0
+  Rb  Rb1  1  0.48820000  0.51320000  0.25860000  1.0
+  Rb  Rb2  1  0.00000000  0.50000000  0.00000000  1.0
+  Rb  Rb3  1  0.50000000  0.00000000  0.00000000  1.0
+  Tb  Tb4  1  0.50000000  0.00000000  0.50000000  1.0
+  Rh  Rh5  1  0.00000000  0.50000000  0.50000000  1.0
+  F  F6  1  0.98060000  0.47520000  0.29420000  1.0
+  F  F6  1  0.01940000  0.52480000  0.70580000  1.0
+  F  F7  1  0.76410000  0.22790000  0.50300000  1.0
+  F  F7  1  0.23590000  0.77210000  0.49700000  1.0
+  F  F8  1  0.75360000  0.20250000  0.97970000  1.0
+  F  F8  1  0.24640000  0.79750000  0.02030000  1.0
+  F  F9  1  0.70760000  0.70660000  0.47230000  1.0
+  F  F9  1  0.29240000  0.29340000  0.52770000  1.0
+  F  F10  1  0.68940000  0.73590000  0.02770000  1.0
+  F  F10  1  0.31060000  0.26410000  0.97230000  1.0
+  F  F11  1  0.55440000  0.98780000  0.72260000  1.0
+  F  F11  1  0.44560000  0.01220000  0.27740000  1.0

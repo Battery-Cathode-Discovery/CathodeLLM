@@ -1,0 +1,41 @@
+
+data_K4Na4Ag4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ K 0.8200 2.2000 1.5200
+ Na 0.9300 1.8000 1.1600
+ Ag 1.9300 1.6000 1.0867
+
+_symmetry_space_group_name_H-M P2_1/c
+_cell_length_a 7.1986
+_cell_length_b 6.8533
+_cell_length_c 9.2676
+_cell_angle_alpha 90.0000
+_cell_angle_beta 111.2683
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 14
+_chemical_formula_structural KNaAg
+_chemical_formula_sum 'K4 Na4 Ag4'
+_cell_volume 427.5671
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ K K0 4 0.3125 0.1272 0.1237 1
+ Na Na1 4 0.0876 0.5993 0.1994 1
+ Ag Ag2 4 0.3276 0.6307 0.9830 1
+

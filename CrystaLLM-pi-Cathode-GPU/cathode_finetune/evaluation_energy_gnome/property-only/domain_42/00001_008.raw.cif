@@ -1,0 +1,47 @@
+
+data_Na4Y4Pt8O28
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Na 0.9300 1.8000 1.1600
+ Y 1.2200 1.8000 1.0400
+ Pt 2.2800 1.3500 0.8050
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M Imma
+_cell_length_a 7.1915
+_cell_length_b 7.3431
+_cell_length_c 10.2976
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 74
+_chemical_formula_structural NaYPt2O7
+_chemical_formula_sum 'Na4 Y4 Pt8 O28'
+_cell_volume 543.3202
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Na Na0 4 0.2500 0.2500 0.7500 1.0
+ Y Y1 4 0.0000 0.0000 0.5000 1.0
+ Pt Pt2 4 0.0000 0.0000 0.0000 1.0
+ Pt Pt3 4 0.2500 0.2500 0.2500 1.0
+ O O4 16 0.2087 0.0490 0.1218 1.0
+ O O5 4 0.0000 0.2500 0.3296 1.0
+ O O6 4 0.0000 0.2500 0.6045 1.0
+ O O7 4 0.0000 0.2500 0.9299 1.0
+

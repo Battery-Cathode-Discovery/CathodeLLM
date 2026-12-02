@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_NaHf
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.81660892
+_cell_length_b   5.81660944
+_cell_length_c   5.93592508
+_cell_angle_alpha   89.98986190
+_cell_angle_beta   89.99548266
+_cell_angle_gamma   90.00000522
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaHf
+_chemical_formula_sum   'Na4 Hf4'
+_cell_volume   200.82980731
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.17105648  0.82894352  -0.00000007  1.0
+  Na  Na1  1  0.67105648  0.67105649  0.50000017  1.0
+  Na  Na2  1  0.32894353  0.32894351  0.49999983  1.0
+  Na  Na3  1  0.82894351  0.17105647  0.00000007  1.0
+  Hf  Hf4  1  0.17080461  0.82919537  0.50000035  1.0
+  Hf  Hf5  1  0.67080463  0.67080462  -0.00000092  1.0
+  Hf  Hf6  1  0.32919536  0.32919538  0.00000092  1.0
+  Hf  Hf7  1  0.82919539  0.17080463  0.49999964  1.0

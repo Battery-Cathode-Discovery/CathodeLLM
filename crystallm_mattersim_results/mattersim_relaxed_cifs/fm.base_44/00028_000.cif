@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Cs2MgTi(ZnAs2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.85637101
+_cell_length_b   20.85061919
+_cell_length_c   6.49238450
+_cell_angle_alpha   90.00043271
+_cell_angle_beta   90.00011714
+_cell_angle_gamma   90.00001239
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2MgTi(ZnAs2)2
+_chemical_formula_sum   'Cs4 Mg2 Ti2 Zn4 As8'
+_cell_volume   657.40809350
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.00000023  0.81416296  0.83637879  1.0
+  Cs  Cs1  1  0.00000036  0.68583672  0.33637858  1.0
+  Cs  Cs2  1  0.00000027  0.18583671  0.83637862  1.0
+  Cs  Cs3  1  0.00000032  0.31416295  0.33637899  1.0
+  Mg  Mg4  1  -0.00000076  0.00000024  0.13183841  1.0
+  Mg  Mg5  1  -0.00000095  0.50000030  0.63183831  1.0
+  Ti  Ti6  1  0.49999983  -0.00000049  0.78213772  1.0
+  Ti  Ti7  1  0.49999982  0.49999949  0.28213761  1.0
+  Zn  Zn8  1  0.49999996  0.86417073  0.42598650  1.0
+  Zn  Zn9  1  0.50000001  0.63583000  0.92598549  1.0
+  Zn  Zn10  1  0.49999997  0.13583002  0.42598551  1.0
+  Zn  Zn11  1  0.49999996  0.36417078  0.92598674  1.0
+  As  As12  1  0.50000096  0.91231028  0.05697247  1.0
+  As  As13  1  0.50000123  0.58769010  0.55697053  1.0
+  As  As14  1  0.50000105  0.08769007  0.05697081  1.0
+  As  As15  1  0.50000111  0.41231027  0.55697263  1.0
+  As  As16  1  -0.00000024  -0.00000128  0.71319123  1.0
+  As  As17  1  -0.00000030  0.49999862  0.21319117  1.0
+  As  As18  1  0.49999874  0.00000073  0.35145998  1.0
+  As  As19  1  0.49999843  0.50000080  0.85145988  1.0

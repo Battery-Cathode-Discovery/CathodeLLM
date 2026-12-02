@@ -1,0 +1,46 @@
+
+data_Cs4Yb4Ge4Se16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Yb 1.1000 1.7500 1.0840
+ Ge 2.0100 1.2500 0.7700
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P2_1/c
+_cell_length_a 6.8181
+_cell_length_b 7.0831
+_cell_length_c 20.7876
+_cell_angle_alpha 90.0000
+_cell_angle_beta 108.9265
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 14
+_chemical_formula_structural CsYbGeSe4
+_chemical_formula_sum 'Cs4 Yb4 Ge4 Se16'
+_cell_volume 950.7579
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.2797 0.7454 0.0287 1.0
+ Yb Yb1 4 0.2364 0.7293 0.2713 1.0
+ Ge Ge2 4 0.2121 0.2220 0.6681 1.0
+ Se Se3 4 0.0247 0.5051 0.1504 1.0
+ Se Se4 4 0.0392 0.0176 0.1508 1.0
+ Se Se5 4 0.4108 0.1798 0.5854 1.0
+ Se Se6 4 0.4225 0.2357 0.7825 1.0
+

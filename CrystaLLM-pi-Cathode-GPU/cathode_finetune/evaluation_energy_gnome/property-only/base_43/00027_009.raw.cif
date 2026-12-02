@@ -1,0 +1,42 @@
+
+data_Pm12Sm8Tm4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Pm 1.1300 1.8500 1.1100
+ Sm 1.1700 1.8500 1.2290
+ Tm 1.2500 1.7500 1.0950
+
+_symmetry_space_group_name_H-M Cmcm
+_cell_length_a 10.8959
+_cell_length_b 6.2932
+_cell_length_c 11.6491
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 63
+_chemical_formula_structural Pm3Sm2Tm
+_chemical_formula_sum 'Pm12 Sm8 Tm4'
+_cell_volume 798.5689
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Pm Pm0 8 0.1656 0.0000 0.0000 1
+ Pm Pm1 4 0.0000 0.5000 0.0000 1
+ Sm Sm2 8 0.1672 0.3336 0.7500 1
+ Tm Tm3 4 0.0000 0.1662 0.2500 1
+

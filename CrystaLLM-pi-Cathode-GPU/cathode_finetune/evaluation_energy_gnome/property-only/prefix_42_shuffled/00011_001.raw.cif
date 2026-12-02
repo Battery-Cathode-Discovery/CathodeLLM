@@ -1,0 +1,58 @@
+
+data_Ca1Cr3Sb2O12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Cr 1.6600 1.4000 0.9400
+ Sb 2.0500 1.4500 0.8300
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 5.2270
+_cell_length_b 5.3925
+_cell_length_c 7.5380
+_cell_angle_alpha 89.7980
+_cell_angle_beta 89.7297
+_cell_angle_gamma 89.9855
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural CaCr3(SbO6)2
+_chemical_formula_sum 'Ca1 Cr3 Sb2 O12'
+_cell_volume 213.2578
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 1 0.4877 0.5552 0.7449 1.0
+ Cr Cr1 1 0.5000 0.0002 0.5009 1.0
+ Cr Cr2 1 0.9987 0.9996 0.9998 1.0
+ Cr Cr3 1 0.9997 0.4993 0.4988 1.0
+ Sb Sb4 1 0.5000 0.4992 0.2507 1.0
+ Sb Sb5 1 0.9998 0.0013 0.4992 1.0
+ O O6 1 0.1058 0.5461 0.2519 1.0
+ O O7 1 0.1841 0.7926 0.9450 1.0
+ O O8 1 0.1941 0.8045 0.5504 1.0
+ O O9 1 0.3030 0.2943 0.5552 1.0
+ O O10 1 0.3109 0.2886 0.9468 1.0
+ O O11 1 0.3943 0.0448 0.2501 1.0
+ O O12 1 0.6112 0.9565 0.7493 1.0
+ O O13 1 0.6889 0.7091 0.4476 1.0
+ O O14 1 0.6932 0.7114 0.0567 1.0
+ O O15 1 0.8057 0.2029 0.4539 1.0
+ O O16 1 0.8080 0.2045 0.0555 1.0
+ O O17 1 0.8950 0.4545 0.7495 1.0
+ O O18 1 0.9032 0.9545 0.2495 1.0
+

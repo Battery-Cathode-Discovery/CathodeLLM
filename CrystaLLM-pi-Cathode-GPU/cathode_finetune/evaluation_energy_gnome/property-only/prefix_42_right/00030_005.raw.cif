@@ -1,0 +1,52 @@
+
+data_Al20Ir8Pt6Rh2
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Al 1.6100 1.2500 0.6750
+ Ir 2.2000 1.3500 0.7650
+ Pt 2.2800 1.3500 0.8050
+ Rh 2.2800 1.3500 0.7450
+
+_symmetry_space_group_name_H-M I4mm
+_cell_length_a 3.9475
+_cell_length_b 3.9475
+_cell_length_c 41.4940
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 107
+_chemical_formula_structural Al10Ir4Pt3Rh
+_chemical_formula_sum 'Al20 Ir8 Pt6 Rh2'
+_cell_volume 640.7772
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Al Al0 4 0.0000 0.5000 0.0001 1.0
+ Al Al1 4 0.0000 0.5000 0.1496 1.0
+ Al Al2 4 0.0000 0.5000 0.2500 1.0
+ Al Al3 2 0.0000 0.0000 0.1983 1.0
+ Al Al4 2 0.0000 0.0000 0.3019 1.0
+ Al Al5 2 0.0000 0.0000 0.5609 1.0
+ Al Al6 2 0.0000 0.0000 0.9391 1.0
+ Ir Ir7 4 0.0000 0.5000 0.0999 1.0
+ Ir Ir8 2 0.0000 0.0000 0.0000 1.0
+ Ir Ir9 2 0.0000 0.0000 0.1221 1.0
+ Pt Pt10 4 0.0000 0.5000 0.3779 1.0
+ Pt Pt11 2 0.0000 0.0000 0.8721 1.0
+ Rh Rh12 2 0.0000 0.0000 0.6270 1.0
+

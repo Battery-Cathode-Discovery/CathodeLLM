@@ -1,0 +1,51 @@
+
+data_Y4Ta4Al1Ru3
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Ta 1.5000 1.4500 0.8200
+ Al 1.6100 1.2500 0.6750
+ Ru 2.2000 1.3000 0.6610
+
+_symmetry_space_group_name_H-M Pm
+_cell_length_a 7.1694
+_cell_length_b 4.3871
+_cell_length_c 8.1514
+_cell_angle_alpha 90.0000
+_cell_angle_beta 91.6408
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 6
+_chemical_formula_structural Y4Ta4AlRu3
+_chemical_formula_sum 'Y4 Ta4 Al1 Ru3'
+_cell_volume 255.9904
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 1 0.0405 0.5000 0.3190 1.0
+ Y Y1 1 0.4601 0.0000 0.8120 1.0
+ Y Y2 1 0.5129 0.5000 0.1882 1.0
+ Y Y3 1 0.9880 0.0000 0.6565 1.0
+ Ta Ta4 1 0.1354 0.5000 0.9340 1.0
+ Ta Ta5 1 0.3571 0.0000 0.4361 1.0
+ Ta Ta6 1 0.6462 0.5000 0.5621 1.0
+ Ta Ta7 1 0.8653 0.0000 0.0683 1.0
+ Al Al8 1 0.7636 0.0000 0.3976 1.0
+ Ru Ru9 1 0.2217 0.0000 0.1199 1.0
+ Ru Ru10 1 0.2733 0.5000 0.6186 1.0
+ Ru Ru11 1 0.7297 0.0000 0.7847 1.0
+

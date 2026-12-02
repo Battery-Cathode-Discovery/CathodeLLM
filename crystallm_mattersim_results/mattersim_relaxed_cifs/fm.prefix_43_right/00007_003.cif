@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ho10AlSnBi4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.01245844
+_cell_length_b   6.47952683
+_cell_length_c   9.02592772
+_cell_angle_alpha   89.99998554
+_cell_angle_beta   119.88614364
+_cell_angle_gamma   90.00000889
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho10AlSnBi4
+_chemical_formula_sum   'Ho10 Al1 Sn1 Bi4'
+_cell_volume   456.98944689
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.32969330  0.75186996  0.65611338  1.0
+  Ho  Ho1  1  0.32969331  0.24813004  0.65611338  1.0
+  Ho  Ho2  1  0.66344116  0.75195643  0.33399914  1.0
+  Ho  Ho3  1  0.66344116  0.24804357  0.33399913  1.0
+  Ho  Ho4  1  0.00165505  0.50000001  0.75203175  1.0
+  Ho  Ho5  1  0.24561818  -0.00000002  1.01128169  1.0
+  Ho  Ho6  1  0.23984070  0.50000001  0.24539585  1.0
+  Ho  Ho7  1  0.76102009  0.50000000  0.00709788  1.0
+  Ho  Ho8  1  0.74741271  0.00000002  0.74794056  1.0
+  Ho  Ho9  1  1.00982659  0.00000000  0.24527133  1.0
+  Al  Al10  1  0.38986078  0.00000000  0.38858758  1.0
+  Sn  Sn11  1  -0.00320342  0.50000000  0.39193419  1.0
+  Bi  Bi12  1  0.38962049  0.50000000  -0.00186911  1.0
+  Bi  Bi13  1  0.61003153  -0.00000002  0.99875332  1.0
+  Bi  Bi14  1  0.61395349  0.50000001  0.61476735  1.0
+  Bi  Bi15  1  1.00139488  -0.00000002  0.61358259  1.0

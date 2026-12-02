@@ -1,0 +1,50 @@
+
+data_Cs4Zr22Al2Br54
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Zr 1.3300 1.5500 0.8600
+ Al 1.6100 1.2500 0.6750
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M I4/m
+_cell_length_a 14.7580
+_cell_length_b 14.7580
+_cell_length_c 13.6187
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 87
+_chemical_formula_structural Cs2Zr11AlBr27
+_chemical_formula_sum 'Cs4 Zr22 Al2 Br54'
+_cell_volume 2970.1128
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0000 0.5000 0.2500 1.0
+ Zr Zr1 16 0.1027 0.8014 0.1234 1.0
+ Zr Zr2 4 0.0000 0.0000 0.1216 1.0
+ Zr Zr3 2 0.0000 0.0000 0.5000 1.0
+ Al Al4 2 0.0000 0.0000 0.0000 1.0
+ Br Br5 16 0.0499 0.6666 0.1228 1.0
+ Br Br6 16 0.0502 0.1679 0.2371 1.0
+ Br Br7 8 0.1295 0.7745 0.5000 1.0
+ Br Br8 8 0.2278 0.2722 0.0000 1.0
+ Br Br9 4 0.0000 0.0000 0.3217 1.0
+ Br Br10 2 0.0000 0.0000 0.0000 1.0
+

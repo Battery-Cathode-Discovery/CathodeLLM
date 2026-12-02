@@ -1,0 +1,57 @@
+
+data_Pr24Al8Au40
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Pr 1.1300 1.8500 1.0600
+ Al 1.6100 1.2500 0.6750
+ Au 2.5400 1.3500 1.0700
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 25.1685
+_cell_length_b 5.0124
+_cell_length_c 13.3529
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural Pr3AlAu5
+_chemical_formula_sum 'Pr24 Al8 Au40'
+_cell_volume 1676.0764
+_cell_formula_units_Z 8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Pr Pr0 4 0.0259 0.2500 0.8558 1.0
+ Pr Pr1 4 0.0526 0.2500 0.5889 1.0
+ Pr Pr2 4 0.1095 0.7500 0.0029 1.0
+ Pr Pr3 4 0.1385 0.2500 0.2657 1.0
+ Pr Pr4 4 0.1845 0.7500 0.6736 1.0
+ Pr Pr5 4 0.2124 0.7500 0.4172 1.0
+ Al Al6 4 0.0993 0.2500 0.0965 1.0
+ Al Al7 4 0.2120 0.2500 0.5581 1.0
+ Au Au8 4 0.0131 0.7500 0.7136 1.0
+ Au Au9 4 0.0228 0.2500 0.0543 1.0
+ Au Au10 4 0.0634 0.2500 0.4228 1.0
+ Au Au11 4 0.0657 0.7500 0.2206 1.0
+ Au Au12 4 0.0981 0.2500 0.7300 1.0
+ Au Au13 4 0.1410 0.7500 0.5184 1.0
+ Au Au14 4 0.1471 0.7500 0.7960 1.0
+ Au Au15 4 0.1693 0.2500 0.8986 1.0
+ Au Au16 4 0.1868 0.2500 0.0909 1.0
+ Au Au17 4 0.2276 0.7500 0.1880 1.0
+ Au Au18 4 0.2378 0.2500 0.3803 1.0
+

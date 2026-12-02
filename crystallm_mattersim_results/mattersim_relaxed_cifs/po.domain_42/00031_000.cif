@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Pr2Y4IrI10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.87077889
+_cell_length_b   9.92131813
+_cell_length_c   9.95706340
+_cell_angle_alpha   107.46146342
+_cell_angle_beta   96.53412994
+_cell_angle_gamma   104.91210421
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pr2Y4IrI10
+_chemical_formula_sum   'Pr2 Y4 Ir1 I10'
+_cell_volume   701.16669389
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.88190946  0.95633427  0.24546784  1.0
+  Pr  Pr1  1  0.11809079  0.04366584  0.75453255  1.0
+  Y  Y2  1  0.97013073  0.28075562  0.08507494  1.0
+  Y  Y3  1  0.02986933  0.71924445  0.91492509  1.0
+  Y  Y4  1  0.65481526  0.87793509  0.84018264  1.0
+  Y  Y5  1  0.34518462  0.12206480  0.15981700  1.0
+  Ir  Ir6  1  -0.00000020  -0.00000007  -0.00000004  1.0
+  I  I7  1  0.91526839  0.62309732  0.17333740  1.0
+  I  I8  1  0.08473161  0.37690262  0.82666260  1.0
+  I  I9  1  0.77785407  0.26247377  0.34177550  1.0
+  I  I10  1  0.22214587  0.73752623  0.65822449  1.0
+  I  I11  1  0.72888915  0.90708174  0.54510991  1.0
+  I  I12  1  0.27111086  0.09291826  0.45489005  1.0
+  I  I13  1  0.65483448  0.55676581  0.73117254  1.0
+  I  I14  1  0.34516552  0.44323421  0.26882748  1.0
+  I  I15  1  0.55350195  0.18609323  0.91168218  1.0
+  I  I16  1  0.44649811  0.81390680  0.08831784  1.0

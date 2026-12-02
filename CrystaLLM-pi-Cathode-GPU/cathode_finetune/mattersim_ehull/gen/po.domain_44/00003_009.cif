@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_CsNaHfTe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   17.20790000
+_cell_length_b   4.35770000
+_cell_length_c   12.25490000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsNaHfTe3
+_chemical_formula_sum   'Cs4 Na4 Hf4 Te12'
+_cell_volume   918.95654206
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.77080000  0.75000000  0.02620000  1.0
+  Cs  Cs0  1  0.27080000  0.75000000  0.47380000  1.0
+  Cs  Cs0  1  0.72920000  0.25000000  0.52620000  1.0
+  Cs  Cs0  1  0.22920000  0.25000000  0.97380000  1.0
+  Na  Na1  1  0.98070000  0.25000000  0.10340000  1.0
+  Na  Na1  1  0.48070000  0.25000000  0.39660000  1.0
+  Na  Na1  1  0.51930000  0.75000000  0.60340000  1.0
+  Na  Na1  1  0.01930000  0.75000000  0.89660000  1.0
+  Hf  Hf2  1  0.98730000  0.75000000  0.34170000  1.0
+  Hf  Hf2  1  0.48730000  0.75000000  0.15830000  1.0
+  Hf  Hf2  1  0.51270000  0.25000000  0.84170000  1.0
+  Hf  Hf2  1  0.01270000  0.25000000  0.65830000  1.0
+  Te  Te3  1  0.91780000  0.75000000  0.56730000  1.0
+  Te  Te3  1  0.41780000  0.75000000  0.93270000  1.0
+  Te  Te3  1  0.58220000  0.25000000  0.06730000  1.0
+  Te  Te3  1  0.08220000  0.25000000  0.43270000  1.0
+  Te  Te4  1  0.89660000  0.25000000  0.83140000  1.0
+  Te  Te4  1  0.39660000  0.25000000  0.66860000  1.0
+  Te  Te4  1  0.60340000  0.75000000  0.33140000  1.0
+  Te  Te4  1  0.10340000  0.75000000  0.16860000  1.0
+  Te  Te5  1  0.87590000  0.25000000  0.30150000  1.0
+  Te  Te5  1  0.37590000  0.25000000  0.19850000  1.0
+  Te  Te5  1  0.62410000  0.75000000  0.80150000  1.0
+  Te  Te5  1  0.12410000  0.75000000  0.69850000  1.0

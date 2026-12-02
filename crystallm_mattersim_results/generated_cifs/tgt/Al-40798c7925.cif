@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Sc18AlRe7Se2
+_symmetry_space_group_name_H-M   Amm2
+_cell_length_a   8.68276700
+_cell_length_b   8.73068590
+_cell_length_c   15.01625881
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   38
+_chemical_formula_structural   Sc18AlRe7Se2
+_chemical_formula_sum   'Sc36 Al2 Re14 Se4'
+_cell_volume   1138.33019511
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z'
+  3  '-x, y, z'
+  4  'x, -y, z'
+  5  'x, y+1/2, z+1/2'
+  6  '-x, -y+1/2, z+1/2'
+  7  '-x, y+1/2, z+1/2'
+  8  'x, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc  Sc0  8  0.20805600  0.20557150  0.40236750  1.0
+  Sc  Sc1  8  0.28944500  0.20471750  0.59579950  1.0
+  Sc  Sc2  4  0.00000000  0.18721350  0.72813050  1.0
+  Sc  Sc3  4  0.19389300  0.00000000  0.19168550  1.0
+  Sc  Sc4  4  0.29620600  0.00000000  0.80594750  1.0
+  Sc  Sc5  4  0.50000000  0.19171400  0.27893500  1.0
+  Sc  Sc6  2  0.00000000  0.00000000  0.54033450  1.0
+  Sc  Sc7  2  0.50000000  0.00000000  0.45983150  1.0
+  Al  Al8  2  0.50000000  0.00000000  0.10475200  1.0
+  Re  Re9  4  0.00000000  0.16472650  0.05530150  1.0
+  Re  Re10  4  0.24499800  0.00000000  0.99551300  1.0
+  Re  Re11  4  0.50000000  0.16218950  0.94773150  1.0
+  Re  Re12  2  0.00000000  0.00000000  0.89478800  1.0
+  Se  Se13  2  0.00000000  0.00000000  0.33466450  1.0
+  Se  Se14  2  0.50000000  0.00000000  0.66616100  1.0

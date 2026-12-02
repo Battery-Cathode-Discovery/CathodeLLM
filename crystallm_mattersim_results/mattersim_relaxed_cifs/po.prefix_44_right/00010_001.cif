@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Li(MnAs)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   21.93609710
+_cell_length_b   4.46834707
+_cell_length_c   7.54094496
+_cell_angle_alpha   89.99999730
+_cell_angle_beta   90.00001782
+_cell_angle_gamma   90.00000357
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li(MnAs)3
+_chemical_formula_sum   'Li2 Mn6 As6'
+_cell_volume   739.14905996
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.00000001  -0.00000000  0.53321988  1.0
+  Li  Li1  1  0.00000001  0.49999999  0.03321988  1.0
+  Mn  Mn2  1  0.11105161  -0.00000000  0.13130449  1.0
+  Mn  Mn3  1  0.11105160  0.49999999  0.63130449  1.0
+  Mn  Mn4  1  0.88894839  -0.00000000  0.13130448  1.0
+  Mn  Mn5  1  0.88894838  0.50000001  0.63130447  1.0
+  Mn  Mn6  1  -0.00000001  -0.00000001  0.86407424  1.0
+  Mn  Mn7  1  -0.00000001  0.49999999  0.36407425  1.0
+  As  As8  1  0.11536670  0.00000001  0.79843691  1.0
+  As  As9  1  0.11536669  0.50000000  0.29843691  1.0
+  As  As10  1  0.88463332  0.00000001  0.79843692  1.0
+  As  As11  1  0.88463331  0.50000000  0.29843692  1.0
+  As  As12  1  0.00000000  0.00000002  0.20132308  1.0
+  As  As13  1  0.00000001  0.50000000  0.70132308  1.0

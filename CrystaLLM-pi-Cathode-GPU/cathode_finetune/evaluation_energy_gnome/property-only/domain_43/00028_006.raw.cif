@@ -1,0 +1,52 @@
+
+data_Cs36Rb18Bi3Pt3I36
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Bi 2.0200 1.6000 1.0350
+ Pt 2.2800 1.3500 0.8050
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M R3
+_cell_length_a 16.2917
+_cell_length_b 16.2917
+_cell_length_c 21.2360
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 146
+_chemical_formula_structural Cs12Rb6BiPtI12
+_chemical_formula_sum 'Cs36 Rb18 Bi3 Pt3 I36'
+_cell_volume 4876.9756
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 9 0.0366 0.5867 0.7369 1.0
+ Cs Cs1 9 0.0714 0.1955 0.7396 1.0
+ Cs Cs2 9 0.0961 0.3756 0.9224 1.0
+ Cs Cs3 9 0.1746 0.0677 0.0853 1.0
+ Rb Rb4 9 0.1146 0.4270 0.2439 1.0
+ Rb Rb5 9 0.1666 0.7538 0.0822 1.0
+ Bi Bi6 3 0.0000 0.0000 0.8418 1.0
+ Pt Pt7 3 0.0000 0.0000 0.3404 1.0
+ I I8 9 0.0098 0.8298 0.1572 1.0
+ I I9 9 0.0156 0.4302 0.6025 1.0
+ I I10 9 0.0979 0.7596 0.3275 1.0
+ I I11 9 0.1702 0.0666 0.4144 1.0
+

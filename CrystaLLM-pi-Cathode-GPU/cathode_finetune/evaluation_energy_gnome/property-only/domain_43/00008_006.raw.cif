@@ -1,0 +1,45 @@
+
+data_Rb4Ho4Cd4F24
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Ho 1.2300 1.7500 1.0410
+ Cd 1.6900 1.5500 1.0900
+ F 3.9800 0.5000 0.7050
+
+_symmetry_space_group_name_H-M Imma
+_cell_length_a 7.9822
+_cell_length_b 8.3375
+_cell_length_c 12.0306
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 74
+_chemical_formula_structural RbHoCdF6
+_chemical_formula_sum 'Rb4 Ho4 Cd4 F24'
+_cell_volume 798.2625
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 4 0.0000 0.2500 0.5419 1.0
+ Ho Ho1 4 0.0000 0.0000 0.0000 1.0
+ Cd Cd2 4 0.2500 0.2500 0.2500 1.0
+ F F3 16 0.1986 0.0615 0.1159 1.0
+ F F4 4 0.0000 0.2500 0.3226 1.0
+ F F5 4 0.0000 0.2500 0.9319 1.0
+

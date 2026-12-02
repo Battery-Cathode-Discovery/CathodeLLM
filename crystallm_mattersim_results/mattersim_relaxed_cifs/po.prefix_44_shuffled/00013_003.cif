@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_CsInAsIr2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.02833404
+_cell_length_b   4.02833370
+_cell_length_c   16.51835783
+_cell_angle_alpha   89.99999734
+_cell_angle_beta   90.00000996
+_cell_angle_gamma   89.99997995
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsInAsIr2
+_chemical_formula_sum   'Cs2 In2 As2 Ir4'
+_cell_volume   268.05121885
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.50000006  0.50000013  0.48200540  1.0
+  Cs  Cs1  1  -0.00000005  -0.00000002  0.98200539  1.0
+  In  In2  1  0.50000004  0.50000001  0.15047739  1.0
+  In  In3  1  -0.00000006  -0.00000014  0.65047741  1.0
+  As  As4  1  0.50000001  0.50000004  0.84705582  1.0
+  As  As5  1  0.00000001  0.00000004  0.34705580  1.0
+  Ir  Ir6  1  0.49999999  -0.00000006  0.76408069  1.0
+  Ir  Ir7  1  -0.00000002  0.50000003  0.76408069  1.0
+  Ir  Ir8  1  0.49999999  0.00000003  0.26408070  1.0
+  Ir  Ir9  1  0.00000001  0.49999995  0.26408070  1.0

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_CsNaHfTe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   16.83293618
+_cell_length_b   4.41994492
+_cell_length_c   12.18660811
+_cell_angle_alpha   90.00000646
+_cell_angle_beta   90.00001372
+_cell_angle_gamma   90.00000423
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsNaHfTe3
+_chemical_formula_sum   'Cs4 Na4 Hf4 Te12'
+_cell_volume   906.69157306
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.76592304  0.74999999  0.04482183  1.0
+  Cs  Cs1  1  0.26592305  0.74999999  0.45517821  1.0
+  Cs  Cs2  1  0.73407696  0.25000007  0.54482180  1.0
+  Cs  Cs3  1  0.23407696  0.25000006  0.95517818  1.0
+  Na  Na4  1  0.98016217  0.24999997  0.08939840  1.0
+  Na  Na5  1  0.48016217  0.24999999  0.41060161  1.0
+  Na  Na6  1  0.51983781  0.74999997  0.58939838  1.0
+  Na  Na7  1  0.01983784  0.74999999  0.91060161  1.0
+  Hf  Hf8  1  0.98749685  0.74999997  0.34040171  1.0
+  Hf  Hf9  1  0.48749685  0.75000001  0.15959829  1.0
+  Hf  Hf10  1  0.51250314  0.24999998  0.84040171  1.0
+  Hf  Hf11  1  0.01250316  0.25000005  0.65959830  1.0
+  Te  Te12  1  0.91749496  0.75000005  0.56418324  1.0
+  Te  Te13  1  0.41749502  0.74999999  0.93581678  1.0
+  Te  Te14  1  0.58250499  0.25000002  0.06418322  1.0
+  Te  Te15  1  0.08250503  0.25000001  0.43581674  1.0
+  Te  Te16  1  0.90816661  0.25000004  0.84350190  1.0
+  Te  Te17  1  0.40816662  0.25000000  0.65649814  1.0
+  Te  Te18  1  0.59183337  0.74999997  0.34350187  1.0
+  Te  Te19  1  0.09183339  0.74999995  0.15649811  1.0
+  Te  Te20  1  0.87750805  0.24999997  0.28673198  1.0
+  Te  Te21  1  0.37750804  0.24999999  0.21326803  1.0
+  Te  Te22  1  0.62249197  0.74999997  0.78673195  1.0
+  Te  Te23  1  0.12249196  0.75000001  0.71326802  1.0

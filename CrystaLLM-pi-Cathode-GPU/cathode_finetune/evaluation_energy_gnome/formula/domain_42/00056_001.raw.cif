@@ -1,0 +1,55 @@
+
+data_Y16Sb2Pd44Pt4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Sb 2.0500 1.4500 0.8300
+ Pd 2.2000 1.4000 0.8462
+ Pt 2.2800 1.3500 0.8050
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 17.0139
+_cell_length_b 5.5774
+_cell_length_c 13.6162
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0062
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Y8Sb(Pd11Pt)2
+_chemical_formula_sum 'Y16 Sb2 Pd44 Pt4'
+_cell_volume 1293.8328
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 4 0.0001 0.0000 0.7479 1.0
+ Y Y1 4 0.0002 0.5000 0.7501 1.0
+ Y Y2 4 0.1665 0.5000 0.5000 1.0
+ Y Y3 4 0.1668 0.0000 0.9998 1.0
+ Sb Sb4 2 0.0000 0.0000 0.0000 1.0
+ Pd Pd5 8 0.0830 0.2515 0.1349 1.0
+ Pd Pd6 8 0.0837 0.2524 0.6350 1.0
+ Pd Pd7 8 0.2497 0.2494 0.8333 1.0
+ Pd Pd8 4 0.0834 0.0000 0.4141 1.0
+ Pd Pd9 4 0.0835 0.5000 0.9149 1.0
+ Pd Pd10 4 0.0836 0.5000 0.3657 1.0
+ Pd Pd11 4 0.2497 0.5000 0.3332 1.0
+ Pd Pd12 4 0.2500 0.2500 0.0000 1.0
+ Pd Pd13 4 0.2500 0.2500 0.5000 1.0
+ Pt Pt14 2 0.0000 0.0000 0.5000 1.0
+ Pt Pt15 2 0.0000 0.5000 0.0000 1.0
+

@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Al4IrCl2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.74018286
+_cell_length_b   4.74018308
+_cell_length_c   15.55286598
+_cell_angle_alpha   89.99999041
+_cell_angle_beta   90.00005435
+_cell_angle_gamma   90.00001407
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al4IrCl2
+_chemical_formula_sum   'Al8 Ir2 Cl4'
+_cell_volume   349.46254958
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  -0.00000009  0.00000002  0.85117975  1.0
+  Al  Al1  1  0.00000009  -0.00000005  0.14882024  1.0
+  Al  Al2  1  0.50000024  0.50000003  0.64882025  1.0
+  Al  Al3  1  0.49999986  0.50000004  0.35117976  1.0
+  Al  Al4  1  -0.00000002  0.50000004  -0.00000007  1.0
+  Al  Al5  1  0.50000001  0.00000005  0.00000007  1.0
+  Al  Al6  1  0.50000001  -0.00000001  0.49999999  1.0
+  Al  Al7  1  -0.00000003  0.49999991  0.49999999  1.0
+  Ir  Ir8  1  0.00000000  0.00000000  0.00000000  1.0
+  Ir  Ir9  1  0.50000000  0.49999999  0.49999999  1.0
+  Cl  Cl10  1  -0.00000016  -0.00000004  0.71072345  1.0
+  Cl  Cl11  1  0.00000013  0.00000007  0.28927657  1.0
+  Cl  Cl12  1  0.50000007  0.49999986  0.78927654  1.0
+  Cl  Cl13  1  0.49999989  0.50000008  0.21072346  1.0

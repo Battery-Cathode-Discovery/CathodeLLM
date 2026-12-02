@@ -1,0 +1,44 @@
+
+data_Y8Se12O4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Se 2.5500 1.1500 1.0133
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 10.9613
+_cell_length_b 3.9900
+_cell_length_c 12.0870
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural Y2Se3O
+_chemical_formula_sum 'Y8 Se12 O4'
+_cell_volume 526.3043
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 4 0.0689 0.7500 0.8292 1.0
+ Y Y1 4 0.1987 0.7500 0.4800 1.0
+ Se Se2 4 0.0644 0.2500 0.6214 1.0
+ Se Se3 4 0.1257 0.7500 0.0610 1.0
+ Se Se4 4 0.1862 0.2500 0.3038 1.0
+ O O5 4 0.1342 0.2500 0.8664 1.0
+

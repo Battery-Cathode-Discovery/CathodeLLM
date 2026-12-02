@@ -1,0 +1,47 @@
+
+data_Nd2Dy16Al8Os8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Nd 1.1400 1.8500 1.2765
+ Dy 1.2200 1.7500 1.1310
+ Al 1.6100 1.2500 0.6750
+ Os 2.2000 1.3000 0.6730
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 13.8508
+_cell_length_b 9.5453
+_cell_length_c 9.5744
+_cell_angle_alpha 90.0000
+_cell_angle_beta 133.6420
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural NdDy8(AlOs)4
+_chemical_formula_sum 'Nd2 Dy16 Al8 Os8'
+_cell_volume 913.7441
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Nd Nd0 2 0.0000 0.0000 0.5000 1.0
+ Dy Dy1 8 0.0039 0.1914 0.8145 1.0
+ Dy Dy2 8 0.1822 0.3135 0.1855 1.0
+ Al Al3 4 0.1552 0.5000 0.8052 1.0
+ Al Al4 4 0.1840 0.5000 0.4956 1.0
+ Os Os5 4 0.2500 0.2500 0.0000 1.0
+ Os Os6 2 0.0000 0.0000 0.0000 1.0
+ Os Os7 2 0.0000 0.5000 0.0000 1.0
+

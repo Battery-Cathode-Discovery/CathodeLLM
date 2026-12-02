@@ -1,0 +1,55 @@
+
+data_K1Na2Mo1P6O18
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ K 0.8200 2.2000 1.5200
+ Na 0.9300 1.8000 1.1600
+ Mo 2.1600 1.4500 0.7750
+ P 2.1900 1.0000 0.5500
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 7.1905
+_cell_length_b 7.1972
+_cell_length_c 7.5432
+_cell_angle_alpha 90.3314
+_cell_angle_beta 105.5263
+_cell_angle_gamma 104.4199
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural KNa2Mo(PO3)6
+_chemical_formula_sum 'K1 Na2 Mo1 P6 O18'
+_cell_volume 363.2318
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ K K0 1 0.0000 0.0000 0.0000 1.0
+ Na Na1 2 0.3565 0.1643 0.7211 1.0
+ Mo Mo2 1 0.0000 0.5000 0.5000 1.0
+ P P3 2 0.1380 0.5286 0.1718 1.0
+ P P4 2 0.2402 0.8028 0.7060 1.0
+ P P5 2 0.4969 0.6561 0.8364 1.0
+ O O6 2 0.0247 0.6772 0.7854 1.0
+ O O7 2 0.0832 0.6892 0.3059 1.0
+ O O8 2 0.2036 0.9360 0.5334 1.0
+ O O9 2 0.2715 0.5986 0.6637 1.0
+ O O10 2 0.3110 0.3497 0.0961 1.0
+ O O11 2 0.3277 0.6183 0.0433 1.0
+ O O12 2 0.3732 0.2393 0.4139 1.0
+ O O13 2 0.3991 0.9287 0.8301 1.0
+ O O14 2 0.4365 0.7060 0.3311 1.0
+

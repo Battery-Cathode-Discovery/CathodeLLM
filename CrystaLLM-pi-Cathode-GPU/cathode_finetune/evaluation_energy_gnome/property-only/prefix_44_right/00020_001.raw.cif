@@ -1,0 +1,55 @@
+
+data_Cs24K10Rb2Tl6As12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ K 0.8200 2.2000 1.5200
+ Rb 0.8200 2.3500 1.6600
+ Tl 1.6200 1.9000 1.3325
+ As 2.1800 1.1500 0.6600
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 17.9923
+_cell_length_b 15.0063
+_cell_length_c 10.2237
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0369
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural Cs12K5Rb(TlAs2)3
+_chemical_formula_sum 'Cs24 K10 Rb2 Tl6 As12'
+_cell_volume 2773.6836
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0692 0.5599 0.2206 1.0
+ Cs Cs1 4 0.0698 0.0594 0.2193 1.0
+ Cs Cs2 4 0.0708 0.9412 0.7195 1.0
+ Cs Cs3 4 0.1122 0.4406 0.7199 1.0
+ Cs Cs4 4 0.1126 0.2801 0.4318 1.0
+ Cs Cs5 4 0.1899 0.7192 0.9306 1.0
+ K K6 4 0.1942 0.2796 0.0591 1.0
+ K K7 4 0.1948 0.7785 0.5599 1.0
+ Rb Rb8 2 0.0000 0.7176 0.5000 1.0
+ K K9 2 0.0000 0.2178 0.0000 1.0
+ Tl Tl10 4 0.2497 0.0000 0.9997 1.0
+ Tl Tl11 2 0.0000 0.7833 0.0000 1.0
+ As As12 4 0.1195 0.3829 0.0885 1.0
+ As As13 4 0.1197 0.6183 0.6098 1.0
+ As As14 4 0.1206 0.8827 0.3807 1.0
+

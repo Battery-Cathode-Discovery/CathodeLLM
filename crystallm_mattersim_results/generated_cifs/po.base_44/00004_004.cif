@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SrCdP
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.34200000
+_cell_length_b   4.24080000
+_cell_length_c   9.94600000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrCdP
+_chemical_formula_sum   'Sr4 Cd4 P4'
+_cell_volume   309.67819451
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.97350000  0.75000000  0.81130000  1.0
+  Sr  Sr0  1  0.47350000  0.75000000  0.68870000  1.0
+  Sr  Sr0  1  0.52650000  0.25000000  0.31130000  1.0
+  Sr  Sr0  1  0.02650000  0.25000000  0.18870000  1.0
+  Cd  Cd1  1  0.84240000  0.75000000  0.45570000  1.0
+  Cd  Cd1  1  0.34240000  0.75000000  0.04430000  1.0
+  Cd  Cd1  1  0.65760000  0.25000000  0.95570000  1.0
+  Cd  Cd1  1  0.15760000  0.25000000  0.54430000  1.0
+  P  P2  1  0.77390000  0.25000000  0.61700000  1.0
+  P  P2  1  0.27390000  0.25000000  0.88300000  1.0
+  P  P2  1  0.72610000  0.75000000  0.11700000  1.0
+  P  P2  1  0.22610000  0.75000000  0.38300000  1.0

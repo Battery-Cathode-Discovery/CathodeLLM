@@ -1,0 +1,45 @@
+
+data_Tb3Y3Ta3Al9Pt9
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Tb 1.1000 1.7500 0.9815
+ Y 1.2200 1.8000 1.0400
+ Ta 1.5000 1.4500 0.8200
+ Al 1.6100 1.2500 0.6750
+ Pt 2.2800 1.3500 0.8050
+
+_symmetry_space_group_name_H-M R3m
+_cell_length_a 5.4401
+_cell_length_b 5.4401
+_cell_length_c 23.5334
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 160
+_chemical_formula_structural TbYTaAl3Pt3
+_chemical_formula_sum 'Tb3 Y3 Ta3 Al9 Pt9'
+_cell_volume 599.3126
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Tb Tb0 3 0.0000 0.0000 0.9971 1.0
+ Y Y1 3 0.0000 0.0000 0.8480 1.0
+ Ta Ta2 3 0.0000 0.0000 0.6253 1.0
+ Al Al3 9 0.0018 0.5009 0.0811 1.0
+ Pt Pt4 9 0.0026 0.5013 0.9142 1.0
+

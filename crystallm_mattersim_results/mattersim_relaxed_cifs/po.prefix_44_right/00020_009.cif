@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Y2Hf5AlSb5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.07432403
+_cell_length_b   14.47616417
+_cell_length_c   8.48206213
+_cell_angle_alpha   90.00000596
+_cell_angle_beta   90.00000008
+_cell_angle_gamma   90.00000300
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y2Hf5AlSb5
+_chemical_formula_sum   'Y4 Hf10 Al2 Sb10'
+_cell_volume   745.85242231
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.49999999  0.87633085  0.87177245  1.0
+  Y  Y1  1  0.49999998  0.62366915  0.37177245  1.0
+  Y  Y2  1  0.49999999  0.12366915  0.87177244  1.0
+  Y  Y3  1  0.49999999  0.37633086  0.37177245  1.0
+  Hf  Hf4  1  0.24439547  0.83042831  0.50644639  1.0
+  Hf  Hf5  1  0.24439549  0.66957168  1.00644640  1.0
+  Hf  Hf6  1  0.75560452  0.83042832  0.50644639  1.0
+  Hf  Hf7  1  0.75560453  0.16957167  0.50644638  1.0
+  Hf  Hf8  1  0.24439548  0.16957168  0.50644639  1.0
+  Hf  Hf9  1  0.75560455  0.33042833  1.00644639  1.0
+  Hf  Hf10  1  0.75560453  0.66957168  1.00644639  1.0
+  Hf  Hf11  1  0.24439548  0.33042832  1.00644638  1.0
+  Hf  Hf12  1  0.00000001  -0.00000000  0.70445071  1.0
+  Hf  Hf13  1  0.00000002  0.49999999  0.20445071  1.0
+  Al  Al14  1  0.00000002  0.00000000  0.38682284  1.0
+  Al  Al15  1  -0.00000000  0.50000000  0.88682287  1.0
+  Sb  Sb16  1  -0.00000000  0.81389120  0.82426844  1.0
+  Sb  Sb17  1  -0.00000003  0.68610881  0.32426845  1.0
+  Sb  Sb18  1  -0.00000001  0.18610880  0.82426846  1.0
+  Sb  Sb19  1  -0.00000002  0.31389120  0.32426844  1.0
+  Sb  Sb20  1  0.50000001  0.81133176  0.20500630  1.0
+  Sb  Sb21  1  0.50000001  0.68866823  0.70500630  1.0
+  Sb  Sb22  1  0.49999999  0.18866824  0.20500630  1.0
+  Sb  Sb23  1  0.50000001  0.31133176  0.70500629  1.0
+  Sb  Sb24  1  0.49999999  -0.00000000  0.57594648  1.0
+  Sb  Sb25  1  0.50000004  0.50000000  0.07594648  1.0

@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_SmInAs
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.18504305
+_cell_length_b   4.18504282
+_cell_length_c   9.02723099
+_cell_angle_alpha   89.99997844
+_cell_angle_beta   89.99998805
+_cell_angle_gamma   89.99999029
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmInAs
+_chemical_formula_sum   'Sm2 In2 As2'
+_cell_volume   158.10819890
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.49999986  0.00000002  0.32818397  1.0
+  Sm  Sm1  1  -0.00000013  0.49999992  0.67181604  1.0
+  In  In2  1  0.50000022  0.00000011  0.95345589  1.0
+  In  In3  1  0.00000052  0.50000028  0.04654412  1.0
+  As  As4  1  0.49999968  -0.00000029  0.65550098  1.0
+  As  As5  1  -0.00000014  0.49999996  0.34449900  1.0

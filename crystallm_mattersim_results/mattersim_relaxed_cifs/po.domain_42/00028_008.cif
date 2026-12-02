@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_DyYIrO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.49233434
+_cell_length_b   5.49233315
+_cell_length_c   9.54679639
+_cell_angle_alpha   89.99998183
+_cell_angle_beta   89.99997595
+_cell_angle_gamma   119.99999404
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyYIrO6
+_chemical_formula_sum   'Dy2 Y2 Ir2 O12'
+_cell_volume   249.40327822
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  -0.00000004  -0.00000003  0.50000002  1.0
+  Dy  Dy1  1  0.00000002  0.00000002  -0.00000009  1.0
+  Y  Y2  1  0.66666666  0.33333333  0.75000000  1.0
+  Y  Y3  1  0.33333336  0.66666668  0.25000000  1.0
+  Ir  Ir4  1  0.66666667  0.33333333  0.25000000  1.0
+  Ir  Ir5  1  0.33333334  0.66666668  0.74999999  1.0
+  O  O6  1  0.95752478  0.32473003  0.13410613  1.0
+  O  O7  1  0.67526997  0.63279476  0.13410615  1.0
+  O  O8  1  0.63279479  0.95752481  0.86589383  1.0
+  O  O9  1  0.04247521  0.67526997  0.86589387  1.0
+  O  O10  1  0.63279477  0.67526997  0.63410615  1.0
+  O  O11  1  0.32473000  0.95752478  0.63410618  1.0
+  O  O12  1  0.04247521  0.36720520  0.63410619  1.0
+  O  O13  1  0.32473003  0.36720524  0.86589386  1.0
+  O  O14  1  0.95752478  0.63279475  0.36589386  1.0
+  O  O15  1  0.36720525  0.32473005  0.36589386  1.0
+  O  O16  1  0.67526996  0.04247521  0.36589386  1.0
+  O  O17  1  0.36720525  0.04247520  0.13410613  1.0

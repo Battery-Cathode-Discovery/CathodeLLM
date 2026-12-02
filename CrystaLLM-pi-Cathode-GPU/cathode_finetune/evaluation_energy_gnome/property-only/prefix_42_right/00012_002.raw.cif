@@ -1,0 +1,46 @@
+
+data_Ca4Y4Ag4F28
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Y 1.2200 1.8000 1.0400
+ Ag 1.9300 1.6000 1.0867
+ F 3.9800 0.5000 0.7050
+
+_symmetry_space_group_name_H-M Cmcm
+_cell_length_a 6.9591
+_cell_length_b 11.0941
+_cell_length_c 8.2077
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 63
+_chemical_formula_structural CaYAgF7
+_chemical_formula_sum 'Ca4 Y4 Ag4 F28'
+_cell_volume 633.8238
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 4 0.0000 0.0000 0.0000 1.0
+ Y Y1 4 0.0000 0.2973 0.2500 1.0
+ Ag Ag2 4 0.0000 0.2956 0.7500 1.0
+ F F3 8 0.0000 0.2018 0.0166 1.0
+ F F4 8 0.1789 0.3550 0.7500 1.0
+ F F5 8 0.2126 0.1329 0.7500 1.0
+ F F6 4 0.0000 0.0670 0.2500 1.0
+

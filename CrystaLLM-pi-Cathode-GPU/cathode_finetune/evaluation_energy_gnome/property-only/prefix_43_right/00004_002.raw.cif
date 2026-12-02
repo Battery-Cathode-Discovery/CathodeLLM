@@ -1,0 +1,53 @@
+
+data_Sc20Al4Zn4Ru12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Sc 1.3600 1.6000 0.8850
+ Al 1.6100 1.2500 0.6750
+ Zn 1.6500 1.3500 0.8800
+ Ru 2.2000 1.3000 0.6610
+
+_symmetry_space_group_name_H-M Cm
+_cell_length_a 8.4518
+_cell_length_b 12.8420
+_cell_length_c 8.4524
+_cell_angle_alpha 90.0000
+_cell_angle_beta 119.9727
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 8
+_chemical_formula_structural Sc5AlZnRu3
+_chemical_formula_sum 'Sc20 Al4 Zn4 Ru12'
+_cell_volume 794.7991
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Sc Sc0 4 0.0002 0.1447 0.1918 1.0
+ Sc Sc1 4 0.0003 0.1341 0.8064 1.0
+ Sc Sc2 4 0.1857 0.1913 0.5002 1.0
+ Sc Sc3 4 0.3057 0.3080 0.9985 1.0
+ Sc Sc4 2 0.1905 0.5000 0.5023 1.0
+ Sc Sc5 2 0.3558 0.0000 0.5026 1.0
+ Al Al6 2 0.1745 0.5000 0.1614 1.0
+ Al Al7 2 0.3354 0.0000 0.8333 1.0
+ Zn Zn8 2 0.4996 0.5000 0.8280 1.0
+ Zn Zn9 2 0.4996 0.5000 0.1752 1.0
+ Ru Ru10 4 0.2022 0.3341 0.6977 1.0
+ Ru Ru11 4 0.2973 0.3353 0.3008 1.0
+ Ru Ru12 2 0.1804 0.0000 0.1804 1.0
+ Ru Ru13 2 0.3185 0.0000 0.8296 1.0
+

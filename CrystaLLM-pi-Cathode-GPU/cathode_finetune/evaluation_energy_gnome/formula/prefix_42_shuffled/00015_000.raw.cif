@@ -1,0 +1,49 @@
+
+data_Er48Al12Pd9Ru3
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Er 1.2400 1.7500 1.0300
+ Al 1.6100 1.2500 0.6750
+ Pd 2.2000 1.4000 0.8462
+ Ru 2.2000 1.3000 0.6610
+
+_symmetry_space_group_name_H-M R3m
+_cell_length_a 9.4682
+_cell_length_b 9.4682
+_cell_length_c 23.3762
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 160
+_chemical_formula_structural Er16Al4Pd3Ru
+_chemical_formula_sum 'Er48 Al12 Pd9 Ru3'
+_cell_volume 1816.6375
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Er Er0 9 0.0774 0.5387 0.7319 1.0
+ Er Er1 9 0.0848 0.5424 0.9792 1.0
+ Er Er2 9 0.1977 0.3953 0.4499 1.0
+ Er Er3 9 0.2069 0.4138 0.6034 1.0
+ Er Er4 9 0.2081 0.4161 0.8544 1.0
+ Er Er5 3 0.0000 0.0000 0.6438 1.0
+ Al Al6 9 0.2067 0.1033 0.5261 1.0
+ Al Al7 3 0.0000 0.0000 0.4224 1.0
+ Pd Pd8 9 0.0509 0.5255 0.3816 1.0
+ Ru Ru9 3 0.0000 0.0000 0.8567 1.0
+

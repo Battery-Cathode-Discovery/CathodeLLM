@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_CsK2AlSb2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.34094025
+_cell_length_b   14.91028822
+_cell_length_c   7.37350844
+_cell_angle_alpha   89.99998601
+_cell_angle_beta   90.00000151
+_cell_angle_gamma   89.99999289
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsK2AlSb2
+_chemical_formula_sum   'Cs4 K8 Al4 Sb8'
+_cell_volume   1026.95358213
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.50000000  0.00000000  0.75000000  1.0
+  Cs  Cs1  1  0.50000000  -0.00000000  0.25000000  1.0
+  Cs  Cs2  1  0.00000001  0.50000000  0.25000000  1.0
+  Cs  Cs3  1  0.00000000  0.50000000  0.74999999  1.0
+  K  K4  1  0.67062672  0.31339872  0.49999999  1.0
+  K  K5  1  0.32937328  0.68660129  0.50000000  1.0
+  K  K6  1  0.32937328  0.31339872  -0.00000001  1.0
+  K  K7  1  0.82937328  0.18660128  0.00000000  1.0
+  K  K8  1  0.82937327  0.81339871  0.50000000  1.0
+  K  K9  1  0.17062673  0.81339871  0.00000001  1.0
+  K  K10  1  0.17062672  0.18660129  0.50000001  1.0
+  K  K11  1  0.67062672  0.68660128  0.00000001  1.0
+  Al  Al12  1  0.50000000  0.50000000  0.75000000  1.0
+  Al  Al13  1  0.49999999  0.50000000  0.25000000  1.0
+  Al  Al14  1  0.00000000  0.00000000  0.25000001  1.0
+  Al  Al15  1  -0.00000000  0.00000000  0.75000000  1.0
+  Sb  Sb16  1  0.66726217  0.40692608  -0.00000000  1.0
+  Sb  Sb17  1  0.33273783  0.59307392  -0.00000001  1.0
+  Sb  Sb18  1  0.33273783  0.40692608  0.50000001  1.0
+  Sb  Sb19  1  0.83273784  0.09307392  0.50000001  1.0
+  Sb  Sb20  1  0.83273783  0.90692608  -0.00000000  1.0
+  Sb  Sb21  1  0.16726217  0.90692608  0.49999998  1.0
+  Sb  Sb22  1  0.16726216  0.09307391  -0.00000001  1.0
+  Sb  Sb23  1  0.66726217  0.59307391  0.50000000  1.0

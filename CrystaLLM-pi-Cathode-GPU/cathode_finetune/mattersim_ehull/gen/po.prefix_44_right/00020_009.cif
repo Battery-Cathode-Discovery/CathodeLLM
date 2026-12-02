@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Y2Hf5AlSb5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.89500000
+_cell_length_b   15.19130000
+_cell_length_c   8.22900000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y2Hf5AlSb5
+_chemical_formula_sum   'Y4 Hf10 Al2 Sb10'
+_cell_volume   736.92927939
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.50000000  0.87690000  0.87710000  1.0
+  Y  Y0  1  0.50000000  0.62310000  0.37710000  1.0
+  Y  Y0  1  0.50000000  0.12310000  0.87710000  1.0
+  Y  Y0  1  0.50000000  0.37690000  0.37710000  1.0
+  Hf  Hf1  1  0.24890000  0.83720000  0.49970000  1.0
+  Hf  Hf1  1  0.24890000  0.66280000  0.99970000  1.0
+  Hf  Hf1  1  0.75110000  0.83720000  0.49970000  1.0
+  Hf  Hf1  1  0.75110000  0.16280000  0.49970000  1.0
+  Hf  Hf1  1  0.24890000  0.16280000  0.49970000  1.0
+  Hf  Hf1  1  0.75110000  0.33720000  0.99970000  1.0
+  Hf  Hf1  1  0.75110000  0.66280000  0.99970000  1.0
+  Hf  Hf1  1  0.24890000  0.33720000  0.99970000  1.0
+  Hf  Hf2  1  0.00000000  0.00000000  0.74740000  1.0
+  Hf  Hf2  1  0.00000000  0.50000000  0.24740000  1.0
+  Al  Al3  1  0.00000000  0.00000000  0.39120000  1.0
+  Al  Al3  1  0.00000000  0.50000000  0.89120000  1.0
+  Sb  Sb4  1  0.00000000  0.80460000  0.80650000  1.0
+  Sb  Sb4  1  0.00000000  0.69540000  0.30650000  1.0
+  Sb  Sb4  1  0.00000000  0.19540000  0.80650000  1.0
+  Sb  Sb4  1  0.00000000  0.30460000  0.30650000  1.0
+  Sb  Sb5  1  0.50000000  0.80430000  0.19700000  1.0
+  Sb  Sb5  1  0.50000000  0.69570000  0.69700000  1.0
+  Sb  Sb5  1  0.50000000  0.19570000  0.19700000  1.0
+  Sb  Sb5  1  0.50000000  0.30430000  0.69700000  1.0
+  Sb  Sb6  1  0.50000000  0.00000000  0.59650000  1.0
+  Sb  Sb6  1  0.50000000  0.50000000  0.09650000  1.0

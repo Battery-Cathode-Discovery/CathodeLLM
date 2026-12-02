@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Cs3KCr2F9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.34405412
+_cell_length_b   6.34404210
+_cell_length_c   7.91512624
+_cell_angle_alpha   90.00064912
+_cell_angle_beta   89.99967243
+_cell_angle_gamma   120.00016014
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs3KCr2F9
+_chemical_formula_sum   'Cs3 K1 Cr2 F9'
+_cell_volume   275.88031441
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.33333326  0.66666830  0.65793489  1.0
+  Cs  Cs1  1  0.66666677  0.33333961  0.34206510  1.0
+  Cs  Cs2  1  0.00000001  0.00000489  0.00000001  1.0
+  K  K3  1  -0.00000000  0.00000481  0.50000000  1.0
+  Cr  Cr4  1  0.33333327  0.66667708  0.14508592  1.0
+  Cr  Cr5  1  0.66666670  0.33333567  0.85491408  1.0
+  F  F6  1  0.18954226  0.81049675  0.28920716  1.0
+  F  F7  1  0.18951812  0.37907532  0.28921224  1.0
+  F  F8  1  0.37906040  0.18955518  0.71079031  1.0
+  F  F9  1  0.81044304  0.18950455  0.71078964  1.0
+  F  F10  1  0.62093959  0.81048432  0.28920969  1.0
+  F  F11  1  0.81049662  0.62094071  0.71079094  1.0
+  F  F12  1  -0.00000002  0.49999976  0.00000000  1.0
+  F  F13  1  0.50000482  0.50000892  0.00000324  1.0
+  F  F14  1  0.49999519  0.00000414  -0.00000322  1.0

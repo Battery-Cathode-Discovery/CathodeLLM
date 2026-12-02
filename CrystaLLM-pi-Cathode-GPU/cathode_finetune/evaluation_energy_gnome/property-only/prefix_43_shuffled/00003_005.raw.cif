@@ -1,0 +1,48 @@
+
+data_Tb20Al2Sn2Bi8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Tb 1.1000 1.7500 0.9815
+ Al 1.6100 1.2500 0.6750
+ Sn 1.9600 1.4500 0.8300
+ Bi 2.0200 1.6000 1.0350
+
+_symmetry_space_group_name_H-M Amm2
+_cell_length_a 6.4735
+_cell_length_b 15.7930
+_cell_length_c 9.1060
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 38
+_chemical_formula_structural Tb10AlSnBi4
+_chemical_formula_sum 'Tb20 Al2 Sn2 Bi8'
+_cell_volume 932.4073
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Tb Tb0 8 0.2493 0.1612 0.4986 1.0
+ Tb Tb1 4 0.0000 0.1139 0.8743 1.0
+ Tb Tb2 4 0.5000 0.1183 0.1267 1.0
+ Tb Tb3 2 0.0000 0.0000 0.2470 1.0
+ Tb Tb4 2 0.5000 0.0000 0.7555 1.0
+ Al Al5 2 0.5000 0.0000 0.3977 1.0
+ Sn Sn6 2 0.0000 0.0000 0.6067 1.0
+ Bi Bi7 4 0.0000 0.1959 0.1939 1.0
+ Bi Bi8 4 0.5000 0.1959 0.8063 1.0
+

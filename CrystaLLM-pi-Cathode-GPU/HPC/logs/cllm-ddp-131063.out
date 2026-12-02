@@ -1,0 +1,41 @@
+==========================================
+SLURM_CLUSTER_NAME = rudra20pf-hpc
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = [redacted]
+SLURM_JOB_ID = 131063
+SLURM_JOB_NAME = cllm-ddp
+SLURM_JOB_NODELIST = cbgpu[0131-0134,0227-0230,0269-0270]
+SLURM_JOB_USER = [redacted]
+SLURM_JOB_UID = 90170
+SLURM_JOB_PARTITION = gpu-small
+SLURM_TASK_PID = 730793
+SLURM_SUBMIT_DIR = CrystaLLM-pi-Cathode-GPU/HPC
+SLURM_CPUS_ON_NODE = 24
+SLURM_NTASKS = 10
+SLURM_TASK_PID = 730793
+==========================================
+Job 131063 on cbgpu[0131-0134,0227-0230,0269-0270] | 10 GPUs | master cbgpu0131 | runs: domain_42 prefix_42 domain_43 prefix_43 domain_44 prefix_44
+data CrystaLLM-pi-Cathode-GPU/cathode_finetune/data/prepared_energy_gnome | runs CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome | HF_HOME /cluster/scratch/hf_cache
+2026-11-23 15:35:43 domain_42: fresh on 10 GPUs -> CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/domain_42 (log logs/train-domain_42-131063.log)
+2026-11-23 15:53:58 domain_42: complete  eval_loss 0.2448890656232834
+2026-11-23 15:53:58 prefix_42: fresh on 10 GPUs -> CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/prefix_42 (log logs/train-prefix_42-131063.log)
+2026-11-23 16:17:13 prefix_42: complete  eval_loss 0.24549999833106995
+2026-11-23 16:17:13 domain_43: fresh on 10 GPUs -> CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/domain_43 (log logs/train-domain_43-131063.log)
+2026-11-23 16:43:37 domain_43: complete  eval_loss 0.24488255381584167
+2026-11-23 16:43:37 prefix_43: fresh on 10 GPUs -> CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/prefix_43 (log logs/train-prefix_43-131063.log)
+2026-11-23 17:05:11 prefix_43: complete  eval_loss 0.24544252455234528
+2026-11-23 17:05:11 domain_44: fresh on 10 GPUs -> CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/domain_44 (log logs/train-domain_44-131063.log)
+2026-11-23 17:25:30 domain_44: complete  eval_loss 0.24477028846740723
+2026-11-23 17:25:30 prefix_44: fresh on 10 GPUs -> CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/prefix_44 (log logs/train-prefix_44-131063.log)
+2026-11-23 17:54:07 prefix_44: complete  eval_loss 0.24541041254997253
+Run status:
+  domain_42: done
+  prefix_42: done
+  domain_43: done
+  prefix_43: done
+  domain_44: done
+  prefix_44: done

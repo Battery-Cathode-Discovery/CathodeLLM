@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_La10AlPb6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.81971806
+_cell_length_b   9.81971786
+_cell_length_c   6.89323436
+_cell_angle_alpha   90.00000498
+_cell_angle_beta   90.00000697
+_cell_angle_gamma   119.99999612
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La10AlPb6
+_chemical_formula_sum   'La10 Al1 Pb6'
+_cell_volume   575.64100309
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.00000001  0.26541771  0.24675420  1.0
+  La  La1  1  0.73458230  0.73458230  0.24675419  1.0
+  La  La2  1  0.73458230  -0.00000001  0.75324581  1.0
+  La  La3  1  -0.00000001  0.73458229  0.75324580  1.0
+  La  La4  1  0.26541770  0.00000001  0.24675420  1.0
+  La  La5  1  0.26541771  0.26541771  0.75324582  1.0
+  La  La6  1  0.66666666  0.33333333  0.00000000  1.0
+  La  La7  1  0.33333333  0.66666665  -0.00000000  1.0
+  La  La8  1  0.66666666  0.33333334  0.50000000  1.0
+  La  La9  1  0.33333334  0.66666668  0.50000000  1.0
+  Al  Al10  1  -0.00000000  -0.00000000  -0.00000001  1.0
+  Pb  Pb11  1  0.00000000  0.38319288  0.74777788  1.0
+  Pb  Pb12  1  0.61680712  0.61680712  0.74777788  1.0
+  Pb  Pb13  1  0.61680713  -0.00000000  0.25222212  1.0
+  Pb  Pb14  1  0.00000001  0.61680712  0.25222212  1.0
+  Pb  Pb15  1  0.38319287  0.00000001  0.74777788  1.0
+  Pb  Pb16  1  0.38319287  0.38319287  0.25222211  1.0

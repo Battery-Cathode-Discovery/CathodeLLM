@@ -1,0 +1,45 @@
+
+data_Cs3Mg2In1Br9
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Mg 1.3100 1.5000 0.8600
+ In 1.7800 1.5500 0.9400
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M P-3m1
+_cell_length_a 7.7905
+_cell_length_b 7.7905
+_cell_length_c 9.6738
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 164
+_chemical_formula_structural Cs3Mg2InBr9
+_chemical_formula_sum 'Cs3 Mg2 In1 Br9'
+_cell_volume 508.2520
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.3333 0.6667 0.6683 1.0
+ Cs Cs1 1 0.0000 0.0000 0.0000 1.0
+ Mg Mg2 2 0.3333 0.6667 0.1560 1.0
+ In In3 1 0.0000 0.0000 0.5000 1.0
+ Br Br4 6 0.1703 0.3406 0.3289 1.0
+ Br Br5 3 0.0000 0.5000 0.0000 1.0
+

@@ -1,0 +1,33 @@
+wandb/
+__pycache__/
+model_ckpts/
+_utils/_evaluation/evaluation_files/
+HF-databases/
+__comp_metrics/
+API_keys.jsonc
+optuna_hpsearch_cllmv2.db
+benchmark_metrics.csv
+_utils/_evaluation_conditional/evaluation_files/
+_models/Slider_model copy.py
+_utils/_evaluation_og/lematerial-small-ppo_gen.parquet
+logs/
+# .github/
+notebooks/Z_rsync.ipynb
+.exclude-rsync.txt
+/data/*
+/outputs/
+*ignore.txt
+__amil_xrd__/
+.env
+.ignore/
+docker/.env
+.tmp/
+.vscode/
+.pytest_cache/
+CLAUDE.md
+*.egg-info/
+build/
+dist/
+tests/artifacts/
+fontlist-v390.json
+site/

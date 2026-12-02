@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_RbAlSiP2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.95025162
+_cell_length_b   8.67706429
+_cell_length_c   10.10857637
+_cell_angle_alpha   71.92502249
+_cell_angle_beta   69.54745558
+_cell_angle_gamma   71.50548815
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbAlSiP2
+_chemical_formula_sum   'Rb4 Al4 Si4 P8'
+_cell_volume   603.82936485
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.89343654  0.79279999  0.68506921  1.0
+  Rb  Rb1  1  0.10656342  0.20719999  0.31493081  1.0
+  Rb  Rb2  1  0.66153342  0.17229598  0.15117721  1.0
+  Rb  Rb3  1  0.33846656  0.82770403  0.84882284  1.0
+  Al  Al4  1  1.03341502  0.67446005  0.18900340  1.0
+  Al  Al5  1  -0.03341504  0.32553998  0.81099666  1.0
+  Al  Al6  1  0.62075968  0.59138581  0.22203688  1.0
+  Al  Al7  1  0.37924032  0.40861414  0.77796306  1.0
+  Si  Si8  1  0.76214363  0.27351937  0.66875554  1.0
+  Si  Si9  1  0.23785637  0.72648052  0.33124449  1.0
+  Si  Si10  1  0.62541523  0.38527752  0.47080500  1.0
+  Si  Si11  1  0.37458479  0.61472276  0.52919500  1.0
+  P  P12  1  0.90781197  0.61896206  1.03833809  1.0
+  P  P13  1  0.09218809  0.38103780  -0.03833810  1.0
+  P  P14  1  0.96063928  0.87238221  0.31803099  1.0
+  P  P15  1  0.03936077  0.12761773  0.68196909  1.0
+  P  P16  1  0.65153450  0.45834952  0.81184495  1.0
+  P  P17  1  0.34846548  0.54165036  0.18815506  1.0
+  P  P18  1  0.53392220  0.17079245  0.66985912  1.0
+  P  P19  1  0.46607777  0.82920775  0.33014071  1.0

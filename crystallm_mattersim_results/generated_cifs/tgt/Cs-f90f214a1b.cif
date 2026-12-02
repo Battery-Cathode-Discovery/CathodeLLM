@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_CsCr(PO3)4
+_symmetry_space_group_name_H-M   C2/m
+_cell_length_a   17.30464778
+_cell_length_b   12.77040657
+_cell_length_c   5.28267316
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   101.70051732
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   12
+_chemical_formula_structural   CsCr(PO3)4
+_chemical_formula_sum   'Cs4 Cr4 P16 O48'
+_cell_volume   1143.14662745
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, -z'
+  3  '-x, y, -z'
+  4  'x, -y, z'
+  5  'x+1/2, y+1/2, z'
+  6  '-x+1/2, -y+1/2, -z'
+  7  '-x+1/2, y+1/2, -z'
+  8  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  4  0.10150700  0.50000000  0.76298700  1.0
+  Cr  Cr1  4  0.25000000  0.25000000  0.00000000  1.0
+  P  P2  8  0.07721450  0.26820350  0.16030500  1.0
+  P  P3  8  0.18974050  0.11880050  0.46259800  1.0
+  O  O4  8  0.05593950  0.36532350  0.28256100  1.0
+  O  O5  8  0.10737000  0.17752300  0.37528800  1.0
+  O  O6  8  0.13636400  0.27613100  0.98380400  1.0
+  O  O7  8  0.21874700  0.12905600  0.74991900  1.0
+  O  O8  8  0.24747850  0.14971150  0.29519600  1.0
+  O  O9  4  0.00000000  0.20811400  0.00000000  1.0
+  O  O10  4  0.16182800  0.00000000  0.39972400  1.0

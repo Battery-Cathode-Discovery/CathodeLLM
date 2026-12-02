@@ -1,0 +1,41 @@
+
+data_Pr4Sm2Ga4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Pr 1.1300 1.8500 1.0600
+ Sm 1.1700 1.8500 1.2290
+ Ga 1.8100 1.3000 0.7600
+
+_symmetry_space_group_name_H-M P4/mbm
+_cell_length_a 7.8487
+_cell_length_b 7.8487
+_cell_length_c 4.5837
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 127
+_chemical_formula_structural Pr2SmGa2
+_chemical_formula_sum 'Pr4 Sm2 Ga4'
+_cell_volume 281.2336
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Pr Pr0 4 0.1754 0.6754 0.5000 1
+ Sm Sm1 2 0.0000 0.0000 0.0000 1
+ Ga Ga2 4 0.1176 0.3824 0.0000 1
+

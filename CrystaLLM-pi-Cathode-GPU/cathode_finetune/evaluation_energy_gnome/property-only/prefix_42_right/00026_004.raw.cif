@@ -1,0 +1,45 @@
+
+data_Zr4Al4Mo8Se24
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Zr 1.3300 1.5500 0.8600
+ Al 1.6100 1.2500 0.6750
+ Mo 2.1600 1.4500 0.7750
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M C2/c
+_cell_length_a 13.0263
+_cell_length_b 11.0694
+_cell_length_c 6.5306
+_cell_angle_alpha 90.0000
+_cell_angle_beta 103.9042
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 15
+_chemical_formula_structural ZrAl(MoSe3)2
+_chemical_formula_sum 'Zr4 Al4 Mo8 Se24'
+_cell_volume 913.6437
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Zr Zr0 4 0.0000 0.0896 0.7500 1.0
+ Al Al1 4 0.0000 0.2651 0.2500 1.0
+ Mo Mo2 8 0.2103 0.0801 0.5433 1.0
+ Se Se3 8 0.1061 0.4161 0.6351 1.0
+ Se Se4 8 0.1208 0.2483 0.0688 1.0
+ Se Se5 8 0.1324 0.0924 0.2894 1.0
+

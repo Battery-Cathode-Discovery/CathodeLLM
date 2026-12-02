@@ -1,0 +1,45 @@
+
+data_K1Sm1Nb6Se12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ K 0.8200 2.2000 1.5200
+ Sm 1.1700 1.8500 1.2290
+ Nb 1.6000 1.4500 0.8200
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P-31m
+_cell_length_a 6.0931
+_cell_length_b 6.0931
+_cell_length_c 16.1111
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 162
+_chemical_formula_structural KSm(NbSe2)6
+_chemical_formula_sum 'K1 Sm1 Nb6 Se12'
+_cell_volume 516.8512
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ K K0 1 0.0000 0.0000 0.5000 1.0
+ Sm Sm1 1 0.0000 0.0000 0.0000 1.0
+ Nb Nb2 4 0.3333 0.6667 0.2306 1.0
+ Nb Nb3 2 0.0000 0.0000 0.2295 1.0
+ Se Se4 6 0.0000 0.3359 0.3304 1.0
+ Se Se5 6 0.0000 0.3399 0.1220 1.0
+

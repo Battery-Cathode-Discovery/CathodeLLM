@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Tb3CuRu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.71990701
+_cell_length_b   7.44918637
+_cell_length_c   7.91545416
+_cell_angle_alpha   89.99999606
+_cell_angle_beta   110.51107337
+_cell_angle_gamma   90.00000353
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb3CuRu
+_chemical_formula_sum   'Tb12 Cu4 Ru4'
+_cell_volume   481.56261764
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.14959052  0.81147610  0.53075728  1.0
+  Tb  Tb1  1  0.85040948  0.18852389  0.46924272  1.0
+  Tb  Tb2  1  0.85040950  0.31147610  0.96924274  1.0
+  Tb  Tb3  1  0.14959049  0.68852388  0.03075727  1.0
+  Tb  Tb4  1  0.22930776  0.34211512  0.39300737  1.0
+  Tb  Tb5  1  0.77069223  0.65788492  0.60699261  1.0
+  Tb  Tb6  1  0.77069225  0.84211512  0.10699264  1.0
+  Tb  Tb7  1  0.22930776  0.15788488  0.89300738  1.0
+  Tb  Tb8  1  0.46621397  0.98656445  0.28312059  1.0
+  Tb  Tb9  1  0.53378602  0.01343555  0.71687940  1.0
+  Tb  Tb10  1  0.53378600  0.48656445  0.21687939  1.0
+  Tb  Tb11  1  0.46621400  0.51343555  0.78312060  1.0
+  Cu  Cu12  1  0.08801381  0.47014978  0.67224538  1.0
+  Cu  Cu13  1  0.91198619  0.52985023  0.32775461  1.0
+  Cu  Cu14  1  0.91198618  0.97014978  0.82775462  1.0
+  Cu  Cu15  1  0.08801382  0.02985021  0.17224538  1.0
+  Ru  Ru16  1  0.40306253  0.82245794  0.94086015  1.0
+  Ru  Ru17  1  0.59693748  0.17754206  0.05913985  1.0
+  Ru  Ru18  1  0.59693748  0.32245795  0.55913986  1.0
+  Ru  Ru19  1  0.40306252  0.67754205  0.44086014  1.0

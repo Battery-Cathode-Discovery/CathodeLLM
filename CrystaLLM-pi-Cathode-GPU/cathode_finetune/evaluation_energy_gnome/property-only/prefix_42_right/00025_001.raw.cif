@@ -1,0 +1,51 @@
+
+data_Y4Hf3Al1Pt4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Hf 1.3000 1.5500 0.8500
+ Al 1.6100 1.2500 0.6750
+ Pt 2.2800 1.3500 0.8050
+
+_symmetry_space_group_name_H-M Pm
+_cell_length_a 7.0243
+_cell_length_b 4.6043
+_cell_length_c 8.2482
+_cell_angle_alpha 90.0000
+_cell_angle_beta 93.6697
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 6
+_chemical_formula_structural Y4Hf3AlPt4
+_chemical_formula_sum 'Y4 Hf3 Al1 Pt4'
+_cell_volume 266.0928
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 1 0.0361 0.5000 0.3258 1.0
+ Y Y1 1 0.4718 0.0000 0.8179 1.0
+ Y Y2 1 0.5154 0.5000 0.1841 1.0
+ Y Y3 1 0.9866 0.0000 0.6628 1.0
+ Hf Hf4 1 0.3635 0.0000 0.4301 1.0
+ Hf Hf5 1 0.6388 0.5000 0.5675 1.0
+ Hf Hf6 1 0.8632 0.0000 0.0703 1.0
+ Al Al7 1 0.1437 0.5000 0.9285 1.0
+ Pt Pt8 1 0.2280 0.0000 0.1115 1.0
+ Pt Pt9 1 0.2695 0.5000 0.6158 1.0
+ Pt Pt10 1 0.7309 0.0000 0.3921 1.0
+ Pt Pt11 1 0.7742 0.5000 0.8993 1.0
+

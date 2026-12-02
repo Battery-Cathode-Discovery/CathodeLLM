@@ -1,0 +1,45 @@
+
+data_Cs4K4Sb4S12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ K 0.8200 2.2000 1.5200
+ Sb 2.0500 1.4500 0.8300
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M P2_1/c
+_cell_length_a 9.8256
+_cell_length_b 9.0312
+_cell_length_c 9.7223
+_cell_angle_alpha 90.0000
+_cell_angle_beta 104.6304
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 14
+_chemical_formula_structural CsKSbS3
+_chemical_formula_sum 'Cs4 K4 Sb4 S12'
+_cell_volume 833.9272
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0853 0.2481 0.0318 1.0
+ K K1 4 0.3202 0.5964 0.4033 1.0
+ Sb Sb2 4 0.3816 0.0647 0.3357 1.0
+ S S3 4 0.1860 0.5571 0.7450 1.0
+ S S4 4 0.2199 0.5632 0.0896 1.0
+ S S5 4 0.4630 0.2127 0.7789 1.0
+

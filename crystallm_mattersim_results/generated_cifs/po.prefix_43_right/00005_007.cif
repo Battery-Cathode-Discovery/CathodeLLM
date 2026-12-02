@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_YTe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.50180000
+_cell_length_b   15.73990000
+_cell_length_c   18.75080000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YTe
+_chemical_formula_sum   'Y10 Te10'
+_cell_volume   2509.18483811
+_cell_formula_units_Z   10
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.58530000  0.16110000  0.51100000  1.0
+  Y  Y0  1  0.08530000  0.66110000  0.51100000  1.0
+  Y  Y0  1  0.58530000  0.83890000  0.51100000  1.0
+  Y  Y0  1  0.08530000  0.33890000  0.51100000  1.0
+  Y  Y1  1  0.79050000  0.31930000  0.48150000  1.0
+  Y  Y1  1  0.29050000  0.81930000  0.48150000  1.0
+  Y  Y1  1  0.79050000  0.68070000  0.48150000  1.0
+  Y  Y1  1  0.29050000  0.18070000  0.48150000  1.0
+  Y  Y2  1  0.91370000  0.00000000  0.51740000  1.0
+  Y  Y2  1  0.41370000  0.50000000  0.51740000  1.0
+  Te  Te3  1  0.60240000  0.35220000  0.59570000  1.0
+  Te  Te3  1  0.10240000  0.85220000  0.59570000  1.0
+  Te  Te3  1  0.60240000  0.64780000  0.59570000  1.0
+  Te  Te3  1  0.10240000  0.14780000  0.59570000  1.0
+  Te  Te4  1  0.70220000  0.14650000  0.39320000  1.0
+  Te  Te4  1  0.20220000  0.64650000  0.39320000  1.0
+  Te  Te4  1  0.70220000  0.85350000  0.39320000  1.0
+  Te  Te4  1  0.20220000  0.35350000  0.39320000  1.0
+  Te  Te5  1  0.75690000  0.50000000  0.41860000  1.0
+  Te  Te5  1  0.25690000  0.00000000  0.41860000  1.0

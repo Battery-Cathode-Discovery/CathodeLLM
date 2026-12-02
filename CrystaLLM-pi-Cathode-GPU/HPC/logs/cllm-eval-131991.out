@@ -1,0 +1,44 @@
+==========================================
+SLURM_CLUSTER_NAME = rudra20pf-hpc
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = [redacted]
+SLURM_JOB_ID = 131991
+SLURM_JOB_NAME = cllm-eval
+SLURM_JOB_NODELIST = cbgpu[0054,0061,0066,0161-0162,0238,0265-0266,0317,0320]
+SLURM_JOB_USER = [redacted]
+SLURM_JOB_UID = 90170
+SLURM_JOB_PARTITION = gpu-small
+SLURM_TASK_PID = 1552696
+SLURM_SUBMIT_DIR = CrystaLLM-pi-Cathode-GPU/HPC
+SLURM_CPUS_ON_NODE = 24
+SLURM_NTASKS = 10
+SLURM_TASK_PID = 1552696
+==========================================
+Job 131991 on cbgpu[0054,0061,0066,0161-0162,0238,0265-0266,0317,0320] | work CrystaLLM-pi-Cathode-GPU/cathode_finetune
+evaluation cases still missing: 0 / 24
+Prepared split sizes: {'test': 2742, 'train': 12792, 'validation': 2736}
+Using completed training run CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/domain_42
+Using completed training run CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/prefix_42
+Using completed training run CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/domain_43
+Using completed training run CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/prefix_43
+Using completed training run CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/domain_44
+Using completed training run CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/prefix_44
+Tokenizer validation passed: token vocabulary is consistent.
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome/property-only/base_42/candidate_results.parquet
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome/property-only/domain_42/candidate_results.parquet
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome/property-only/prefix_42_right/candidate_results.parquet
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome/property-only/prefix_42_shuffled/candidate_results.parquet
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome/property-only/base_43/candidate_results.parquet
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome/property-only/domain_43/candidate_results.parquet
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome/property-only/prefix_43_right/candidate_results.parquet
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome/property-only/prefix_43_shuffled/candidate_results.parquet
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome/property-only/base_44/candidate_results.parquet
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome/property-only/domain_44/candidate_results.parquet
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome/property-only/prefix_44_right/candidate_results.parquet
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome/property-only/prefix_44_shuffled/candidate_results.parquet
+Waiting for independent property estimates at CrystaLLM-pi-Cathode-GPU/cathode_finetune/discovery/targets_energy_gnome/candidate_results.parquet
+Full training and generation results: CrystaLLM-pi-Cathode-GPU/cathode_finetune/evaluation_energy_gnome

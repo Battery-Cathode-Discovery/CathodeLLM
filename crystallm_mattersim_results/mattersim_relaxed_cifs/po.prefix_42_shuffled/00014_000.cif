@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs3Rb(SbSe3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.30994816
+_cell_length_b   12.22597179
+_cell_length_c   8.22448397
+_cell_angle_alpha   90.00001609
+_cell_angle_beta   89.99999382
+_cell_angle_gamma   89.99999556
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs3Rb(SbSe3)2
+_chemical_formula_sum   'Cs6 Rb2 Sb4 Se12'
+_cell_volume   1036.68909287
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.42276488  0.32180824  -0.00000006  1.0
+  Cs  Cs1  1  0.92276488  0.17819185  0.50000008  1.0
+  Cs  Cs2  1  0.57723507  0.67819176  0.00000003  1.0
+  Cs  Cs3  1  0.07723510  0.82180818  0.49999996  1.0
+  Cs  Cs4  1  0.50000013  0.00000001  -0.00000002  1.0
+  Cs  Cs5  1  -0.00000001  0.50000002  0.50000002  1.0
+  Rb  Rb6  1  0.50000003  0.50000002  0.50000001  1.0
+  Rb  Rb7  1  -0.00000002  -0.00000004  0.00000002  1.0
+  Sb  Sb8  1  0.34203447  0.06490082  0.49999995  1.0
+  Sb  Sb9  1  0.84203442  0.43509918  0.00000006  1.0
+  Sb  Sb10  1  0.65796565  0.93509918  0.50000000  1.0
+  Sb  Sb11  1  0.15796551  0.56490084  -0.00000007  1.0
+  Se  Se12  1  0.28124855  0.62834301  0.24929034  1.0
+  Se  Se13  1  0.78124859  0.87165679  0.74929042  1.0
+  Se  Se14  1  0.78124856  0.87165674  0.25070960  1.0
+  Se  Se15  1  0.71875135  0.37165680  0.24929042  1.0
+  Se  Se16  1  0.21875138  0.12834311  0.25070961  1.0
+  Se  Se17  1  0.21875144  0.12834304  0.74929043  1.0
+  Se  Se18  1  0.28124858  0.62834315  0.75070960  1.0
+  Se  Se19  1  0.71875145  0.37165696  0.75070964  1.0
+  Se  Se20  1  0.44124754  0.82796803  0.50000005  1.0
+  Se  Se21  1  0.94124766  0.67203221  -0.00000003  1.0
+  Se  Se22  1  0.55875234  0.17203223  0.49999990  1.0
+  Se  Se23  1  0.05875244  0.32796788  0.00000003  1.0

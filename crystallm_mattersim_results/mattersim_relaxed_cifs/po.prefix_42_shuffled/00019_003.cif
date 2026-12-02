@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Rb3La(SbO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.40840451
+_cell_length_b   6.40840503
+_cell_length_c   8.34272576
+_cell_angle_alpha   89.99999913
+_cell_angle_beta   89.99999783
+_cell_angle_gamma   119.99999771
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb3La(SbO4)2
+_chemical_formula_sum   'Rb3 La1 Sb2 O8'
+_cell_volume   296.71430139
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.33333338  0.66666669  0.69932215  1.0
+  Rb  Rb1  1  0.66666664  0.33333331  0.30067785  1.0
+  Rb  Rb2  1  0.00000000  0.00000000  0.00000000  1.0
+  La  La3  1  -0.00000003  -0.00000003  0.50000002  1.0
+  Sb  Sb4  1  0.33333333  0.66666667  0.24211878  1.0
+  Sb  Sb5  1  0.66666665  0.33333334  0.75788122  1.0
+  O  O6  1  0.17295490  0.82704516  0.32842509  1.0
+  O  O7  1  0.17295492  0.34590976  0.32842509  1.0
+  O  O8  1  0.34590971  0.17295487  0.67157489  1.0
+  O  O9  1  0.82704511  0.17295485  0.67157490  1.0
+  O  O10  1  0.65409027  0.82704513  0.32842510  1.0
+  O  O11  1  0.82704510  0.65409025  0.67157491  1.0
+  O  O12  1  0.33333336  0.66666669  0.01799493  1.0
+  O  O13  1  0.66666666  0.33333332  0.98200507  1.0

@@ -1,0 +1,42 @@
+
+data_La18Sm3Y36
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ La 1.1000 1.9500 1.1720
+ Sm 1.1700 1.8500 1.2290
+ Y 1.2200 1.8000 1.0400
+
+_symmetry_space_group_name_H-M R-3m
+_cell_length_a 13.4428
+_cell_length_b 13.4428
+_cell_length_c 12.7493
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 166
+_chemical_formula_structural La6SmY12
+_chemical_formula_sum 'La18 Sm3 Y36'
+_cell_volume 1997.9504
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ La La0 18 0.0415 0.5208 0.6168 1.0
+ Sm Sm1 3 0.0000 0.0000 0.0000 1.0
+ Y Y2 18 0.0000 0.2563 0.5000 1.0
+ Y Y3 18 0.0912 0.1824 0.2629 1.0
+

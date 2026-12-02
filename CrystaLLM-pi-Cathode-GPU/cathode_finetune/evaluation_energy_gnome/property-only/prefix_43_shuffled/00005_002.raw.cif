@@ -1,0 +1,49 @@
+
+data_Ca2Nd2Y4W8N24
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Nd 1.1400 1.8500 1.2765
+ Y 1.2200 1.8000 1.0400
+ W 2.3600 1.3500 0.7667
+ N 3.0400 0.6500 0.6300
+
+_symmetry_space_group_name_H-M Amm2
+_cell_length_a 8.0006
+_cell_length_b 7.9157
+_cell_length_c 8.1224
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 38
+_chemical_formula_structural CaNdY2(WN3)4
+_chemical_formula_sum 'Ca2 Nd2 Y4 W8 N24'
+_cell_volume 514.9824
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 2 0.5000 0.0000 0.7040 1.0
+ Nd Nd1 2 0.0000 0.0000 0.2986 1.0
+ Y Y2 4 0.2424 0.0000 0.9937 1.0
+ W W3 8 0.2594 0.2428 0.5033 1.0
+ N N4 8 0.2451 0.2133 0.7534 1.0
+ N N5 4 0.0000 0.2147 0.0128 1.0
+ N N6 4 0.2263 0.0000 0.4915 1.0
+ N N7 4 0.3091 0.0000 0.1985 1.0
+ N N8 4 0.5000 0.2105 0.9989 1.0
+

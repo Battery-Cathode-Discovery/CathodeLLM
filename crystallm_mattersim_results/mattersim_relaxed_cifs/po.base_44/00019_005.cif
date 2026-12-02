@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_MgSbH
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.28505967
+_cell_length_b   7.19071449
+_cell_length_c   7.05551750
+_cell_angle_alpha   100.98100069
+_cell_angle_beta   133.72174491
+_cell_angle_gamma   88.89289338
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgSbH
+_chemical_formula_sum   'Mg2 Sb2 H2'
+_cell_volume   116.75261728
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.88124536  0.68603851  0.09764257  1.0
+  Mg  Mg1  1  0.11875465  0.31396149  0.90235743  1.0
+  Sb  Sb2  1  0.81182117  0.87926231  0.71623246  1.0
+  Sb  Sb3  1  0.18817885  0.12073770  0.28376752  1.0
+  H  H4  1  0.49797011  0.42228688  0.82438713  1.0
+  H  H5  1  0.50202985  0.57771312  0.17561289  1.0

@@ -1,0 +1,46 @@
+
+data_Y1Hf1Mo6S12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Hf 1.3000 1.5500 0.8500
+ Mo 2.1600 1.4500 0.7750
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M P312
+_cell_length_a 5.8192
+_cell_length_b 5.8192
+_cell_length_c 12.9615
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 149
+_chemical_formula_structural YHf(MoS2)6
+_chemical_formula_sum 'Y1 Hf1 Mo6 S12'
+_cell_volume 380.8510
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 1 0.3333 0.6667 0.0000 1.0
+ Hf Hf1 1 0.6667 0.3333 0.5000 1.0
+ Mo Mo2 2 0.0000 0.0000 0.2646 1.0
+ Mo Mo3 2 0.3333 0.6667 0.7359 1.0
+ Mo Mo4 2 0.6667 0.3333 0.7360 1.0
+ S S5 6 0.0011 0.3336 0.3829 1.0
+ S S6 6 0.3335 0.0039 0.1519 1.0
+

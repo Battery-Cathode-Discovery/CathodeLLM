@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_K3MnAlF12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.36727184
+_cell_length_b   7.14428260
+_cell_length_c   10.56032967
+_cell_angle_alpha   138.06482119
+_cell_angle_beta   99.52238323
+_cell_angle_gamma   107.98253835
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3MnAlF12
+_chemical_formula_sum   'K3 Mn1 Al1 F12'
+_cell_volume   314.33716032
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  -0.00115927  0.50087435  0.49963354  1.0
+  K  K1  1  0.50006688  -0.00002913  0.49993735  1.0
+  K  K2  1  0.50037423  0.49984113  0.00006007  1.0
+  Mn  Mn3  1  0.00006498  -0.00000981  -0.00001114  1.0
+  Al  Al4  1  0.49994072  0.50004283  0.50001489  1.0
+  F  F5  1  -0.08428416  0.53728237  0.74251963  1.0
+  F  F6  1  0.46102968  -0.15075197  0.67450046  1.0
+  F  F7  1  0.08448041  0.46277501  0.25740320  1.0
+  F  F8  1  0.53909880  0.15083847  0.32549871  1.0
+  F  F9  1  0.19624599  0.17578745  -0.01642408  1.0
+  F  F10  1  0.70072228  0.33516659  0.04997127  1.0
+  F  F11  1  0.29922456  0.66402501  -0.04945566  1.0
+  F  F12  1  0.80386707  0.82426479  0.01640555  1.0
+  F  F13  1  -0.20596144  -0.14272968  0.77625811  1.0
+  F  F14  1  0.20610073  0.14266161  0.22366396  1.0
+  F  F15  1  0.40633692  0.36755329  0.57649519  1.0
+  F  F16  1  0.59385164  0.63240770  0.42352895  1.0

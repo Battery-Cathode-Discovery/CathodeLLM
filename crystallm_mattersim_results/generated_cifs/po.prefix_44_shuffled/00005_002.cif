@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Pr6AlGa2PdRh3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.65430000
+_cell_length_b   13.21240000
+_cell_length_c   7.42110000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   109.68560000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pr6AlGa2PdRh3
+_chemical_formula_sum   'Pr12 Al2 Ga4 Pd2 Rh6'
+_cell_volume   706.64498296
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.72770000  0.30240000  0.81080000  1.0
+  Pr  Pr0  1  0.22770000  0.80240000  0.81080000  1.0
+  Pr  Pr0  1  0.72770000  0.69760000  0.81080000  1.0
+  Pr  Pr0  1  0.22770000  0.19760000  0.81080000  1.0
+  Pr  Pr1  1  0.77990000  0.19810000  0.18790000  1.0
+  Pr  Pr1  1  0.27990000  0.69810000  0.18790000  1.0
+  Pr  Pr1  1  0.77990000  0.80190000  0.18790000  1.0
+  Pr  Pr1  1  0.27990000  0.30190000  0.18790000  1.0
+  Pr  Pr2  1  0.63400000  0.00000000  0.38500000  1.0
+  Pr  Pr2  1  0.13400000  0.50000000  0.38500000  1.0
+  Pr  Pr3  1  0.89040000  0.50000000  0.61290000  1.0
+  Pr  Pr3  1  0.39040000  0.00000000  0.61290000  1.0
+  Al  Al4  1  0.50700000  0.50000000  0.00250000  1.0
+  Al  Al4  1  0.00700000  0.00000000  0.00250000  1.0
+  Ga  Ga5  1  0.50650000  0.11530000  0.99870000  1.0
+  Ga  Ga5  1  0.00650000  0.61530000  0.99870000  1.0
+  Ga  Ga5  1  0.50650000  0.88470000  0.99870000  1.0
+  Ga  Ga5  1  0.00650000  0.38470000  0.99870000  1.0
+  Pd  Pd6  1  0.72040000  0.50000000  0.23460000  1.0
+  Pd  Pd6  1  0.22040000  0.00000000  0.23460000  1.0
+  Rh  Rh7  1  0.82050000  0.12090000  0.77480000  1.0
+  Rh  Rh7  1  0.32050000  0.62090000  0.77480000  1.0
+  Rh  Rh7  1  0.82050000  0.87910000  0.77480000  1.0
+  Rh  Rh7  1  0.32050000  0.37910000  0.77480000  1.0
+  Rh  Rh8  1  0.88820000  0.00000000  0.23420000  1.0
+  Rh  Rh8  1  0.38820000  0.50000000  0.23420000  1.0

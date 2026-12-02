@@ -1,0 +1,41 @@
+
+data_Na4Mg4Ti8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Na 0.9300 1.8000 1.1600
+ Mg 1.3100 1.5000 0.8600
+ Ti 1.5400 1.4000 0.8517
+
+_symmetry_space_group_name_H-M I-42d
+_cell_length_a 7.8645
+_cell_length_b 7.8645
+_cell_length_c 5.2622
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 122
+_chemical_formula_structural NaMgTi2
+_chemical_formula_sum 'Na4 Mg4 Ti8'
+_cell_volume 325.3368
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Na Na0 4 0.0000 0.0000 0.5000 1
+ Mg Mg1 4 0.0000 0.0000 0.0000 1
+ Ti Ti2 8 0.2496 0.2500 0.6250 1
+

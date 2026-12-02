@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.98062771
+_cell_length_b   10.98062823
+_cell_length_c   11.24134213
+_cell_angle_alpha   90.00000180
+_cell_angle_beta   90.00000062
+_cell_angle_gamma   90.00000392
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1355.41572847
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.69382296  0.10024077  0.07055599  1.0
+  Cs  Cs1  1  0.60024077  0.80617703  0.42944400  1.0
+  Cs  Cs2  1  0.30617703  0.89975923  0.07055598  1.0
+  Cs  Cs3  1  0.89975926  0.69382297  0.92944399  1.0
+  Cs  Cs4  1  0.10024077  0.30617703  0.92944399  1.0
+  Cs  Cs5  1  0.80617703  0.39975924  0.57055598  1.0
+  Cs  Cs6  1  0.39975923  0.19382296  0.42944401  1.0
+  Cs  Cs7  1  0.19382298  0.60024078  0.57055601  1.0
+  Cs  Cs8  1  0.00000000  -0.00000001  0.66957681  1.0
+  Cs  Cs9  1  0.50000001  0.49999998  0.83042317  1.0
+  Cs  Cs10  1  -0.00000000  0.00000001  0.33042315  1.0
+  Cs  Cs11  1  0.50000000  0.50000000  0.16957684  1.0
+  Al  Al12  1  0.49999998  0.00000001  0.75000000  1.0
+  Al  Al13  1  -0.00000000  0.50000001  0.25000000  1.0
+  Te  Te14  1  0.68495944  0.08019916  0.59848680  1.0
+  Te  Te15  1  0.58019913  0.81504055  0.90151319  1.0
+  Te  Te16  1  0.31504058  0.91980087  0.59848683  1.0
+  Te  Te17  1  0.91980087  0.68495941  0.40151320  1.0
+  Te  Te18  1  0.08019913  0.31504060  0.40151320  1.0
+  Te  Te19  1  0.81504057  0.41980086  0.09848683  1.0
+  Te  Te20  1  0.41980085  0.18495941  0.90151318  1.0
+  Te  Te21  1  0.18495940  0.58019914  0.09848684  1.0
+  Br  Br22  1  -0.00000000  0.00000000  0.00000001  1.0
+  Br  Br23  1  0.50000000  0.50000000  0.49999999  1.0

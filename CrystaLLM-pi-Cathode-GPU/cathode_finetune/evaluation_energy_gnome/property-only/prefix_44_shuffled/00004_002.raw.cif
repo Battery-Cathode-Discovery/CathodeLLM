@@ -1,0 +1,53 @@
+
+data_Tb12Al1Si1Sn2
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Tb 1.1000 1.7500 0.9815
+ Al 1.6100 1.2500 0.6750
+ Si 1.9000 1.1000 0.5400
+ Sn 1.9600 1.4500 0.8300
+
+_symmetry_space_group_name_H-M Pm
+_cell_length_a 6.0127
+_cell_length_b 6.6088
+_cell_length_c 11.2879
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.1221
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 6
+_chemical_formula_structural Tb12AlSiSn2
+_chemical_formula_sum 'Tb12 Al1 Si1 Sn2'
+_cell_volume 447.5363
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Tb Tb0 2 0.1590 0.2458 0.8914 1.0
+ Tb Tb1 2 0.3373 0.2477 0.3950 1.0
+ Tb Tb2 2 0.6568 0.2463 0.6085 1.0
+ Tb Tb3 1 0.1577 0.5000 0.6020 1.0
+ Tb Tb4 1 0.1616 0.0000 0.6039 1.0
+ Tb Tb5 1 0.3453 0.0000 0.1060 1.0
+ Tb Tb6 1 0.6562 0.5000 0.8919 1.0
+ Tb Tb7 1 0.8377 0.0000 0.3962 1.0
+ Tb Tb8 1 0.8403 0.5000 0.1609 1.0
+ Tb Tb9 1 0.8438 0.0000 0.8981 1.0
+ Al Al10 1 0.4130 0.5000 0.1459 1.0
+ Si Si11 1 0.5854 0.0000 0.8551 1.0
+ Sn Sn12 1 0.0888 0.5000 0.3479 1.0
+ Sn Sn13 1 0.9112 0.0000 0.1523 1.0
+

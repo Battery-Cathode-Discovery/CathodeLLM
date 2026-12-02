@@ -1,0 +1,49 @@
+
+data_Rb6Ho1Er1Br12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Ho 1.2300 1.7500 1.0410
+ Er 1.2400 1.7500 1.0300
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M P2/m
+_cell_length_a 9.6107
+_cell_length_b 8.0773
+_cell_length_c 9.6135
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0101
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 10
+_chemical_formula_structural Rb6HoErBr12
+_chemical_formula_sum 'Rb6 Ho1 Er1 Br12'
+_cell_volume 748.5974
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 2 0.2343 0.0000 0.5841 1.0
+ Rb Rb1 2 0.4157 0.5000 0.2344 1.0
+ Rb Rb2 1 0.0000 0.0000 0.0000 1.0
+ Rb Rb3 1 0.0000 0.5000 0.0000 1.0
+ Ho Ho4 1 0.5000 0.0000 0.0000 1.0
+ Er Er5 1 0.0000 0.5000 0.5000 1.0
+ Br Br6 4 0.0592 0.2548 0.3054 1.0
+ Br Br7 4 0.3058 0.2462 0.9406 1.0
+ Br Br8 2 0.2728 0.5000 0.5708 1.0
+ Br Br9 2 0.4284 0.0000 0.2725 1.0
+

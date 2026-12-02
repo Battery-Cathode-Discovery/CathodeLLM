@@ -1,0 +1,46 @@
+
+data_Tm4Al1Tc1Ru6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Tm 1.2500 1.7500 1.0950
+ Al 1.6100 1.2500 0.6750
+ Tc 1.9000 1.3500 0.7417
+ Ru 2.2000 1.3000 0.6610
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 5.3342
+_cell_length_b 5.9968
+_cell_length_c 7.2107
+_cell_angle_alpha 75.2524
+_cell_angle_beta 78.2930
+_cell_angle_gamma 73.9090
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Tm4AlTcRu6
+_chemical_formula_sum 'Tm4 Al1 Tc1 Ru6'
+_cell_volume 212.3675
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Tm Tm0 2 0.1635 0.4935 0.3186 1
+ Tm Tm1 2 0.2015 0.9932 0.6496 1
+ Al Al2 1 0.5000 0.5000 0.5000 1
+ Tc Tc3 1 0.0000 0.0000 0.0000 1
+ Ru Ru4 2 0.2976 0.5661 0.9200 1
+ Ru Ru5 2 0.3471 0.0151 0.2393 1
+ Ru Ru6 2 0.3664 0.2262 0.9562 1
+

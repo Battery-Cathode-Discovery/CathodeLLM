@@ -1,0 +1,50 @@
+
+data_Cs24Al40S80
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Al 1.6100 1.2500 0.6750
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M Cmce
+_cell_length_a 20.1056
+_cell_length_b 15.9133
+_cell_length_c 10.2690
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 64
+_chemical_formula_structural Cs3(AlS2)5
+_chemical_formula_sum 'Cs24 Al40 S80'
+_cell_volume 3305.2265
+_cell_formula_units_Z 8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 8 0.0000 0.1865 0.8031 1.0
+ Cs Cs1 8 0.1953 0.0000 0.0000 1.0
+ Cs Cs2 8 0.2500 0.2419 0.7500 1.0
+ Al Al3 16 0.0840 0.0548 0.3723 1.0
+ Al Al4 16 0.0849 0.1594 0.0849 1.0
+ Al Al5 8 0.0000 0.1031 0.5264 1.0
+ S S6 16 0.0844 0.0705 0.6438 1.0
+ S S7 16 0.0860 0.1592 0.3046 1.0
+ S S8 16 0.1540 0.1081 0.5012 1.0
+ S S9 16 0.1542 0.3947 0.5117 1.0
+ S S10 8 0.0000 0.0420 0.1560 1.0
+ S S11 8 0.0000 0.1567 0.1049 1.0
+

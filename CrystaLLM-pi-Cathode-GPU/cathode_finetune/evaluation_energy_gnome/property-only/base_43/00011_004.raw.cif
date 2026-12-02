@@ -1,0 +1,45 @@
+
+data_Sc12C4S6N2
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Sc 1.3600 1.6000 0.8850
+ C 2.5500 0.7000 0.3000
+ S 2.5800 1.0000 0.8800
+ N 3.0400 0.6500 0.6300
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 5.8818
+_cell_length_b 10.1841
+_cell_length_c 6.2621
+_cell_angle_alpha 90.0000
+_cell_angle_beta 108.3704
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Sc6C2S3N
+_chemical_formula_sum 'Sc12 C4 S6 N2'
+_cell_volume 355.2848
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Sc Sc0 8 0.2347 0.1666 0.2037 1
+ Sc Sc1 4 0.2345 0.5000 0.2040 1
+ C C2 4 0.0000 0.3334 0.0000 1
+ S S3 4 0.0000 0.1669 0.5000 1
+ S S4 2 0.0000 0.5000 0.5000 1
+ N N5 2 0.0000 0.0000 0.0000 1
+

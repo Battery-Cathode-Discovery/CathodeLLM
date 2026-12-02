@@ -1,0 +1,54 @@
+
+data_Dy2Y4Er1Sc1Al6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Dy 1.2200 1.7500 1.1310
+ Y 1.2200 1.8000 1.0400
+ Er 1.2400 1.7500 1.0300
+ Sc 1.3600 1.6000 0.8850
+ Al 1.6100 1.2500 0.6750
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 6.3163
+_cell_length_b 6.3152
+_cell_length_c 8.6593
+_cell_angle_alpha 96.3603
+_cell_angle_beta 95.8838
+_cell_angle_gamma 93.8587
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural Dy2Y4ErScAl6
+_chemical_formula_sum 'Dy2 Y4 Er1 Sc1 Al6'
+_cell_volume 340.9670
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 1 0.0144 0.3780 0.8505 1.0
+ Y Y1 1 0.0750 0.8816 0.8561 1.0
+ Dy Dy2 1 0.4045 0.3893 0.1491 1.0
+ Dy Dy3 1 0.5807 0.6020 0.8501 1.0
+ Y Y4 1 0.5849 0.1006 0.1498 1.0
+ Y Y5 1 0.8919 0.1267 0.5013 1.0
+ Er Er6 1 0.8809 0.6609 0.4989 1.0
+ Sc Sc7 1 0.4199 0.8991 0.5005 1.0
+ Al Al8 1 0.1658 0.6338 0.1707 1.0
+ Al Al9 1 0.1836 0.1230 0.2214 1.0
+ Al Al10 1 0.3449 0.3725 0.5702 1.0
+ Al Al11 1 0.6541 0.6277 0.4291 1.0
+ Al Al12 1 0.6546 0.1219 0.7790 1.0
+ Al Al13 1 0.8253 0.8776 0.2207 1.0
+

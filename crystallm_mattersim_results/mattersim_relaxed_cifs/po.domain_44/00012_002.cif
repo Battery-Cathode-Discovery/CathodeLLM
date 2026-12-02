@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_YbCe3In2Ir3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.34242265
+_cell_length_b   15.93771687
+_cell_length_c   8.22243419
+_cell_angle_alpha   90.00002202
+_cell_angle_beta   89.99994047
+_cell_angle_gamma   90.00000848
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YbCe3In2Ir3
+_chemical_formula_sum   'Yb2 Ce6 In4 Ir6'
+_cell_volume   438.01388609
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Yb  Yb0  1  0.49999997  -0.00000002  0.58073780  1.0
+  Yb  Yb1  1  0.50000004  0.50000001  0.08073775  1.0
+  Ce  Ce2  1  0.50000005  0.81609040  0.21959608  1.0
+  Ce  Ce3  1  0.49999999  0.68390961  0.71959611  1.0
+  Ce  Ce4  1  0.49999996  0.18390958  0.21959610  1.0
+  Ce  Ce5  1  0.50000010  0.31609040  0.71959615  1.0
+  Ce  Ce6  1  0.49999969  0.00000002  0.97064854  1.0
+  Ce  Ce7  1  0.49999966  0.50000002  0.47064850  1.0
+  In  In8  1  -0.00000001  0.84561474  0.83699355  1.0
+  In  In9  1  -0.00000001  0.65438527  0.33699351  1.0
+  In  In10  1  -0.00000005  0.15438524  0.83699349  1.0
+  In  In11  1  -0.00000003  0.34561475  0.33699353  1.0
+  Ir  Ir12  1  0.00000002  0.81126469  0.49740236  1.0
+  Ir  Ir13  1  -0.00000005  0.68873531  0.99740238  1.0
+  Ir  Ir14  1  -0.00000001  0.18873530  0.49740240  1.0
+  Ir  Ir15  1  -0.00000004  0.31126469  0.99740242  1.0
+  Ir  Ir16  1  0.50000035  -0.00000002  0.25472966  1.0
+  Ir  Ir17  1  0.50000036  0.50000002  0.75472968  1.0

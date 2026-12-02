@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Na5Cd5Hg2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   15.71675906
+_cell_length_b   5.18208707
+_cell_length_c   9.49253228
+_cell_angle_alpha   89.99999978
+_cell_angle_beta   125.42496161
+_cell_angle_gamma   90.00000118
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na5Cd5Hg2
+_chemical_formula_sum   'Na10 Cd10 Hg4'
+_cell_volume   630.00059986
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.11295209  0.49999999  0.92934619  1.0
+  Na  Na1  1  0.61295210  -0.00000000  0.92934619  1.0
+  Na  Na2  1  0.88704790  0.49999999  0.07065381  1.0
+  Na  Na3  1  0.38704791  0.00000001  0.07065382  1.0
+  Na  Na4  1  0.17157952  0.49999999  0.34296189  1.0
+  Na  Na5  1  0.67157952  0.00000000  0.34296190  1.0
+  Na  Na6  1  0.82842048  0.50000001  0.65703810  1.0
+  Na  Na7  1  0.32842048  -0.00000001  0.65703810  1.0
+  Na  Na8  1  -0.00000001  0.50000000  0.49999999  1.0
+  Na  Na9  1  0.50000000  -0.00000000  0.50000000  1.0
+  Cd  Cd10  1  0.06972169  0.00000001  0.36933250  1.0
+  Cd  Cd11  1  0.56972169  0.49999999  0.36933251  1.0
+  Cd  Cd12  1  0.93027833  0.00000000  0.63066749  1.0
+  Cd  Cd13  1  0.43027832  0.50000000  0.63066750  1.0
+  Cd  Cd14  1  0.26320652  0.50000001  0.77581153  1.0
+  Cd  Cd15  1  0.76320652  -0.00000000  0.77581152  1.0
+  Cd  Cd16  1  0.73679348  0.49999999  0.22418847  1.0
+  Cd  Cd17  1  0.23679348  0.00000001  0.22418848  1.0
+  Cd  Cd18  1  0.00000001  0.00000001  0.00000001  1.0
+  Cd  Cd19  1  0.50000000  0.50000000  -0.00000001  1.0
+  Hg  Hg20  1  0.15254948  -0.00000000  0.75232038  1.0
+  Hg  Hg21  1  0.65254948  0.50000001  0.75232037  1.0
+  Hg  Hg22  1  0.84745052  -0.00000000  0.24767962  1.0
+  Hg  Hg23  1  0.34745051  0.49999999  0.24767962  1.0

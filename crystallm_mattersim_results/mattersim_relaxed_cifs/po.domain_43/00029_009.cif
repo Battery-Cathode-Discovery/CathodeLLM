@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs4Na2DyInAs4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.00628215
+_cell_length_b   7.11786904
+_cell_length_c   17.28041094
+_cell_angle_alpha   90.00000635
+_cell_angle_beta   90.00000609
+_cell_angle_gamma   90.00000212
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4Na2DyInAs4
+_chemical_formula_sum   'Cs8 Na4 Dy2 In2 As8'
+_cell_volume   861.77061636
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.75400626  0.23081100  0.32148366  1.0
+  Cs  Cs1  1  0.74599374  0.73081100  0.17851633  1.0
+  Cs  Cs2  1  0.75400626  0.76918898  0.67851632  1.0
+  Cs  Cs3  1  0.24599374  0.76918900  0.32148365  1.0
+  Cs  Cs4  1  0.24599373  0.23081101  0.67851632  1.0
+  Cs  Cs5  1  0.25400626  0.26918901  0.17851633  1.0
+  Cs  Cs6  1  0.74599373  0.26918900  0.82148367  1.0
+  Cs  Cs7  1  0.25400626  0.73081101  0.82148367  1.0
+  Na  Na8  1  -0.00000000  0.00000000  0.50000000  1.0
+  Na  Na9  1  0.50000000  0.49999999  0.00000000  1.0
+  Na  Na10  1  0.00000000  0.50000000  0.00000001  1.0
+  Na  Na11  1  0.50000000  0.00000001  0.50000000  1.0
+  Dy  Dy12  1  0.00000002  0.00000000  0.00000001  1.0
+  Dy  Dy13  1  0.50000000  0.50000000  0.49999999  1.0
+  In  In14  1  0.00000001  0.50000001  0.50000000  1.0
+  In  In15  1  0.50000001  0.00000000  0.00000002  1.0
+  As  As16  1  0.75284529  0.27581038  0.58841675  1.0
+  As  As17  1  0.74715470  0.77581037  0.91158326  1.0
+  As  As18  1  0.75284531  0.72418961  0.41158324  1.0
+  As  As19  1  0.24715469  0.72418961  0.58841675  1.0
+  As  As20  1  0.24715471  0.27581038  0.41158325  1.0
+  As  As21  1  0.25284529  0.22418962  0.91158326  1.0
+  As  As22  1  0.74715470  0.22418961  0.08841676  1.0
+  As  As23  1  0.25284529  0.77581038  0.08841676  1.0

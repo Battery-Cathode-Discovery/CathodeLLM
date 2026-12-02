@@ -1,0 +1,53 @@
+
+data_K1Sm1Y2Os4O16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ K 0.8200 2.2000 1.5200
+ Sm 1.1700 1.8500 1.2290
+ Y 1.2200 1.8000 1.0400
+ Os 2.2000 1.3000 0.6730
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 5.2434
+_cell_length_b 7.5600
+_cell_length_c 7.6598
+_cell_angle_alpha 84.4819
+_cell_angle_beta 71.3834
+_cell_angle_gamma 84.1997
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural KSmY2(OsO4)4
+_chemical_formula_sum 'K1 Sm1 Y2 Os4 O16'
+_cell_volume 285.7865
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ K K0 1 0.0000 0.5000 0.0000 1.0
+ Sm Sm1 1 0.0000 0.5000 0.5000 1.0
+ Y Y2 2 0.3828 0.8742 0.7769 1.0
+ Os Os3 2 0.2287 0.9423 0.3291 1.0
+ Os Os4 2 0.3842 0.2860 0.8296 1.0
+ O O5 2 0.0022 0.8284 0.1358 1.0
+ O O6 2 0.0171 0.8110 0.5265 1.0
+ O O7 2 0.2531 0.5537 0.6707 1.0
+ O O8 2 0.2604 0.0427 0.1004 1.0
+ O O9 2 0.2632 0.3798 0.2797 1.0
+ O O10 2 0.4229 0.9010 0.4953 1.0
+ O O11 2 0.4603 0.3078 0.9834 1.0
+ O O12 2 0.4771 0.6714 0.3057 1.0
+

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Na2Li2AlCdSe6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.97756894
+_cell_length_b   11.91563018
+_cell_length_c   6.98665071
+_cell_angle_alpha   89.99999706
+_cell_angle_beta   111.19536312
+_cell_angle_gamma   89.99999660
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2Li2AlCdSe6
+_chemical_formula_sum   'Na4 Li4 Al2 Cd2 Se12'
+_cell_volume   541.58993711
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.50000003  0.49950434  0.50000000  1.0
+  Na  Na1  1  -0.00000002  -0.00049569  0.49999998  1.0
+  Na  Na2  1  0.49999996  0.00509316  -0.00000001  1.0
+  Na  Na3  1  0.00000005  0.50509317  0.00000002  1.0
+  Li  Li4  1  0.49999992  0.66752621  -0.00000006  1.0
+  Li  Li5  1  0.00000005  0.16752603  0.00000002  1.0
+  Li  Li6  1  0.49999999  0.32851896  -0.00000001  1.0
+  Li  Li7  1  0.00000001  0.82851906  0.00000004  1.0
+  Al  Al8  1  0.50000002  0.82954627  0.50000001  1.0
+  Al  Al9  1  -0.00000001  0.32954634  0.49999997  1.0
+  Cd  Cd10  1  0.50000004  0.16022890  0.50000005  1.0
+  Cd  Cd11  1  0.00000000  0.66022893  0.49999999  1.0
+  Se  Se12  1  0.27746475  0.81917863  0.72352530  1.0
+  Se  Se13  1  0.77746476  0.31917865  0.72352530  1.0
+  Se  Se14  1  0.72253519  0.81917866  0.27647472  1.0
+  Se  Se15  1  0.22253522  0.31917869  0.27647467  1.0
+  Se  Se16  1  0.26413307  0.68569723  0.25216111  1.0
+  Se  Se17  1  0.76413291  0.18569723  0.25216103  1.0
+  Se  Se18  1  0.73586695  0.68569726  0.74783892  1.0
+  Se  Se19  1  0.23586704  0.18569725  0.74783896  1.0
+  Se  Se20  1  0.26765286  0.98236522  0.26580948  1.0
+  Se  Se21  1  0.76765288  0.48236516  0.26580954  1.0
+  Se  Se22  1  0.73234717  0.98236522  0.73419049  1.0
+  Se  Se23  1  0.23234714  0.48236515  0.73419048  1.0

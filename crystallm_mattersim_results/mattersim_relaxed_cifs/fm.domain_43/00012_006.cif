@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.08551894
+_cell_length_b   12.08553459
+_cell_length_c   9.30643622
+_cell_angle_alpha   90.00023862
+_cell_angle_beta   89.99999223
+_cell_angle_gamma   120.00017597
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1177.18423077
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53090385  0.46906833  0.31527076  1.0
+  Cs  Cs1  1  0.06183093  0.53090149  0.81526826  1.0
+  Cs  Cs2  1  0.93816191  0.46906732  0.31526800  1.0
+  Cs  Cs3  1  0.46909457  0.93815967  0.81526916  1.0
+  Cs  Cs4  1  0.53089833  0.06182625  0.31526985  1.0
+  Cs  Cs5  1  0.46907217  0.53090068  0.81527110  1.0
+  Cs  Cs6  1  0.86680156  0.73360183  0.00597599  1.0
+  Cs  Cs7  1  0.13318914  0.86679487  0.50598225  1.0
+  Cs  Cs8  1  0.86680197  0.13318934  0.00598581  1.0
+  Cs  Cs9  1  0.73360496  0.86679789  0.50597298  1.0
+  Cs  Cs10  1  0.13319177  0.26638463  0.50598228  1.0
+  Cs  Cs11  1  0.26638834  0.13318681  0.00597604  1.0
+  Al  Al12  1  0.66666355  0.33332724  0.71205481  1.0
+  Al  Al13  1  0.33333033  0.66666047  0.21205468  1.0
+  Te  Te14  1  0.78878036  0.57756153  0.61439392  1.0
+  Te  Te15  1  0.21121368  0.78877661  0.11439211  1.0
+  Te  Te16  1  0.78877733  0.21120622  0.61439801  1.0
+  Te  Te17  1  0.57756726  0.78877562  0.11440187  1.0
+  Te  Te18  1  0.21121148  0.42242250  0.11440557  1.0
+  Te  Te19  1  0.42242495  0.21120777  0.61440790  1.0
+  Te  Te20  1  0.66666672  0.33332868  0.00670562  1.0
+  Te  Te21  1  0.33332864  0.66666200  0.50670544  1.0
+  Br  Br22  1  -0.00000558  -0.00000385  0.76609378  1.0
+  Br  Br23  1  0.00000180  -0.00000391  0.26609382  1.0

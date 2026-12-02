@@ -1,0 +1,80 @@
+{
+  "data": [
+    {
+      "thermo_type": null,
+      "working_ion": "Rb",
+      "num_steps": 1,
+      "formula_charge": "LiMnF6",
+      "formula_discharge": "Rb2LiMnF6",
+      "average_voltage": 5.291777057500002,
+      "capacity_grav": 154.562224788665,
+      "stability_charge": 0.0,
+      "stability_discharge": 0.061861961000015,
+      "id_charge": "mp-aaabqvoa",
+      "id_discharge": "mp-aaacljnb"
+    },
+    {
+      "thermo_type": null,
+      "working_ion": "Rb",
+      "num_steps": 1,
+      "formula_charge": "LiSbF6",
+      "formula_discharge": "Rb2LiSbF6",
+      "average_voltage": 3.017082087499999,
+      "capacity_grav": 129.59250678159708,
+      "stability_charge": 0.0,
+      "stability_discharge": 0.018361661749999002,
+      "id_charge": "mp-aaaaafxc",
+      "id_discharge": "mp-aaaclezj"
+    },
+    {
+      "thermo_type": null,
+      "working_ion": "Rb",
+      "num_steps": 1,
+      "formula_charge": "LiNbF6",
+      "formula_discharge": "Rb2LiNbF6",
+      "average_voltage": 1.537364697500002,
+      "capacity_grav": 139.3104679330124,
+      "stability_charge": 0.0,
+      "stability_discharge": 0.08129740175000101,
+      "id_charge": "mp-aaacjjwh",
+      "id_discharge": "mp-aaacleyo"
+    },
+    {
+      "thermo_type": null,
+      "working_ion": "Rb",
+      "num_steps": 1,
+      "formula_charge": "K2MnF6",
+      "formula_discharge": "K2RbMnF6",
+      "average_voltage": 2.6289592775,
+      "capacity_grav": 80.58345211293289,
+      "stability_charge": 0.0,
+      "stability_discharge": 0.094506497312503,
+      "id_charge": "mp-aaabfsoj",
+      "id_discharge": "mp-aaaclgbl"
+    },
+    {
+      "thermo_type": null,
+      "working_ion": "Rb",
+      "num_steps": 1,
+      "formula_charge": "LiVF6",
+      "formula_discharge": "Rb2LiVF6",
+      "average_voltage": 3.589658822500001,
+      "capacity_grav": 156.36414875516834,
+      "stability_charge": 0.0,
+      "stability_discharge": 0.0036112955000030004,
+      "id_charge": "mp-aaafyfwv",
+      "id_discharge": "mp-aaacljmk"
+    }
+  ],
+  "meta": {
+    "api_version": "0.88.3",
+    "time_stamp": "2026-11-19T05:06:08.135563+00:00",
+    "total_doc": 83,
+    "facet": null,
+    "max_limit": 1000,
+    "default_fields": [
+      "battery_id",
+      "last_updated"
+    ]
+  }
+}

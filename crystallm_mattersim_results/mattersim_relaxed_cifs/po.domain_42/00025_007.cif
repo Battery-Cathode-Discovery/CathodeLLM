@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LaPr2(AlCu2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.64134206
+_cell_length_b   4.28684212
+_cell_length_c   8.52022139
+_cell_angle_alpha   90.00000544
+_cell_angle_beta   99.91914615
+_cell_angle_gamma   89.99999603
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaPr2(AlCu2)2
+_chemical_formula_sum   'La2 Pr4 Al4 Cu8'
+_cell_volume   382.86339790
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.00000001  0.00000001  0.00000000  1.0
+  La  La1  1  0.50000001  0.50000000  0.00000001  1.0
+  Pr  Pr2  1  0.12638607  0.49999999  0.38490448  1.0
+  Pr  Pr3  1  0.62638607  -0.00000001  0.38490448  1.0
+  Pr  Pr4  1  0.87361393  0.50000001  0.61509553  1.0
+  Pr  Pr5  1  0.37361392  0.00000000  0.61509551  1.0
+  Al  Al6  1  0.17939796  0.50000001  0.77907179  1.0
+  Al  Al7  1  0.67939796  0.00000001  0.77907178  1.0
+  Al  Al8  1  0.82060204  0.49999998  0.22092821  1.0
+  Al  Al9  1  0.32060204  0.00000001  0.22092821  1.0
+  Cu  Cu10  1  0.08495824  -0.00000000  0.64182661  1.0
+  Cu  Cu11  1  0.58495824  0.49999999  0.64182662  1.0
+  Cu  Cu12  1  0.91504177  0.00000001  0.35817339  1.0
+  Cu  Cu13  1  0.41504175  0.49999999  0.35817338  1.0
+  Cu  Cu14  1  0.23722034  0.50000000  0.08170529  1.0
+  Cu  Cu15  1  0.73722034  0.00000001  0.08170529  1.0
+  Cu  Cu16  1  0.76277966  0.50000000  0.91829471  1.0
+  Cu  Cu17  1  0.26277966  0.00000001  0.91829470  1.0

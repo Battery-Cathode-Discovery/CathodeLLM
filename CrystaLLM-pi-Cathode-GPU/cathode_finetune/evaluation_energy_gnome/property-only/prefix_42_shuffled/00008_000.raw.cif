@@ -1,0 +1,51 @@
+
+data_Rb16Zr4U4Br40
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Zr 1.3300 1.5500 0.8600
+ U 1.3800 1.7500 0.9912
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 14.4255
+_cell_length_b 11.1000
+_cell_length_c 15.7962
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural Rb4ZrUBr10
+_chemical_formula_sum 'Rb16 Zr4 U4 Br40'
+_cell_volume 2527.8889
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 8 0.1630 0.0086 0.3839 1.0
+ Rb Rb1 4 0.0000 0.0000 0.0000 1.0
+ Rb Rb2 4 0.1641 0.7500 0.6022 1.0
+ Zr Zr3 4 0.0857 0.2500 0.7502 1.0
+ U U4 4 0.0850 0.2500 0.6018 1.0
+ Br Br5 8 0.0744 0.0533 0.6659 1.0
+ Br Br6 8 0.0758 0.0596 0.1804 1.0
+ Br Br7 8 0.1607 0.0568 0.8539 1.0
+ Br Br8 4 0.0005 0.7500 0.0315 1.0
+ Br Br9 4 0.1628 0.7500 0.2950 1.0
+ Br Br10 4 0.1635 0.2500 0.4703 1.0
+ Br Br11 4 0.2374 0.2500 0.0340 1.0
+

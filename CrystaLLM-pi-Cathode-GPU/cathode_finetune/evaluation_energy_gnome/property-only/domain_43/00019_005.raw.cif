@@ -1,0 +1,46 @@
+
+data_Cs4Rb2Cd4Sb4As8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Cd 1.6900 1.5500 1.0900
+ Sb 2.0500 1.4500 0.8300
+ As 2.1800 1.1500 0.6600
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 15.5044
+_cell_length_b 4.4982
+_cell_length_c 11.5923
+_cell_angle_alpha 90.0000
+_cell_angle_beta 98.5594
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Cs2RbCd2(SbAs2)2
+_chemical_formula_sum 'Cs4 Rb2 Cd4 Sb4 As8'
+_cell_volume 800.9297
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.2394 0.0000 0.8127 1.0
+ Rb Rb1 2 0.0000 0.0000 0.0000 1.0
+ Cd Cd2 4 0.0509 0.5000 0.6875 1.0
+ Sb Sb3 4 0.0531 0.0000 0.4017 1.0
+ As As4 4 0.0967 0.5000 0.4532 1.0
+ As As5 4 0.1337 0.5000 0.9054 1.0
+

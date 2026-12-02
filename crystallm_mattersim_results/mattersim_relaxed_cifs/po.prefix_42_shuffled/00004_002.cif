@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Ho5AlBi5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   18.74948509
+_cell_length_b   6.16889260
+_cell_length_c   6.47564682
+_cell_angle_alpha   103.49399577
+_cell_angle_beta   110.22139553
+_cell_angle_gamma   98.93823615
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho5AlBi5
+_chemical_formula_sum   'Ho10 Al2 Bi10'
+_cell_volume   660.16944308
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.14191689  -0.01719486  0.39289401  1.0
+  Ho  Ho1  1  0.64191688  0.48280515  0.39289400  1.0
+  Ho  Ho2  1  0.85808312  0.01719485  0.60710599  1.0
+  Ho  Ho3  1  0.35808311  0.51719486  0.60710597  1.0
+  Ho  Ho4  1  0.18632159  0.51146423  0.05767838  1.0
+  Ho  Ho5  1  0.68632157  0.01146426  0.05767835  1.0
+  Ho  Ho6  1  0.81367842  0.48853574  0.94232162  1.0
+  Ho  Ho7  1  0.31367843  -0.01146426  0.94232167  1.0
+  Ho  Ho8  1  0.00000000  0.49999999  0.49999998  1.0
+  Ho  Ho9  1  0.49999999  -0.00000001  0.49999999  1.0
+  Al  Al10  1  0.00000001  0.00000004  0.00000001  1.0
+  Al  Al11  1  0.50000000  0.50000001  0.00000003  1.0
+  Bi  Bi12  1  0.18215398  0.51411917  0.55618805  1.0
+  Bi  Bi13  1  0.68215399  0.01411919  0.55618808  1.0
+  Bi  Bi14  1  0.81784603  0.48588081  0.44381195  1.0
+  Bi  Bi15  1  0.31784603  -0.01411920  0.44381194  1.0
+  Bi  Bi16  1  0.13030682  -0.02496444  0.86700589  1.0
+  Bi  Bi17  1  0.63030682  0.47503554  0.86700591  1.0
+  Bi  Bi18  1  0.86969317  0.02496444  0.13299410  1.0
+  Bi  Bi19  1  0.36969317  0.52496446  0.13299409  1.0
+  Bi  Bi20  1  -0.00000001  0.50000004  -0.00000002  1.0
+  Bi  Bi21  1  0.49999999  0.00000001  0.00000001  1.0

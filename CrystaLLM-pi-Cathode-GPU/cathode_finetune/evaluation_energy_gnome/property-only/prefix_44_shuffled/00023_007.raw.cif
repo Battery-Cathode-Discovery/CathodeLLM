@@ -1,0 +1,46 @@
+
+data_Cs8Na4V4O16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Na 0.9300 1.8000 1.1600
+ V 1.6300 1.3500 0.7775
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M Cmc2_1
+_cell_length_a 6.2328
+_cell_length_b 12.8673
+_cell_length_c 8.3307
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 36
+_chemical_formula_structural Cs2NaVO4
+_chemical_formula_sum 'Cs8 Na4 V4 O16'
+_cell_volume 670.2347
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0000 0.0765 0.9139 1.0
+ Cs Cs1 4 0.0000 0.4119 0.0365 1.0
+ Na Na2 4 0.0000 0.2050 0.3292 1.0
+ V V3 4 0.0000 0.3134 0.6105 1.0
+ O O4 8 0.2333 0.3568 0.7313 1.0
+ O O5 4 0.0000 0.1732 0.5996 1.0
+ O O6 4 0.0000 0.3608 0.4162 1.0
+

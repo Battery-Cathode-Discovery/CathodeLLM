@@ -1,0 +1,47 @@
+
+data_Cs2Ba6Co4S12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Ba 0.8900 2.1500 1.4900
+ Co 1.8800 1.3500 0.7683
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M Pmmn
+_cell_length_a 4.2315
+_cell_length_b 14.4419
+_cell_length_c 12.0022
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 59
+_chemical_formula_structural CsBa3(CoS3)2
+_chemical_formula_sum 'Cs2 Ba6 Co4 S12'
+_cell_volume 733.5243
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.0000 0.0000 0.3753 1.0
+ Ba Ba1 4 0.0000 0.1803 0.8633 1.0
+ Ba Ba2 2 0.0000 0.5000 0.3625 1.0
+ Co Co3 4 0.0000 0.3057 0.6207 1.0
+ S S4 4 0.0000 0.2136 0.3786 1.0
+ S S5 4 0.0000 0.3338 0.7743 1.0
+ S S6 2 0.0000 0.0000 0.0583 1.0
+ S S7 2 0.0000 0.5000 0.1260 1.0
+

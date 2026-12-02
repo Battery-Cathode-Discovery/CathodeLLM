@@ -1,0 +1,53 @@
+
+data_Ho10Al1Sn1Bi4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ho 1.2300 1.7500 1.0410
+ Al 1.6100 1.2500 0.6750
+ Sn 1.9600 1.4500 0.8300
+ Bi 2.0200 1.6000 1.0350
+
+_symmetry_space_group_name_H-M P4mm
+_cell_length_a 4.4767
+_cell_length_b 4.4767
+_cell_length_c 22.1032
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 99
+_chemical_formula_structural Ho10AlSnBi4
+_chemical_formula_sum 'Ho10 Al1 Sn1 Bi4'
+_cell_volume 443.3152
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ho Ho0 2 0.0000 0.5000 0.2309 1.0
+ Ho Ho1 2 0.0000 0.5000 0.5030 1.0
+ Ho Ho2 2 0.0000 0.5000 0.8853 1.0
+ Ho Ho3 1 0.0000 0.0000 0.0036 1.0
+ Ho Ho4 1 0.0000 0.0000 0.3645 1.0
+ Ho Ho5 1 0.0000 0.0000 0.6290 1.0
+ Ho Ho6 1 0.5000 0.5000 0.3700 1.0
+ Ho Ho7 1 0.5000 0.5000 0.6191 1.0
+ Al Al8 1 0.0000 0.0000 0.1478 1.0
+ Sn Sn9 1 0.5000 0.5000 0.8529 1.0
+ Bi Bi10 1 0.0000 0.0000 0.5018 1.0
+ Bi Bi11 1 0.5000 0.5000 0.0003 1.0
+ Bi Bi12 1 0.5000 0.5000 0.4950 1.0
+ Bi Bi13 1 0.5000 0.5000 0.7448 1.0
+

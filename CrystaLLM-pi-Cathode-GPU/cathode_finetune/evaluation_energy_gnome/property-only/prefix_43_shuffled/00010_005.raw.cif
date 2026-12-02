@@ -1,0 +1,48 @@
+
+data_Cs4Mg4P8O28
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Mg 1.3100 1.5000 0.8600
+ P 2.1900 1.0000 0.5500
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 14.9967
+_cell_length_b 5.5918
+_cell_length_c 8.2342
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural CsMgP2O7
+_chemical_formula_sum 'Cs4 Mg4 P8 O28'
+_cell_volume 691.3405
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.2124 0.7500 0.8535 1.0
+ Mg Mg1 4 0.1032 0.2500 0.5532 1.0
+ P P2 4 0.0430 0.7500 0.2407 1.0
+ P P3 4 0.1344 0.7500 0.4197 1.0
+ O O4 8 0.0834 0.5179 0.3936 1.0
+ O O5 8 0.1128 0.5187 0.1232 1.0
+ O O6 4 0.0141 0.7500 0.7094 1.0
+ O O7 4 0.0656 0.7500 0.3310 1.0
+ O O8 4 0.2495 0.7500 0.4700 1.0
+

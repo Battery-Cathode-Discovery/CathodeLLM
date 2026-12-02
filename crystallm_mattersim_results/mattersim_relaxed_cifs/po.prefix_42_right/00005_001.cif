@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Pr2AlGa2Rh5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.24336963
+_cell_length_b   10.24337075
+_cell_length_c   3.38347005
+_cell_angle_alpha   89.99999919
+_cell_angle_beta   90.00000083
+_cell_angle_gamma   90.00000543
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pr2AlGa2Rh5
+_chemical_formula_sum   'Pr4 Al2 Ga4 Rh10'
+_cell_volume   355.01611978
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.17555555  0.32444445  -0.00000000  1.0
+  Pr  Pr1  1  0.67555555  0.17555555  0.00000001  1.0
+  Pr  Pr2  1  0.32444445  0.82444444  -0.00000001  1.0
+  Pr  Pr3  1  0.82444445  0.67555556  0.00000000  1.0
+  Al  Al4  1  0.00000000  0.00000000  0.00000000  1.0
+  Al  Al5  1  0.50000000  0.50000000  0.00000000  1.0
+  Ga  Ga6  1  0.12560131  0.62560131  0.00000001  1.0
+  Ga  Ga7  1  0.37439869  0.12560131  -0.00000000  1.0
+  Ga  Ga8  1  0.62560132  0.87439869  0.00000000  1.0
+  Ga  Ga9  1  0.87439869  0.37439869  -0.00000001  1.0
+  Rh  Rh10  1  0.06202448  0.80230872  0.50000000  1.0
+  Rh  Rh11  1  0.19769127  0.06202449  0.50000000  1.0
+  Rh  Rh12  1  0.43797552  0.30230873  0.50000000  1.0
+  Rh  Rh13  1  0.80230873  0.93797553  0.50000000  1.0
+  Rh  Rh14  1  0.56202447  0.69769127  0.50000000  1.0
+  Rh  Rh15  1  0.93797552  0.19769128  0.50000000  1.0
+  Rh  Rh16  1  0.30230872  0.56202448  0.50000000  1.0
+  Rh  Rh17  1  0.69769127  0.43797552  0.50000000  1.0
+  Rh  Rh18  1  0.00000000  0.50000000  0.50000000  1.0
+  Rh  Rh19  1  0.50000000  0.00000001  0.50000000  1.0

@@ -1,0 +1,48 @@
+
+data_Rb12Sm4B8O24
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Sm 1.1700 1.8500 1.2290
+ B 2.0400 0.8500 0.4100
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 7.6276
+_cell_length_b 10.8894
+_cell_length_c 10.0985
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural Rb3Sm(BO3)2
+_chemical_formula_sum 'Rb12 Sm4 B8 O24'
+_cell_volume 838.0579
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 8 0.0633 0.5407 0.3101 1.0
+ Rb Rb1 4 0.2331 0.7500 0.5569 1.0
+ Sm Sm2 4 0.1486 0.7500 0.9951 1.0
+ B B3 4 0.0592 0.2500 0.2420 1.0
+ B B4 4 0.1653 0.2500 0.5875 1.0
+ O O5 8 0.1336 0.1236 0.1292 1.0
+ O O6 8 0.1572 0.1351 0.6257 1.0
+ O O7 4 0.0373 0.7500 0.7886 1.0
+ O O8 4 0.0976 0.7500 0.2155 1.0
+

@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Cs4CrFeSe5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.33407211
+_cell_length_b   9.17628356
+_cell_length_c   11.29821169
+_cell_angle_alpha   78.75109003
+_cell_angle_beta   85.50054330
+_cell_angle_gamma   79.88095788
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4CrFeSe5
+_chemical_formula_sum   'Cs8 Cr2 Fe2 Se10'
+_cell_volume   833.38504801
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.94523612  0.38734330  0.24278763  1.0
+  Cs  Cs1  1  0.05476385  0.61265669  0.75721243  1.0
+  Cs  Cs2  1  0.79498166  0.92776423  0.12068185  1.0
+  Cs  Cs3  1  0.20501823  0.07223583  0.87931811  1.0
+  Cs  Cs4  1  0.57095406  0.71620259  0.51565471  1.0
+  Cs  Cs5  1  0.42904594  0.28379735  0.48434533  1.0
+  Cs  Cs6  1  0.56755202  0.67052246  0.90722268  1.0
+  Cs  Cs7  1  0.43244796  0.32947758  0.09277728  1.0
+  Cr  Cr8  1  0.89853603  0.08379340  0.59591352  1.0
+  Cr  Cr9  1  0.10146397  0.91620657  0.40408646  1.0
+  Fe  Fe10  1  0.71555988  0.26362264  0.77664596  1.0
+  Fe  Fe11  1  0.28444006  0.73637737  0.22335405  1.0
+  Se  Se12  1  0.86022807  0.34348036  0.58674340  1.0
+  Se  Se13  1  0.13977194  0.65651960  0.41325674  1.0
+  Se  Se14  1  0.83741222  0.30912936  0.94549443  1.0
+  Se  Se15  1  0.16258789  0.69087068  0.05450548  1.0
+  Se  Se16  1  0.81738401  1.02426337  0.41499561  1.0
+  Se  Se17  1  0.18261600  -0.02426345  0.58500438  1.0
+  Se  Se18  1  0.74358833  -0.00417557  0.77010699  1.0
+  Se  Se19  1  0.25641183  1.00417562  0.22989298  1.0
+  Se  Se20  1  0.55839923  0.61239698  0.23211035  1.0
+  Se  Se21  1  0.44160073  0.38760303  0.76788962  1.0

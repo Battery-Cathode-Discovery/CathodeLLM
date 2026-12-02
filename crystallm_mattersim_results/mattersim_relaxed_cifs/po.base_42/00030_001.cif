@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba6CdAu3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   13.84537630
+_cell_length_b   4.79178889
+_cell_length_c   14.07808872
+_cell_angle_alpha   90.00000068
+_cell_angle_beta   109.12830959
+_cell_angle_gamma   89.99999975
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba6CdAu3
+_chemical_formula_sum   'Ba12 Cd2 Au6'
+_cell_volume   882.42966988
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.07385768  0.75000000  0.90180258  1.0
+  Ba  Ba1  1  0.92614231  0.24999999  0.09819742  1.0
+  Ba  Ba2  1  0.12376819  0.24999998  0.46481191  1.0
+  Ba  Ba3  1  0.87623180  0.75000001  0.53518808  1.0
+  Ba  Ba4  1  0.20278047  0.75000000  0.24445932  1.0
+  Ba  Ba5  1  0.79721954  0.24999999  0.75554068  1.0
+  Ba  Ba6  1  0.27575163  0.74999999  0.73467717  1.0
+  Ba  Ba7  1  0.72424837  0.25000000  0.26532283  1.0
+  Ba  Ba8  1  0.38618689  0.25000001  0.05615438  1.0
+  Ba  Ba9  1  0.61381311  0.75000001  0.94384562  1.0
+  Ba  Ba10  1  0.47340633  0.24999999  0.61381693  1.0
+  Ba  Ba11  1  0.52659367  0.75000001  0.38618307  1.0
+  Cd  Cd12  1  0.05314198  0.25000000  0.69838097  1.0
+  Cd  Cd13  1  0.94685802  0.75000000  0.30161903  1.0
+  Au  Au14  1  0.15577459  0.24999998  0.07498035  1.0
+  Au  Au15  1  0.84422542  0.75000001  0.92501965  1.0
+  Au  Au16  1  0.30987668  0.75000001  0.49690422  1.0
+  Au  Au17  1  0.69012332  0.24999999  0.50309577  1.0
+  Au  Au18  1  0.44474644  0.25000002  0.84015768  1.0
+  Au  Au19  1  0.55525357  0.74999999  0.15984232  1.0

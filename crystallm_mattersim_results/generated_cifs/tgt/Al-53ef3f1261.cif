@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Y8Al2PdPt
+_symmetry_space_group_name_H-M   Imm2
+_cell_length_a   9.61976708
+_cell_length_b   9.66775500
+_cell_length_c   13.63330547
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   44
+_chemical_formula_structural   Y8Al2PdPt
+_chemical_formula_sum   'Y32 Al8 Pd4 Pt4'
+_cell_volume   1267.91855711
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z'
+  3  '-x, y, z'
+  4  'x, -y, z'
+  5  'x+1/2, y+1/2, z+1/2'
+  6  '-x+1/2, -y+1/2, z+1/2'
+  7  '-x+1/2, y+1/2, z+1/2'
+  8  'x+1/2, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  8  0.18589250  0.31457400  0.25084350  1.0
+  Y  Y1  8  0.19252350  0.19324100  0.99935950  1.0
+  Y  Y2  4  0.00000000  0.28868550  0.64574500  1.0
+  Y  Y3  4  0.20900200  0.50000000  0.85571500  1.0
+  Y  Y4  2  0.00000000  0.00000000  0.19333700  1.0
+  Y  Y5  2  0.00000000  0.00000000  0.80760900  1.0
+  Y  Y6  2  0.00000000  0.50000000  0.06365700  1.0
+  Y  Y7  2  0.00000000  0.50000000  0.43501600  1.0
+  Al  Al8  4  0.00000000  0.15626850  0.42143100  1.0
+  Al  Al9  4  0.15588050  0.00000000  0.57756650  1.0
+  Pd  Pd10  4  0.21129550  0.50000000  0.64378550  1.0
+  Pt  Pt11  4  0.00000000  0.28776550  0.85554200  1.0

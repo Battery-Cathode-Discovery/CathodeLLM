@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CsMn2VS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.34957069
+_cell_length_b   6.35902793
+_cell_length_c   9.89482892
+_cell_angle_alpha   89.99977096
+_cell_angle_beta   89.99998911
+_cell_angle_gamma   90.00000102
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsMn2VS4
+_chemical_formula_sum   'Cs2 Mn4 V2 S8'
+_cell_volume   399.52447076
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  -0.00000174  0.00000037  -0.00000000  1.0
+  Cs  Cs1  1  0.49999829  0.49999919  0.49999998  1.0
+  Mn  Mn2  1  0.00000103  0.49999904  0.75180045  1.0
+  Mn  Mn3  1  0.50000081  0.00000114  0.74819956  1.0
+  Mn  Mn4  1  0.00000025  0.50000081  0.24819955  1.0
+  Mn  Mn5  1  0.50000037  -0.00000060  0.25180045  1.0
+  V  V6  1  -0.00000114  0.00000003  0.50000001  1.0
+  V  V7  1  0.49999883  0.50000009  -0.00000002  1.0
+  S  S8  1  0.81187267  0.18874797  0.65656483  1.0
+  S  S9  1  0.68812902  0.68874481  0.84343517  1.0
+  S  S10  1  0.81187168  0.81125217  0.34343566  1.0
+  S  S11  1  0.18812917  0.81125515  0.65656473  1.0
+  S  S12  1  0.18812821  0.18874504  0.34343476  1.0
+  S  S13  1  0.31187258  0.31125194  0.84343527  1.0
+  S  S14  1  0.68812823  0.31125501  0.15656508  1.0
+  S  S15  1  0.31187176  0.68874784  0.15656451  1.0

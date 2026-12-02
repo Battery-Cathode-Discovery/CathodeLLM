@@ -1,0 +1,45 @@
+
+data_Zr10Al2Bi10
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Zr 1.3300 1.5500 0.8600
+ Al 1.6100 1.2500 0.6750
+ Bi 2.0200 1.6000 1.0350
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 13.6609
+_cell_length_b 5.9436
+_cell_length_c 7.5693
+_cell_angle_alpha 90.0000
+_cell_angle_beta 107.8730
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Zr5AlBi5
+_chemical_formula_sum 'Zr10 Al2 Bi10'
+_cell_volume 587.0807
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Zr Zr0 4 0.1612 0.0000 0.8348 1.0
+ Zr Zr1 4 0.1672 0.0000 0.3263 1.0
+ Zr Zr2 2 0.0000 0.5000 0.0000 1.0
+ Al Al3 2 0.0000 0.0000 0.0000 1.0
+ Bi Bi4 4 0.1596 0.5000 0.8186 1.0
+ Bi Bi5 4 0.1618 0.5000 0.3405 1.0
+ Bi Bi6 2 0.0000 0.0000 0.5000 1.0
+

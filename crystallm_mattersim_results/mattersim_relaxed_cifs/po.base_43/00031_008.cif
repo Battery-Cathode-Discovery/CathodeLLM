@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_RbAlTe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.48803449
+_cell_length_b   7.59564159
+_cell_length_c   7.72257080
+_cell_angle_alpha   90.00000095
+_cell_angle_beta   112.84922826
+_cell_angle_gamma   90.00000602
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbAlTe2
+_chemical_formula_sum   'Rb4 Al4 Te8'
+_cell_volume   675.04055392
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.36608919  0.43091814  0.65313239  1.0
+  Rb  Rb1  1  0.86608917  -0.06908186  0.65313235  1.0
+  Rb  Rb2  1  0.63391087  0.43091816  0.34686770  1.0
+  Rb  Rb3  1  0.13391080  -0.06908183  0.34686761  1.0
+  Al  Al4  1  0.36237704  -0.04814458  -0.00294852  1.0
+  Al  Al5  1  0.86237703  0.45185539  -0.00294857  1.0
+  Al  Al6  1  0.63762295  -0.04814462  1.00294855  1.0
+  Al  Al7  1  0.13762298  0.45185542  1.00294854  1.0
+  Te  Te8  1  0.43439571  0.89330646  0.71880689  1.0
+  Te  Te9  1  0.93439570  0.39330641  0.71880689  1.0
+  Te  Te10  1  0.56560429  0.89330645  0.28119308  1.0
+  Te  Te11  1  0.06560429  0.39330652  0.28119312  1.0
+  Te  Te12  1  0.33669966  0.29352001  0.07380165  1.0
+  Te  Te13  1  0.83669965  0.79351998  0.07380161  1.0
+  Te  Te14  1  0.66330035  0.29351998  0.92619838  1.0
+  Te  Te15  1  0.16330033  0.79351997  0.92619834  1.0

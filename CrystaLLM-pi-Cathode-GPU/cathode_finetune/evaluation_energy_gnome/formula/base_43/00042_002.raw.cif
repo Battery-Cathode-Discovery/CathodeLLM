@@ -1,0 +1,52 @@
+
+data_Rb4Gd2Dy10F40
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Gd 1.2000 1.8000 1.0750
+ Dy 1.2200 1.7500 1.1310
+ F 3.9800 0.5000 0.7050
+
+_symmetry_space_group_name_H-M Amm2
+_cell_length_a 13.5014
+_cell_length_b 7.7203
+_cell_length_c 8.5063
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 38
+_chemical_formula_structural Rb2GdDy5F20
+_chemical_formula_sum 'Rb4 Gd2 Dy10 F40'
+_cell_volume 886.1469
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 4 0.2495 0.0000 0.5002 1
+ Gd Gd1 2 0.5000 0.0000 0.0002 1
+ Dy Dy2 8 0.1260 0.2498 0.7496 1
+ Dy Dy3 2 0.0000 0.0000 0.0009 1
+ F F4 8 0.1246 0.2497 0.0001 1
+ F F5 8 0.3750 0.2498 0.5001 1
+ F F6 4 0.0000 0.2495 0.7500 1
+ F F7 4 0.1250 0.0000 0.2490 1
+ F F8 4 0.2484 0.0000 0.7501 1
+ F F9 4 0.3744 0.0000 0.2492 1
+ F F10 4 0.5000 0.2493 0.7500 1
+ F F11 2 0.0000 0.0000 0.5005 1
+ F F12 2 0.5000 0.0000 0.5006 1
+

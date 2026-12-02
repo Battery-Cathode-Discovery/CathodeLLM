@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Al6FeTc2Ni
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.70110000
+_cell_length_b   8.38720000
+_cell_length_c   6.63720000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al6FeTc2Ni
+_chemical_formula_sum   'Al12 Fe2 Tc4 Ni2'
+_cell_volume   317.36612016
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.00000000  0.74370000  0.80950000  1.0
+  Al  Al0  1  0.50000000  0.75630000  0.30950000  1.0
+  Al  Al0  1  0.00000000  0.25630000  0.80950000  1.0
+  Al  Al0  1  0.50000000  0.24370000  0.30950000  1.0
+  Al  Al1  1  0.23790000  0.50000000  0.52880000  1.0
+  Al  Al1  1  0.73790000  0.00000000  0.02880000  1.0
+  Al  Al1  1  0.76210000  0.50000000  0.52880000  1.0
+  Al  Al1  1  0.26210000  0.00000000  0.02880000  1.0
+  Al  Al2  1  0.24190000  0.00000000  0.69820000  1.0
+  Al  Al2  1  0.74190000  0.50000000  0.19820000  1.0
+  Al  Al2  1  0.75810000  0.00000000  0.69820000  1.0
+  Al  Al2  1  0.25810000  0.50000000  0.19820000  1.0
+  Fe  Fe3  1  0.00000000  0.00000000  0.40510000  1.0
+  Fe  Fe3  1  0.50000000  0.50000000  0.90510000  1.0
+  Tc  Tc4  1  0.00000000  0.76390000  0.40180000  1.0
+  Tc  Tc4  1  0.50000000  0.73610000  0.90180000  1.0
+  Tc  Tc4  1  0.00000000  0.23610000  0.40180000  1.0
+  Tc  Tc4  1  0.50000000  0.26390000  0.90180000  1.0
+  Ni  Ni5  1  0.00000000  0.50000000  0.89920000  1.0
+  Ni  Ni5  1  0.50000000  0.00000000  0.39920000  1.0

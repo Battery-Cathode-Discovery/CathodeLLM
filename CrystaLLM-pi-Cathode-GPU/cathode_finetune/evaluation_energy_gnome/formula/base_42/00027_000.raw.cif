@@ -1,0 +1,44 @@
+
+data_Cs6Tm1Lu1Br12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Tm 1.2500 1.7500 1.0950
+ Lu 1.2700 1.7500 1.0010
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M P-3m1
+_cell_length_a 8.0579
+_cell_length_b 8.0579
+_cell_length_c 17.8058
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 164
+_chemical_formula_structural Cs6TmLuBr12
+_chemical_formula_sum 'Cs6 Tm1 Lu1 Br12'
+_cell_volume 1007.4467
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 6 0.1677 0.3353 0.7500 1
+ Tm Tm1 1 0.0000 0.0000 0.5000 1
+ Lu Lu2 1 0.0000 0.0000 0.0000 1
+ Br Br3 6 0.1645 0.3290 0.0874 1
+ Br Br4 6 0.1647 0.3294 0.4098 1
+

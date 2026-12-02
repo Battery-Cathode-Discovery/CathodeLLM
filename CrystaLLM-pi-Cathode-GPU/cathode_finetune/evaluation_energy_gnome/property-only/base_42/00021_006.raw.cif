@@ -1,0 +1,61 @@
+
+data_Na3Y6Zr6P9S9O72
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Na 0.9300 1.8000 1.1600
+ Y 1.2200 1.8000 1.0400
+ Zr 1.3300 1.5500 0.8600
+ P 2.1900 1.0000 0.5500
+ S 2.5800 1.0000 0.8800
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 9.0375
+_cell_length_b 9.0430
+_cell_length_c 23.6742
+_cell_angle_alpha 89.8144
+_cell_angle_beta 89.9851
+_cell_angle_gamma 60.1350
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural NaY2Zr2P3(SO8)3
+_chemical_formula_sum 'Na3 Y6 Zr6 P9 S9 O72'
+_cell_volume 1675.3917
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Na Na0 1 0.3157 0.3485 0.3371 1
+ Na Na1 1 0.3330 0.3345 0.8350 1
+ Na Na2 1 0.6580 0.6761 0.6677 1
+ Y Y3 1 0.0003 0.0000 0.1443 1
+ Y Y4 1 0.0039 0.9930 0.3579 1
+ Y Y5 1 0.3258 0.3350 0.6849 1
+ Y Y6 1 0.3394 0.3318 0.9797 1
+ Y Y7 1 0.6646 0.6698 0.8143 1
+ Y Y8 1 0.6655 0.6711 0.5172 1
+ Zr Zr9 1 0.0011 0.0085 0.8528 1
+ Zr Zr10 1 0.3288 0.3417 0.4831 1
+ Zr Zr11 1 0.3353 0.3317 0.1877 1
+ Zr Zr12 1 0.6662 0.6655 0.0245 1
+ Zr Zr13 1 0.6712 0.6609 0.3122 1
+ Zr Zr14 1 0.9949 0.0014 0.6431 1
+ P P15 1 0.0438 0.6276 0.4149 1
+ P P16 1 0.2870 0.7126 0.7484 1
+ P P17 1 0.2897 0.9923 0.2495 1
+ P P18 1 0.3322 0.0417 0.5831 1
+ P P19 1 0.3342 0.6243 0.0823 1
+ P P20 1 0.6217 0.0458

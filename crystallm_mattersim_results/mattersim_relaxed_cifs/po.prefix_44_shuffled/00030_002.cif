@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_RbCeCuSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.18207334
+_cell_length_b   15.23143482
+_cell_length_c   10.91950718
+_cell_angle_alpha   90.00000351
+_cell_angle_beta   89.99999933
+_cell_angle_gamma   90.00000428
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbCeCuSe3
+_chemical_formula_sum   'Rb4 Ce4 Cu4 Se12'
+_cell_volume   695.56144229
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.49999999  0.24354977  0.25000000  1.0
+  Rb  Rb1  1  0.50000000  0.75645023  0.75000000  1.0
+  Rb  Rb2  1  -0.00000001  0.25645024  0.75000002  1.0
+  Rb  Rb3  1  -0.00000000  0.74354978  0.24999999  1.0
+  Ce  Ce4  1  0.50000001  0.49999999  -0.00000001  1.0
+  Ce  Ce5  1  0.50000000  0.50000000  0.50000000  1.0
+  Ce  Ce6  1  0.00000001  -0.00000001  0.50000000  1.0
+  Ce  Ce7  1  -0.00000002  -0.00000001  0.00000000  1.0
+  Cu  Cu8  1  0.50000000  0.03266831  0.75000001  1.0
+  Cu  Cu9  1  0.50000001  0.96733168  0.25000000  1.0
+  Cu  Cu10  1  -0.00000003  0.46733170  0.25000000  1.0
+  Cu  Cu11  1  -0.00000000  0.53266830  0.75000000  1.0
+  Se  Se12  1  0.50000001  0.12302412  0.93636651  1.0
+  Se  Se13  1  0.50000000  0.87697587  0.43636651  1.0
+  Se  Se14  1  0.00000001  0.37697586  0.43636650  1.0
+  Se  Se15  1  0.00000001  0.62302415  0.93636652  1.0
+  Se  Se16  1  -0.00000000  0.62302414  0.56363351  1.0
+  Se  Se17  1  0.00000001  0.37697585  0.06363348  1.0
+  Se  Se18  1  0.50000000  0.87697587  0.06363348  1.0
+  Se  Se19  1  0.50000000  0.12302413  0.56363348  1.0
+  Se  Se20  1  0.50000000  0.44060320  0.75000000  1.0
+  Se  Se21  1  0.49999999  0.55939681  0.25000001  1.0
+  Se  Se22  1  0.00000000  0.05939682  0.25000002  1.0
+  Se  Se23  1  -0.00000000  0.94060319  0.75000000  1.0

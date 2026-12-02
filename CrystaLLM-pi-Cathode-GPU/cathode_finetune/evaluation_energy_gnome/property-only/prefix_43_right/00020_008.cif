@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_KCaVSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.75230000
+_cell_length_b   7.09520000
+_cell_length_c   9.21710000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   107.39670000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KCaVSe4
+_chemical_formula_sum   'K2 Ca2 V2 Se8'
+_cell_volume   421.38228675
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.27170000  0.25000000  0.07020000  1.0
+  K  K0  1  0.72830000  0.75000000  0.92980000  1.0
+  Ca  Ca1  1  0.23020000  0.25000000  0.54780000  1.0
+  Ca  Ca1  1  0.76980000  0.75000000  0.45220000  1.0
+  V  V2  1  0.21720000  0.75000000  0.32080000  1.0
+  V  V2  1  0.78280000  0.25000000  0.67920000  1.0
+  Se  Se3  1  0.00710000  0.49980000  0.72250000  1.0
+  Se  Se3  1  0.99290000  0.50020000  0.27750000  1.0
+  Se  Se3  1  0.99290000  0.99980000  0.27750000  1.0
+  Se  Se3  1  0.00710000  0.00020000  0.72250000  1.0
+  Se  Se4  1  0.41040000  0.75000000  0.56820000  1.0
+  Se  Se4  1  0.58960000  0.25000000  0.43180000  1.0
+  Se  Se5  1  0.41720000  0.75000000  0.16620000  1.0
+  Se  Se5  1  0.58280000  0.25000000  0.83380000  1.0

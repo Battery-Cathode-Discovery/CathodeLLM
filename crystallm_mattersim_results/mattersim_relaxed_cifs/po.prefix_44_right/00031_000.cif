@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_YTa8WCl16
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.43179898
+_cell_length_b   8.91031357
+_cell_length_c   12.40728714
+_cell_angle_alpha   81.68464271
+_cell_angle_beta   99.40549459
+_cell_angle_gamma   133.14545771
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YTa8WCl16
+_chemical_formula_sum   'Y1 Ta8 W1 Cl16'
+_cell_volume   829.26726427
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.24635349  0.20483720  0.47735527  1.0
+  Ta  Ta1  1  0.32101704  0.80399226  0.01359709  1.0
+  Ta  Ta2  1  0.01540270  0.32857366  -0.00010754  1.0
+  Ta  Ta3  1  0.28690829  0.10663790  0.95825372  1.0
+  Ta  Ta4  1  0.67452291  0.20033310  0.98665081  1.0
+  Ta  Ta5  1  0.70694644  0.89518036  0.03955936  1.0
+  Ta  Ta6  1  0.97947516  0.67371383  1.00111089  1.0
+  Ta  Ta7  1  -0.03554056  -0.12710040  0.20011423  1.0
+  Ta  Ta8  1  0.02000406  0.12047198  0.79716481  1.0
+  W  W9  1  -0.00274329  0.00121584  -0.00004388  1.0
+  Cl  Cl10  1  0.18137853  0.83855842  0.84103341  1.0
+  Cl  Cl11  1  0.04580079  0.40592028  0.79697729  1.0
+  Cl  Cl12  1  0.47559134  0.12231907  0.12106380  1.0
+  Cl  Cl13  1  0.81203562  0.16165000  0.15909092  1.0
+  Cl  Cl14  1  0.51835773  0.88330996  0.87818408  1.0
+  Cl  Cl15  1  0.96165663  0.60463493  0.20579240  1.0
+  Cl  Cl16  1  0.04747794  0.97893073  0.64205862  1.0
+  Cl  Cl17  1  0.34767414  0.35348419  0.80746576  1.0
+  Cl  Cl18  1  0.26772508  0.10492189  0.29040186  1.0
+  Cl  Cl19  1  0.92580874  -0.01221037  0.35751546  1.0
+  Cl  Cl20  1  0.73351225  0.90737558  0.71691566  1.0
+  Cl  Cl21  1  0.63953879  0.63437694  0.18409692  1.0
+  Cl  Cl22  1  0.24931475  0.53418837  0.15160462  1.0
+  Cl  Cl23  1  0.74623723  0.46901260  0.84845302  1.0
+  Cl  Cl24  1  0.32775968  0.53914784  0.45697856  1.0
+  Cl  Cl25  1  0.50778451  0.26642385  0.56871285  1.0

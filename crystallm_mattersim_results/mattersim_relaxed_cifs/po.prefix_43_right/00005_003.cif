@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Al6CuRu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.27609504
+_cell_length_b   11.76152422
+_cell_length_c   5.51355093
+_cell_angle_alpha   89.99949812
+_cell_angle_beta   90.13393127
+_cell_angle_gamma   90.00004692
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al6CuRu
+_chemical_formula_sum   'Al12 Cu2 Ru2'
+_cell_volume   277.29443966
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  -0.00318052  0.81800374  0.74867093  1.0
+  Al  Al1  1  0.49681851  0.68199644  0.74866532  1.0
+  Al  Al2  1  0.00318052  0.18199626  0.25132899  1.0
+  Al  Al3  1  0.00318147  0.81800357  0.25133467  1.0
+  Al  Al4  1  -0.00318149  0.18199643  0.74866523  1.0
+  Al  Al5  1  0.50318054  0.68199628  0.25132909  1.0
+  Al  Al6  1  0.50318147  0.31800356  0.25133475  1.0
+  Al  Al7  1  0.49681948  0.31800373  0.74867101  1.0
+  Al  Al8  1  -0.00133897  0.49999989  0.75277637  1.0
+  Al  Al9  1  0.49866102  -0.00000009  0.75277635  1.0
+  Al  Al10  1  1.00133898  0.50000010  0.24722365  1.0
+  Al  Al11  1  0.50133898  0.00000008  0.24722364  1.0
+  Cu  Cu12  1  -0.00000001  0.00000000  0.49999998  1.0
+  Cu  Cu13  1  0.49999999  0.50000000  0.50000002  1.0
+  Ru  Ru14  1  -0.00000000  0.00000000  -0.00000001  1.0
+  Ru  Ru15  1  0.50000002  0.50000000  0.00000001  1.0

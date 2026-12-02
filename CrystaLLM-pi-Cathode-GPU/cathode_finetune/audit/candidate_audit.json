@@ -1,0 +1,291 @@
+{
+  "source_sha256": "457f74e26d254c46fb2fa903d54a0ac2f9ec465b2d2a9609c16eb59b92c5d298",
+  "rows": 29,
+  "unique_formulas": 20,
+  "unique_structure_ids": 29,
+  "negative_reported_hull_rows": 20,
+  "all_Li_capacity_matches": 29,
+  "contains_CIF_column": false,
+  "numeric_ranges": {
+    "Theoretical_Capacity_mAh_g": {
+      "min": 84.29,
+      "max": 531.68
+    },
+    "Theoretical_Average_OCV_V": {
+      "min": 2.368,
+      "max": 4.033
+    },
+    "Formation_Energy_eV_atom": {
+      "min": -2.2013,
+      "max": -1.6326
+    },
+    "E_hull_eV_atom": {
+      "min": -0.1867,
+      "max": 0.0227
+    }
+  },
+  "row_audit": [
+    {
+      "structure_id": "LiMn2NiO4_Li1p-Mn3p-Ni1p-O2-_gen",
+      "formula": "LiMn2NiO4",
+      "capacity_reported_mAh_g": 111.9,
+      "capacity_all_Li_upper_bound_mAh_g": 111.90219503650168,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.1867,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li2Mn2O3_Li1p-Mn2p-O2-_gen",
+      "formula": "Li2Mn2O3",
+      "capacity_reported_mAh_g": 312.09,
+      "capacity_all_Li_upper_bound_mAh_g": 312.087330251486,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.1822,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "LiMn2NiO4_Li1p-Mn2p-Ni3p-O2-_gen",
+      "formula": "LiMn2NiO4",
+      "capacity_reported_mAh_g": 111.9,
+      "capacity_all_Li_upper_bound_mAh_g": 111.90219503650168,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.1458,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li2Mn3NiO6_Li1p-Mn2p-Ni4p-O2-_gen",
+      "formula": "Li2Mn3NiO6",
+      "capacity_reported_mAh_g": 160.78,
+      "capacity_all_Li_upper_bound_mAh_g": 160.78351355764303,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.1287,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li2Mn3NiO6_Li1p-Mn3p-Ni1p-O2-_gen",
+      "formula": "Li2Mn3NiO6",
+      "capacity_reported_mAh_g": 160.78,
+      "capacity_all_Li_upper_bound_mAh_g": 160.78351355764303,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.1279,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li4Mn3O5_Li1p-Mn2p-O2-_gen",
+      "formula": "Li4Mn3O5",
+      "capacity_reported_mAh_g": 393.31,
+      "capacity_all_Li_upper_bound_mAh_g": 393.307790162151,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0561,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li2Mn2Ni5O9_Li1p-Mn3p-Ni2p-O2-_gen",
+      "formula": "Li2Mn2Ni5O9",
+      "capacity_reported_mAh_g": 95.51,
+      "capacity_all_Li_upper_bound_mAh_g": 95.5115491404088,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0508,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "LiMnNi3O5_Li1p-Mn3p-Ni2p-O2-_gen",
+      "formula": "LiMnNi3O5",
+      "capacity_reported_mAh_g": 84.29,
+      "capacity_all_Li_upper_bound_mAh_g": 84.29298503006285,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0463,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "LiMnNiO3_Li1p-Mn4p-Ni1p-O2-_gen",
+      "formula": "LiMnNiO3",
+      "capacity_reported_mAh_g": 158.99,
+      "capacity_all_Li_upper_bound_mAh_g": 158.99257548667504,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0451,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li2Mn3(NiO4)2_Li1p-Mn4p-Ni1p-O2-_gen",
+      "formula": "Li2Mn3(NiO4)2",
+      "capacity_reported_mAh_g": 126.4,
+      "capacity_all_Li_upper_bound_mAh_g": 126.39878733667794,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0438,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li2Mn3(NiO4)2_Li1p-Mn2p-Ni4p-O2-_gen",
+      "formula": "Li2Mn3(NiO4)2",
+      "capacity_reported_mAh_g": 126.4,
+      "capacity_all_Li_upper_bound_mAh_g": 126.39878733667794,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0438,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "LiMnNiO3_Li1p-Mn3p-Ni2p-O2-_gen",
+      "formula": "LiMnNiO3",
+      "capacity_reported_mAh_g": 158.99,
+      "capacity_all_Li_upper_bound_mAh_g": 158.99257548667504,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0433,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li3Mn3(NiO4)2_Li1p-Mn3p-Ni2p-O2-_gen",
+      "formula": "Li3Mn3(NiO4)2",
+      "capacity_reported_mAh_g": 186.55,
+      "capacity_all_Li_upper_bound_mAh_g": 186.54495002872665,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0364,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li2Mn2NiO5_Li1p-Mn3p-Ni2p-O2-_gen",
+      "formula": "Li2Mn2NiO5",
+      "capacity_reported_mAh_g": 204.24,
+      "capacity_all_Li_upper_bound_mAh_g": 204.2418380841132,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0352,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "LiMnNiO3_Li1p-Mn2p-Ni3p-O2-_gen",
+      "formula": "LiMnNiO3",
+      "capacity_reported_mAh_g": 158.99,
+      "capacity_all_Li_upper_bound_mAh_g": 158.99257548667504,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0341,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li2Mn2NiO5_Li1p-Mn2p-Ni4p-O2-_gen",
+      "formula": "Li2Mn2NiO5",
+      "capacity_reported_mAh_g": 204.24,
+      "capacity_all_Li_upper_bound_mAh_g": 204.2418380841132,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0331,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "LiMn2NiO5_Li1p-Mn3p-Ni3p-O2-_gen",
+      "formula": "LiMn2NiO5",
+      "capacity_reported_mAh_g": 104.9,
+      "capacity_all_Li_upper_bound_mAh_g": 104.89508937683196,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0268,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "LiMn2NiO5_Li1p-Mn4p-Ni1p-O2-_gen",
+      "formula": "LiMn2NiO5",
+      "capacity_reported_mAh_g": 104.9,
+      "capacity_all_Li_upper_bound_mAh_g": 104.89508937683196,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0268,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li3Mn2Ni3O7_Li1p-Mn4p-Ni1p-O2-_gen",
+      "formula": "Li3Mn2Ni3O7",
+      "capacity_reported_mAh_g": 192.0,
+      "capacity_all_Li_upper_bound_mAh_g": 191.9991062505652,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0025,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li3Mn2Ni3O8_Li1p-Mn5p-Ni1p-O2-_gen",
+      "formula": "Li3Mn2Ni3O8",
+      "capacity_reported_mAh_g": 184.93,
+      "capacity_all_Li_upper_bound_mAh_g": 184.93367216646035,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": -0.0005,
+      "hull_convention_unresolved": true
+    },
+    {
+      "structure_id": "Li2Mn(NiO2)2_Li1p-Mn2p-Ni2p-O2-_gen",
+      "formula": "Li2Mn(NiO2)2",
+      "capacity_reported_mAh_g": 214.24,
+      "capacity_all_Li_upper_bound_mAh_g": 214.23664955272878,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": 0.004,
+      "hull_convention_unresolved": false
+    },
+    {
+      "structure_id": "Li2MnNiO3_Li1p-Mn2p-Ni2p-O2-_gen",
+      "formula": "Li2MnNiO3",
+      "capacity_reported_mAh_g": 305.41,
+      "capacity_all_Li_upper_bound_mAh_g": 305.40971797056545,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": 0.0074,
+      "hull_convention_unresolved": false
+    },
+    {
+      "structure_id": "Li2Mn(NiO2)3_Li1p-Mn7p-Ni1p-O2-_gen",
+      "formula": "Li2Mn(NiO2)3",
+      "capacity_reported_mAh_g": 157.24,
+      "capacity_all_Li_upper_bound_mAh_g": 157.24109575792394,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": 0.0088,
+      "hull_convention_unresolved": false
+    },
+    {
+      "structure_id": "Li3Mn2Ni3O8_Li1p-Mn2p-Ni3p-O2-_gen",
+      "formula": "Li3Mn2Ni3O8",
+      "capacity_reported_mAh_g": 184.93,
+      "capacity_all_Li_upper_bound_mAh_g": 184.93367216646035,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": 0.0116,
+      "hull_convention_unresolved": false
+    },
+    {
+      "structure_id": "Li2MnO2_Li1p-Mn2p-O2-_gen",
+      "formula": "Li2MnO2",
+      "capacity_reported_mAh_g": 531.68,
+      "capacity_all_Li_upper_bound_mAh_g": 531.6760175143843,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": 0.0143,
+      "hull_convention_unresolved": false
+    },
+    {
+      "structure_id": "LiMnO2_Li1p-Mn3p-O2-_gen",
+      "formula": "LiMnO2",
+      "capacity_reported_mAh_g": 285.49,
+      "capacity_all_Li_upper_bound_mAh_g": 285.49314271114764,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": 0.0164,
+      "hull_convention_unresolved": false
+    },
+    {
+      "structure_id": "Li2Mn2Ni3O8_Li1p-Mn4p-Ni2p-O2-_gen",
+      "formula": "Li2Mn2Ni3O8",
+      "capacity_reported_mAh_g": 125.29,
+      "capacity_all_Li_upper_bound_mAh_g": 125.28930823063897,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": 0.0187,
+      "hull_convention_unresolved": false
+    },
+    {
+      "structure_id": "Li2Mn(NiO2)3_Li1p-Mn4p-Ni2p-O2-_gen",
+      "formula": "Li2Mn(NiO2)3",
+      "capacity_reported_mAh_g": 157.24,
+      "capacity_all_Li_upper_bound_mAh_g": 157.24109575792394,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": 0.0219,
+      "hull_convention_unresolved": false
+    },
+    {
+      "structure_id": "Li3Mn2NiO6_Li1p-Mn4p-Ni1p-O2-_gen",
+      "formula": "Li3Mn2NiO6",
+      "capacity_reported_mAh_g": 281.74,
+      "capacity_all_Li_upper_bound_mAh_g": 281.7364158779972,
+      "capacity_matches_all_Li_within_0p2_mAh_g": true,
+      "reported_hull_eV_atom": 0.0227,
+      "hull_convention_unresolved": false
+    }
+  ],
+  "decision": "Reference shortlist only. Not admitted to training: no CIFs, reaction definitions, or resolved hull provenance."
+}

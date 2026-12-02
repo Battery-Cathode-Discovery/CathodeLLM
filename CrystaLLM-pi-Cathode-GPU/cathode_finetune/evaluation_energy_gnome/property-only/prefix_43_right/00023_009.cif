@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_CsMn2VF8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.97290000
+_cell_length_b   6.87950000
+_cell_length_c   7.83600000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   95.26710000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsMn2VF8
+_chemical_formula_sum   'Cs2 Mn4 V2 F16'
+_cell_volume   427.98639210
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.00000000  0.00000000  0.50000000  1.0
+  Cs  Cs0  1  0.50000000  0.50000000  0.50000000  1.0
+  Mn  Mn1  1  0.02410000  0.50000000  0.79320000  1.0
+  Mn  Mn1  1  0.52410000  0.00000000  0.79320000  1.0
+  Mn  Mn1  1  0.97590000  0.50000000  0.20680000  1.0
+  Mn  Mn1  1  0.47590000  0.00000000  0.20680000  1.0
+  V  V2  1  0.00000000  0.00000000  0.00000000  1.0
+  V  V2  1  0.50000000  0.50000000  0.00000000  1.0
+  F  F3  1  0.00980000  0.79870000  0.18280000  1.0
+  F  F3  1  0.50980000  0.70130000  0.18280000  1.0
+  F  F3  1  0.99020000  0.20130000  0.81720000  1.0
+  F  F3  1  0.99020000  0.79870000  0.81720000  1.0
+  F  F3  1  0.00980000  0.20130000  0.18280000  1.0
+  F  F3  1  0.49020000  0.70130000  0.81720000  1.0
+  F  F3  1  0.49020000  0.29870000  0.81720000  1.0
+  F  F3  1  0.50980000  0.29870000  0.18280000  1.0
+  F  F4  1  0.15370000  0.50000000  0.57740000  1.0
+  F  F4  1  0.65370000  0.00000000  0.57740000  1.0
+  F  F4  1  0.84630000  0.50000000  0.42260000  1.0
+  F  F4  1  0.34630000  0.00000000  0.42260000  1.0
+  F  F5  1  0.21850000  0.50000000  0.00960000  1.0
+  F  F5  1  0.71850000  0.00000000  0.00960000  1.0
+  F  F5  1  0.78150000  0.50000000  0.99040000  1.0
+  F  F5  1  0.28150000  0.00000000  0.99040000  1.0

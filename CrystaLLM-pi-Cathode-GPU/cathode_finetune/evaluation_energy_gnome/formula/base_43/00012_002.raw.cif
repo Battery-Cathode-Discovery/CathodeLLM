@@ -1,0 +1,46 @@
+
+data_Cs12Al2Te8Br2
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Al 1.6100 1.2500 0.6750
+ Te 2.1000 1.4000 1.2933
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 16.3986
+_cell_length_b 10.4022
+_cell_length_c 9.4451
+_cell_angle_alpha 90.0000
+_cell_angle_beta 119.0286
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural Cs6AlTe4Br
+_chemical_formula_sum 'Cs12 Al2 Te8 Br2'
+_cell_volume 1404.5265
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.1002 0.6005 0.8363 1
+ Cs Cs1 4 0.1417 0.1891 0.4607 1
+ Cs Cs2 4 0.1799 0.9688 0.0623 1
+ Al Al3 2 0.0000 0.3180 0.0000 1
+ Te Te4 4 0.0919 0.4288 0.2180 1
+ Te Te5 4 0.1488 0.1684 0.7925 1
+ Br Br6 2 0.0000 0.8393 0.5000 1
+

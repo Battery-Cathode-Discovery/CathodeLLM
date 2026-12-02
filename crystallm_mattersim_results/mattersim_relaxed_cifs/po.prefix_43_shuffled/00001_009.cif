@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CaYPBr
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.45239420
+_cell_length_b   4.45239461
+_cell_length_c   23.40230779
+_cell_angle_alpha   90.00000737
+_cell_angle_beta   90.00001355
+_cell_angle_gamma   120.00000768
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaYPBr
+_chemical_formula_sum   'Ca3 Y3 P3 Br3'
+_cell_volume   401.76910824
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.66666658  0.33333338  0.67661752  1.0
+  Ca  Ca1  1  0.33333324  0.66666665  0.00995086  1.0
+  Ca  Ca2  1  -0.00000003  -0.00000017  0.34328422  1.0
+  Y  Y3  1  0.66666654  0.33333344  0.48944483  1.0
+  Y  Y4  1  0.33333330  0.66666657  0.82277814  1.0
+  Y  Y5  1  -0.00000001  -0.00000001  0.15611147  1.0
+  P  P6  1  0.66666682  0.33333324  0.38312752  1.0
+  P  P7  1  0.33333339  0.66666679  0.71646083  1.0
+  P  P8  1  0.00000004  0.00000003  0.04979416  1.0
+  Br  Br9  1  0.66666675  0.33333331  0.88994348  1.0
+  Br  Br10  1  0.33333340  0.66666669  0.22327680  1.0
+  Br  Br11  1  -0.00000001  0.00000008  0.55661017  1.0

@@ -1,0 +1,44 @@
+
+data_Dy3Y18Ir3I36
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Dy 1.2200 1.7500 1.1310
+ Y 1.2200 1.8000 1.0400
+ Ir 2.2000 1.3500 0.7650
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M R-3
+_cell_length_a 15.7491
+_cell_length_b 15.7491
+_cell_length_c 10.9984
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 148
+_chemical_formula_structural DyY6IrI12
+_chemical_formula_sum 'Dy3 Y18 Ir3 I36'
+_cell_volume 2361.5307
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 18 0.0431 0.8876 0.8619 1.0
+ Dy Dy1 3 0.0000 0.0000 0.5000 1.0
+ Ir Ir2 3 0.0000 0.0000 0.0000 1.0
+ I I3 18 0.0209 0.4340 0.6582 1.0
+ I I4 18 0.0496 0.8748 0.3385 1.0
+

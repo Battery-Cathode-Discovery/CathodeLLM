@@ -1,0 +1,51 @@
+
+data_Li48Mn8Al8O32
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Li 0.9800 1.4500 0.9000
+ Mn 1.5500 1.4000 0.8775
+ Al 1.6100 1.2500 0.6750
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M Pbca
+_cell_length_a 5.2918
+_cell_length_b 20.4504
+_cell_length_c 9.2548
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 61
+_chemical_formula_structural Li6MnAlO4
+_chemical_formula_sum 'Li48 Mn8 Al8 O32'
+_cell_volume 997.1400
+_cell_formula_units_Z 8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Li Li0 8 0.0833 0.2314 0.4166 1.0
+ Li Li1 8 0.0871 0.6257 0.6665 1.0
+ Li Li2 8 0.0895 0.6242 0.1644 1.0
+ Li Li3 8 0.1241 0.5259 0.4145 1.0
+ Li Li4 8 0.2224 0.0211 0.6668 1.0
+ Li Li5 8 0.2316 0.6241 0.9341 1.0
+ Mn Mn6 8 0.1796 0.1258 0.1689 1.0
+ Al Al7 8 0.1923 0.1245 0.8328 1.0
+ O O8 8 0.0447 0.1267 0.9963 1.0
+ O O9 8 0.0570 0.7238 0.7507 1.0
+ O O10 8 0.1724 0.0419 0.3307 1.0
+ O O11 8 0.1876 0.1256 0.6681 1.0
+

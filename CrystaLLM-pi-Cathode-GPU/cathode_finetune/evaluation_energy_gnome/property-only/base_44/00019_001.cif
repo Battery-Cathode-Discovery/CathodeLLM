@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_CaLa2(AgSn)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.86480000
+_cell_length_b   4.86480000
+_cell_length_c   28.88110000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaLa2(AgSn)2
+_chemical_formula_sum   'Ca3 La6 Ag6 Sn6'
+_cell_volume   591.93544028
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.33333333  0.66666667  0.66666667  1.0
+  Ca  Ca0  1  0.00000000  0.00000000  0.00000000  1.0
+  Ca  Ca0  1  0.66666667  0.33333333  0.33333333  1.0
+  La  La1  1  0.33333333  0.66666667  0.79906667  1.0
+  La  La1  1  0.00000000  0.00000000  0.13240000  1.0
+  La  La1  1  0.66666667  0.33333333  0.46573333  1.0
+  La  La1  1  0.00000000  0.00000000  0.86760000  1.0
+  La  La1  1  0.33333333  0.66666667  0.53426667  1.0
+  La  La1  1  0.66666667  0.33333333  0.20093333  1.0
+  Ag  Ag2  1  0.33333333  0.66666667  0.07106667  1.0
+  Ag  Ag2  1  0.00000000  0.00000000  0.40440000  1.0
+  Ag  Ag2  1  0.66666667  0.33333333  0.73773333  1.0
+  Ag  Ag2  1  0.00000000  0.00000000  0.59560000  1.0
+  Ag  Ag2  1  0.33333333  0.66666667  0.26226667  1.0
+  Ag  Ag2  1  0.66666667  0.33333333  0.92893333  1.0
+  Sn  Sn3  1  0.33333333  0.66666667  0.92796667  1.0
+  Sn  Sn3  1  0.00000000  0.00000000  0.26130000  1.0
+  Sn  Sn3  1  0.66666667  0.33333333  0.59463333  1.0
+  Sn  Sn3  1  0.00000000  0.00000000  0.73870000  1.0
+  Sn  Sn3  1  0.33333333  0.66666667  0.40536667  1.0
+  Sn  Sn3  1  0.66666667  0.33333333  0.07203333  1.0

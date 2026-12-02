@@ -1,0 +1,52 @@
+
+data_Ta4Be4Nb4Re1Tc2B12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ta 1.5000 1.4500 0.8200
+ Be 1.5700 1.0500 0.5900
+ Nb 1.6000 1.4500 0.8200
+ Re 1.9000 1.3500 0.7125
+ Tc 1.9000 1.3500 0.7417
+ B 2.0400 0.8500 0.4100
+
+_symmetry_space_group_name_H-M Pmmm
+_cell_length_a 3.1511
+_cell_length_b 8.6071
+_cell_length_c 10.8553
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 47
+_chemical_formula_structural Ta4Be4Nb4Re(TcB6)2
+_chemical_formula_sum 'Ta4 Be4 Nb4 Re1 Tc2 B12'
+_cell_volume 294.0785
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ta Ta0 4 0.5000 0.1742 0.3373 1.0
+ Be Be1 2 0.0000 0.1868 0.0000 1.0
+ Be Be2 2 0.0000 0.3100 0.5000 1.0
+ Nb Nb3 2 0.0000 0.5000 0.1647 1.0
+ Nb Nb4 2 0.5000 0.3222 0.0000 1.0
+ Tc Tc5 2 0.0000 0.0000 0.1648 1.0
+ Re Re6 1 0.5000 0.5000 0.5000 1.0
+ B B7 4 0.0000 0.1869 0.1709 1.0
+ B B8 4 0.5000 0.3336 0.5822 1.0
+ B B9 2 0.0000 0.0000 0.3986 1.0
+ B B10 2 0.5000 0.0000 0.0000 1.0
+

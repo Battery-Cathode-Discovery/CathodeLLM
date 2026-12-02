@@ -1,0 +1,50 @@
+
+data_Yb4Y4Os1Br12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Yb 1.1000 1.7500 1.0840
+ Y 1.2200 1.8000 1.0400
+ Os 2.2000 1.3000 0.6730
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 9.1839
+_cell_length_b 9.2389
+_cell_length_c 9.2653
+_cell_angle_alpha 107.4496
+_cell_angle_beta 106.9118
+_cell_angle_gamma 106.0426
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Yb4Y4OsBr12
+_chemical_formula_sum 'Yb4 Y4 Os1 Br12'
+_cell_volume 658.6694
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Yb Yb0 2 0.0247 0.1072 0.3149 1.0
+ Yb Yb1 2 0.3882 0.8024 0.4409 1.0
+ Y Y2 2 0.0979 0.3140 0.0258 1.0
+ Y Y3 2 0.3186 0.0266 0.1084 1.0
+ Os Os4 1 0.0000 0.0000 0.0000 1.0
+ Br Br5 2 0.0595 0.2143 0.6924 1.0
+ Br Br6 2 0.1185 0.4572 0.3138 1.0
+ Br Br7 2 0.2141 0.6836 0.0708 1.0
+ Br Br8 2 0.3170 0.9264 0.7887 1.0
+ Br Br9 2 0.3691 0.1373 0.4531 1.0
+ Br Br10 2 0.4599 0.3908 0.1732 1.0
+

@@ -1,0 +1,46 @@
+
+data_Cs4Sc4Cd4F28
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Sc 1.3600 1.6000 0.8850
+ Cd 1.6900 1.5500 1.0900
+ F 3.9800 0.5000 0.7050
+
+_symmetry_space_group_name_H-M Cmcm
+_cell_length_a 6.7356
+_cell_length_b 11.0370
+_cell_length_c 8.7732
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 63
+_chemical_formula_structural CsScCdF7
+_chemical_formula_sum 'Cs4 Sc4 Cd4 F28'
+_cell_volume 650.9866
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0000 0.0000 0.0000 1.0
+ Sc Sc1 4 0.0000 0.3092 0.7500 1.0
+ Cd Cd2 4 0.0000 0.3074 0.2500 1.0
+ F F3 8 0.0000 0.3006 0.5231 1.0
+ F F4 8 0.1691 0.1495 0.7500 1.0
+ F F5 8 0.1963 0.1417 0.2500 1.0
+ F F6 4 0.0000 0.4812 0.7500 1.0
+

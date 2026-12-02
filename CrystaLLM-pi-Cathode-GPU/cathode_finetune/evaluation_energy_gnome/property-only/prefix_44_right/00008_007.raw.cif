@@ -1,0 +1,57 @@
+
+data_Y48Al12Ni3O108
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Al 1.6100 1.2500 0.6750
+ Ni 1.9100 1.3500 0.7400
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M R3m
+_cell_length_a 13.4366
+_cell_length_b 13.4366
+_cell_length_c 16.9222
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 160
+_chemical_formula_structural Y16Al4NiO36
+_chemical_formula_sum 'Y48 Al12 Ni3 O108'
+_cell_volume 2640.0325
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 18 0.0001 0.2995 0.0000 1.0
+ Y Y1 9 0.0800 0.1600 0.1667 1.0
+ Y Y2 9 0.0832 0.1664 0.8333 1.0
+ Y Y3 9 0.1673 0.0836 0.5001 1.0
+ Y Y4 3 0.0000 0.0000 0.3568 1.0
+ Al Al5 9 0.1675 0.3350 0.3332 1.0
+ Al Al6 3 0.0000 0.0000 0.6436 1.0
+ Ni Ni7 3 0.0000 0.0000 0.9998 1.0
+ O O8 18 0.0023 0.2933 0.7021 1.0
+ O O9 18 0.0029 0.2936 0.2975 1.0
+ O O10 9 0.0482 0.5241 0.3917 1.0
+ O O11 9 0.0722 0.1443 0.0234 1.0
+ O O12 9 0.0776 0.1553 0.1490 1.0
+ O O13 9 0.1707 0.0853 0.6558 1.0
+ O O14 9 0.1807 0.3614 0.4264 1.0
+ O O15 9 0.1863 0.0932 0.3134 1.0
+ O O16 9 0.1870 0.3741 0.9243 1.0
+ O O17 3 0.0000 0.0000 0.4760 1.0
+

@@ -1,0 +1,44 @@
+
+data_Ca2Y2Cl8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Y 1.2200 1.8000 1.0400
+ Cl 3.1600 1.0000 0.7800
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 13.6321
+_cell_length_b 3.9800
+_cell_length_c 18.3616
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural CaYCl4
+_chemical_formula_sum 'Ca2 Y2 Cl8'
+_cell_volume 998.0817
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 2 0.3695 0.2500 0.4990 1.0
+ Y Y1 2 0.1086 0.7500 0.5002 1.0
+ Cl Cl2 2 0.0445 0.2500 0.5821 1.0
+ Cl Cl3 2 0.1936 0.2500 0.4203 1.0
+ Cl Cl4 2 0.2760 0.7500 0.5821 1.0
+ Cl Cl5 2 0.4557 0.7500 0.4281 1.0
+

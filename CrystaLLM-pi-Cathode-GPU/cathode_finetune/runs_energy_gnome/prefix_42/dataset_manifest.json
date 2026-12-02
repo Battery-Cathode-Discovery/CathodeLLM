@@ -1,0 +1,198 @@
+{
+  "source": {
+    "repository": "https://github.com/paolodeangelis/Energy-GNoME.git",
+    "revision": "19a73444729cf142aa46669a77fca675673b59c0",
+    "tables_sha256": {
+      "Li": "1e06425462b3031d35eb0aa7edc589491ac77ad0b225f382ad48215f660def32",
+      "Na": "ef595592c40da98f2c29f17586a7d33ce8bee8db607ab9413e992b6efb37eb0f",
+      "K": "baf91b0d81e766e215dd924c741f58b7b7ebcba8ad1431d2bb2b07b15652a85d",
+      "Rb": "3ff3370b35f12f6de34f1e050b562cfa98b2e515a092cf89d9e70e962abc72d1",
+      "Cs": "1674533c6df857881dcb25b513e811ec6168fa36842b38635c0ea7a121f39f75",
+      "Mg": "a1b0da2f87f44de2bfdfc8c3beee7446afb90c19e81b9d90a482b777c81aa556",
+      "Ca": "6ffd0a2c1f11d5a9f16e48ef44b0ce39184fd7a39905e7037a1c3e5f84556854",
+      "Al": "7faca746b4856a0cea246a2d807577534fc098964124486fbb20e98ab69e2c9b",
+      "Y": "a027f9d68cecf188369ce168cb404e368041ae7cb6550162d0551a32683b7506"
+    },
+    "raw_counts_by_ion": {
+      "Li": 413,
+      "Na": 779,
+      "K": 1327,
+      "Rb": 3559,
+      "Cs": 4634,
+      "Mg": 888,
+      "Ca": 1128,
+      "Al": 6280,
+      "Y": 2235
+    },
+    "source_columns": {
+      "average_voltage_V": "Average Voltage (V)",
+      "capacity_mAh_g": "Gravimetric capacity (mAh/g)",
+      "ehull_discharge_eV_atom": "Stability discharge (eV/atom)"
+    },
+    "capacity_definition": "theoretical capacity from working-ion content and assigned charge"
+  },
+  "base_commit": "09d52e3dfc49b614e4ddc534b70e653d675f6147",
+  "pi_commit": null,
+  "accepted": 18270,
+  "rejected": 2973,
+  "rejection_reasons": {
+    "CIF exceeds text context; never silently truncate": 2973
+  },
+  "counts": {
+    "test": 2742,
+    "train": 12792,
+    "validation": 2736
+  },
+  "split_groups": {
+    "test": 2661,
+    "train": 12416,
+    "validation": 2661
+  },
+  "distinct_materials": 17738,
+  "ion_split_counts": [
+    {
+      "working_ion": "Al",
+      "split": "test",
+      "count": 851
+    },
+    {
+      "working_ion": "Al",
+      "split": "train",
+      "count": 3956
+    },
+    {
+      "working_ion": "Al",
+      "split": "validation",
+      "count": 846
+    },
+    {
+      "working_ion": "Ca",
+      "split": "test",
+      "count": 146
+    },
+    {
+      "working_ion": "Ca",
+      "split": "train",
+      "count": 695
+    },
+    {
+      "working_ion": "Ca",
+      "split": "validation",
+      "count": 182
+    },
+    {
+      "working_ion": "Cs",
+      "split": "test",
+      "count": 563
+    },
+    {
+      "working_ion": "Cs",
+      "split": "train",
+      "count": 2700
+    },
+    {
+      "working_ion": "Cs",
+      "split": "validation",
+      "count": 577
+    },
+    {
+      "working_ion": "K",
+      "split": "test",
+      "count": 162
+    },
+    {
+      "working_ion": "K",
+      "split": "train",
+      "count": 858
+    },
+    {
+      "working_ion": "K",
+      "split": "validation",
+      "count": 157
+    },
+    {
+      "working_ion": "Li",
+      "split": "test",
+      "count": 59
+    },
+    {
+      "working_ion": "Li",
+      "split": "train",
+      "count": 240
+    },
+    {
+      "working_ion": "Li",
+      "split": "validation",
+      "count": 76
+    },
+    {
+      "working_ion": "Mg",
+      "split": "test",
+      "count": 99
+    },
+    {
+      "working_ion": "Mg",
+      "split": "train",
+      "count": 424
+    },
+    {
+      "working_ion": "Mg",
+      "split": "validation",
+      "count": 91
+    },
+    {
+      "working_ion": "Na",
+      "split": "test",
+      "count": 106
+    },
+    {
+      "working_ion": "Na",
+      "split": "train",
+      "count": 502
+    },
+    {
+      "working_ion": "Na",
+      "split": "validation",
+      "count": 99
+    },
+    {
+      "working_ion": "Rb",
+      "split": "test",
+      "count": 471
+    },
+    {
+      "working_ion": "Rb",
+      "split": "train",
+      "count": 2134
+    },
+    {
+      "working_ion": "Rb",
+      "split": "validation",
+      "count": 462
+    },
+    {
+      "working_ion": "Y",
+      "split": "test",
+      "count": 285
+    },
+    {
+      "working_ion": "Y",
+      "split": "train",
+      "count": 1283
+    },
+    {
+      "working_ion": "Y",
+      "split": "validation",
+      "count": 246
+    }
+  ],
+  "heldout_only_working_ions": [],
+  "condition_input_width": 3,
+  "files": {
+    "train.parquet": "c2c09a081d6713d2f213279b90b9d6018b1fdbd3c4cfdaaaf8a3486319691eb3",
+    "validation.parquet": "e7f578a77e27267cb681c26e5ec56074299848772de621091ebd22aa527e002b",
+    "test.parquet": "adb2a3ef0463784bca4ef1cf3090cecf27c146aff9f40404f4c2613c7be5e8be",
+    "scaler.json": "d0ad39a9251c4a9c8fea95481af316b459d87d3d2dc591e23039918eaa7959bd",
+    "resolved_config.json": "d2e3b8c8cac6613d42d53b0532ca2bf1a6e6085ce713ba79e1f3f41c6fd58ed3"
+  }
+}

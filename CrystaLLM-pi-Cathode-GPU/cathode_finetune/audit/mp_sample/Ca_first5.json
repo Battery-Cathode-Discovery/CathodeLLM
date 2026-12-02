@@ -1,0 +1,80 @@
+{
+  "data": [
+    {
+      "thermo_type": null,
+      "working_ion": "Ca",
+      "num_steps": 1,
+      "formula_charge": "TiH6(OF3)2",
+      "formula_discharge": "CaTiH6(OF3)2",
+      "average_voltage": 1.148196059999999,
+      "capacity_grav": 223.36255944269217,
+      "stability_charge": 0.019473486833326,
+      "stability_discharge": 0.22245878968750102,
+      "id_charge": "mp-aaacqtgl",
+      "id_discharge": "mp-aaacsfei"
+    },
+    {
+      "thermo_type": null,
+      "working_ion": "Ca",
+      "num_steps": 1,
+      "formula_charge": "CaMn2F10",
+      "formula_discharge": "CaMnF5",
+      "average_voltage": 5.314492394999998,
+      "capacity_grav": 141.05444266053476,
+      "stability_charge": 0.035209017884614,
+      "stability_discharge": 0.0,
+      "id_charge": "mp-aaadcjdm",
+      "id_discharge": "mp-aaabfspm"
+    },
+    {
+      "thermo_type": null,
+      "working_ion": "Ca",
+      "num_steps": 1,
+      "formula_charge": "MnF4",
+      "formula_discharge": "CaMnF4",
+      "average_voltage": 5.524477400000001,
+      "capacity_grav": 313.44991259743796,
+      "stability_charge": 0.33212030150000105,
+      "stability_discharge": 0.032887254166666005,
+      "id_charge": "mp-aaadawgv",
+      "id_discharge": "mp-aaadbofi"
+    },
+    {
+      "thermo_type": null,
+      "working_ion": "Ca",
+      "num_steps": 1,
+      "formula_charge": "MoF5",
+      "formula_discharge": "CaMoF5",
+      "average_voltage": 4.103958445000003,
+      "capacity_grav": 232.03739482329536,
+      "stability_charge": 0.05921390000000001,
+      "stability_discharge": 0.008519323571430001,
+      "id_charge": "mp-aaadcawd",
+      "id_discharge": "mp-aaadbuwr"
+    },
+    {
+      "thermo_type": null,
+      "working_ion": "Ca",
+      "num_steps": 1,
+      "formula_charge": "Ca3Ta4(O6F)2",
+      "formula_discharge": "Ca2Ta2O6F",
+      "average_voltage": 0.389287279999993,
+      "capacity_grav": 48.11353828556192,
+      "stability_charge": 0.018114958571427,
+      "stability_discharge": 0.07550975922728001,
+      "id_charge": "mp-aaacrwcs",
+      "id_discharge": "mp-aaaaavoa"
+    }
+  ],
+  "meta": {
+    "api_version": "0.88.3",
+    "time_stamp": "2026-11-19T05:06:06.590211+00:00",
+    "total_doc": 625,
+    "facet": null,
+    "max_limit": 1000,
+    "default_fields": [
+      "battery_id",
+      "last_updated"
+    ]
+  }
+}

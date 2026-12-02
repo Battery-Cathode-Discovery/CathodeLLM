@@ -1,0 +1,10 @@
+mode,group,attempts,valid,with_ehull,stable,stable&novel,SUN,SUN_0,SUN_strict,SUN_%_of_attempts,SUN_strict_%
+discovery,prefix_right,100,64,59,40,30,30,12,30,30.0,30.0
+formula,base,1920,659,637,343,253,83,28,62,4.32,3.23
+formula,domain,1920,1332,1240,1128,1038,187,114,76,9.74,3.96
+formula,prefix_right,1920,1286,1205,1088,998,183,112,73,9.53,3.8
+formula,prefix_shuffled,1920,1278,1197,1076,986,185,112,76,9.64,3.96
+property-only,base,960,942,776,231,144,144,12,144,15.0,15.0
+property-only,domain,960,617,568,347,267,264,120,218,27.5,22.71
+property-only,prefix_right,960,571,530,265,228,225,83,193,23.44,20.1
+property-only,prefix_shuffled,960,619,563,324,278,274,99,236,28.54,24.58

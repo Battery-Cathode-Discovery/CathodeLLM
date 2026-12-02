@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_RbNaSn2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.06320337
+_cell_length_b   8.06320285
+_cell_length_c   8.06320334
+_cell_angle_alpha   90.00000152
+_cell_angle_beta   89.99999877
+_cell_angle_gamma   89.99999998
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbNaSn2
+_chemical_formula_sum   'Rb4 Na4 Sn8'
+_cell_volume   524.23113577
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  -0.00000000  0.50000000  -0.00000000  1.0
+  Rb  Rb1  1  0.50000000  0.00000000  -0.00000000  1.0
+  Rb  Rb2  1  0.00000000  0.00000000  0.50000000  1.0
+  Rb  Rb3  1  0.50000000  0.50000000  0.50000000  1.0
+  Na  Na4  1  -0.00000000  -0.00000000  -0.00000000  1.0
+  Na  Na5  1  0.50000000  0.50000000  0.00000000  1.0
+  Na  Na6  1  0.50000000  -0.00000000  0.50000000  1.0
+  Na  Na7  1  0.00000000  0.50000000  0.50000000  1.0
+  Sn  Sn8  1  0.75000000  0.25000000  0.75000000  1.0
+  Sn  Sn9  1  0.75000000  0.25000000  0.25000000  1.0
+  Sn  Sn10  1  0.75000000  0.75000000  0.25000000  1.0
+  Sn  Sn11  1  0.25000000  0.75000000  0.25000000  1.0
+  Sn  Sn12  1  0.25000000  0.25000000  0.25000000  1.0
+  Sn  Sn13  1  0.75000000  0.75000000  0.75000000  1.0
+  Sn  Sn14  1  0.25000000  0.75000000  0.75000000  1.0
+  Sn  Sn15  1  0.25000000  0.25000000  0.75000000  1.0

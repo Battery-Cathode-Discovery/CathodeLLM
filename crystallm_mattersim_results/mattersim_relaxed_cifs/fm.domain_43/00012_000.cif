@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.05201325
+_cell_length_b   12.05198635
+_cell_length_c   9.32741380
+_cell_angle_alpha   89.99997391
+_cell_angle_beta   89.99995736
+_cell_angle_gamma   119.99993209
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1173.30360394
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53002260  0.46995209  0.31889313  1.0
+  Cs  Cs1  1  0.06006579  0.53002027  0.81889074  1.0
+  Cs  Cs2  1  0.93993057  0.46995443  0.31889054  1.0
+  Cs  Cs3  1  0.46997743  0.93992826  0.81889173  1.0
+  Cs  Cs4  1  0.53001900  0.06006454  0.31889216  1.0
+  Cs  Cs5  1  0.46995565  0.53002246  0.81889331  1.0
+  Cs  Cs6  1  0.86595322  0.73190441  0.00622680  1.0
+  Cs  Cs7  1  0.13403741  0.86594492  0.50623277  1.0
+  Cs  Cs8  1  0.86595073  0.13403630  0.00623249  1.0
+  Cs  Cs9  1  0.73190827  0.86594673  0.50622044  1.0
+  Cs  Cs10  1  0.13403976  0.26808179  0.50622612  1.0
+  Cs  Cs11  1  0.26808474  0.13403337  0.00622043  1.0
+  Al  Al12  1  0.66666342  0.33332732  0.71176950  1.0
+  Al  Al13  1  0.33333036  0.66666045  0.21176936  1.0
+  Te  Te14  1  0.78907428  0.57814925  0.61533637  1.0
+  Te  Te15  1  0.21091996  0.78907129  0.11533306  1.0
+  Te  Te16  1  0.78906915  0.21090980  0.61534354  1.0
+  Te  Te17  1  0.57815553  0.78906695  0.11535000  1.0
+  Te  Te18  1  0.21091702  0.42183357  0.11535676  1.0
+  Te  Te19  1  0.42183594  0.21091333  0.61536024  1.0
+  Te  Te20  1  0.66666575  0.33332658  0.00585525  1.0
+  Te  Te21  1  0.33332740  0.66665979  0.50585521  1.0
+  Br  Br22  1  -0.00000550  -0.00000389  0.76707999  1.0
+  Br  Br23  1  0.00000151  -0.00000401  0.26708005  1.0

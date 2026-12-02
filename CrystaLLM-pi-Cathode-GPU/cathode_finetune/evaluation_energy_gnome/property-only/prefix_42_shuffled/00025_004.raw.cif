@@ -1,0 +1,45 @@
+
+data_Cs2Cr2Sb2O8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Cr 1.6600 1.4000 0.9400
+ Sb 2.0500 1.4500 0.8300
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 5.4286
+_cell_length_b 5.9408
+_cell_length_c 8.3367
+_cell_angle_alpha 90.0000
+_cell_angle_beta 93.6763
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural CsCrSbO4
+_chemical_formula_sum 'Cs2 Cr2 Sb2 O8'
+_cell_volume 269.1738
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.2659 0.2500 0.8884 1.0
+ Cr Cr1 2 0.1504 0.2500 0.3585 1.0
+ Sb Sb2 2 0.3279 0.7500 0.5292 1.0
+ O O3 4 0.3682 0.0043 0.3576 1.0
+ O O4 2 0.0640 0.7500 0.7670 1.0
+ O O5 2 0.1290 0.7500 0.4247 1.0
+

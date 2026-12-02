@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "material_id": "mp-aaaaakcw",
+      "thermo_type": "GGA_GGA+U",
+      "formation_energy_per_atom": -2.338630507510417,
+      "energy_above_hull": 0.20021022276040945
+    },
+    {
+      "material_id": "mp-aaaaakcw",
+      "thermo_type": "GGA_GGA+U_R2SCAN",
+      "formation_energy_per_atom": -2.3357377832053565,
+      "energy_above_hull": 0.20037532110415945
+    },
+    {
+      "material_id": "mp-aaabryuv",
+      "thermo_type": "GGA_GGA+U",
+      "formation_energy_per_atom": -1.8993046481547629,
+      "energy_above_hull": 0.3788265027976223
+    },
+    {
+      "material_id": "mp-aaabryuv",
+      "thermo_type": "GGA_GGA+U_R2SCAN",
+      "formation_energy_per_atom": -1.898994502627551,
+      "energy_above_hull": 0.3874449190079403
+    }
+  ],
+  "meta": {
+    "api_version": "0.88.3",
+    "time_stamp": "2026-11-19T05:09:51.150612+00:00",
+    "total_doc": 4,
+    "facet": null,
+    "max_limit": 1000,
+    "default_fields": [
+      "thermo_id",
+      "material_id",
+      "last_updated"
+    ]
+  }
+}

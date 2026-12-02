@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Rb6TmScCl12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.16019926
+_cell_length_b   7.58889439
+_cell_length_c   9.13793943
+_cell_angle_alpha   89.99999605
+_cell_angle_beta   89.93620595
+_cell_angle_gamma   90.00000351
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb6TmScCl12
+_chemical_formula_sum   'Rb6 Tm1 Sc1 Cl12'
+_cell_volume   635.23063700
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.23658631  0.50000001  0.42323833  1.0
+  Rb  Rb1  1  0.76341370  0.50000000  0.57676169  1.0
+  Rb  Rb2  1  0.42036153  -0.00000000  0.75531314  1.0
+  Rb  Rb3  1  0.57963847  0.00000000  0.24468686  1.0
+  Rb  Rb4  1  0.00000000  -0.00000001  0.00000001  1.0
+  Rb  Rb5  1  -0.00000000  0.50000001  -0.00000002  1.0
+  Tm  Tm6  1  0.50000000  0.49999998  -0.00000001  1.0
+  Sc  Sc7  1  0.00000001  -0.00000000  0.50000000  1.0
+  Cl  Cl8  1  0.05202186  0.76443836  0.69001089  1.0
+  Cl  Cl9  1  0.94797812  0.23556164  0.30998911  1.0
+  Cl  Cl10  1  0.94797812  0.76443835  0.30998912  1.0
+  Cl  Cl11  1  0.05202187  0.23556165  0.69001089  1.0
+  Cl  Cl12  1  0.30388658  0.74308585  0.05134538  1.0
+  Cl  Cl13  1  0.69611342  0.25691411  0.94865456  1.0
+  Cl  Cl14  1  0.69611344  0.74308590  0.94865459  1.0
+  Cl  Cl15  1  0.30388658  0.25691412  0.05134542  1.0
+  Cl  Cl16  1  0.26601880  0.00000002  0.43191464  1.0
+  Cl  Cl17  1  0.73398120  0.00000001  0.56808541  1.0
+  Cl  Cl18  1  0.43307758  0.49999999  0.72274057  1.0
+  Cl  Cl19  1  0.56692241  0.50000001  0.27725943  1.0

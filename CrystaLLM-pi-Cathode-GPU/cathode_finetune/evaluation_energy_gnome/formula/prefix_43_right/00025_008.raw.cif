@@ -1,0 +1,49 @@
+
+data_Cs3Pr3Ta18Br54
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Pr 1.1300 1.8500 1.0600
+ Ta 1.5000 1.4500 0.8200
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M R3
+_cell_length_a 10.1121
+_cell_length_b 10.1121
+_cell_length_c 27.5563
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 146
+_chemical_formula_structural CsPr(TaBr3)6
+_chemical_formula_sum 'Cs3 Pr3 Ta18 Br54'
+_cell_volume 2441.0540
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 3 0.0000 0.0000 0.2230 1.0
+ Pr Pr1 3 0.0000 0.0000 0.4970 1.0
+ Ta Ta2 9 0.0384 0.8553 0.0433 1.0
+ Ta Ta3 9 0.1824 0.0391 0.9573 1.0
+ Br Br4 9 0.0187 0.7747 0.4407 1.0
+ Br Br5 9 0.0490 0.8133 0.8906 1.0
+ Br Br6 9 0.0637 0.8009 0.6673 1.0
+ Br Br7 9 0.1080 0.4293 0.2268 1.0
+ Br Br8 9 0.1367 0.4024 0.9999 1.0
+ Br Br9 9 0.1520 0.4362 0.7743 1.0
+

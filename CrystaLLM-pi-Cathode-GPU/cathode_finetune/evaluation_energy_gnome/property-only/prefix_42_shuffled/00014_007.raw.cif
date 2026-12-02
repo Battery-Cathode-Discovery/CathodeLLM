@@ -1,0 +1,45 @@
+
+data_Rb4Na4Hf4Se12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Na 0.9300 1.8000 1.1600
+ Hf 1.3000 1.5500 0.8500
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P2_1/c
+_cell_length_a 9.5807
+_cell_length_b 13.2418
+_cell_length_c 6.6454
+_cell_angle_alpha 90.0000
+_cell_angle_beta 109.7659
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 14
+_chemical_formula_structural RbNaHfSe3
+_chemical_formula_sum 'Rb4 Na4 Hf4 Se12'
+_cell_volume 791.9470
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 4 0.3585 0.0568 0.6717 1.0
+ Na Na1 4 0.0177 0.6502 0.0208 1.0
+ Hf Hf2 4 0.2834 0.7467 0.8439 1.0
+ Se Se3 4 0.0897 0.1566 0.0039 1.0
+ Se Se4 4 0.2425 0.6007 0.5822 1.0
+ Se Se5 4 0.4904 0.6917 0.1716 1.0
+

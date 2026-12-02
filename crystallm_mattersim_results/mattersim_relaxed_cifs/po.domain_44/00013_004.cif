@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Cs4RbTiTe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.25823828
+_cell_length_b   8.02538774
+_cell_length_c   15.02555665
+_cell_angle_alpha   90.00000146
+_cell_angle_beta   90.00000442
+_cell_angle_gamma   89.99999902
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4RbTiTe4
+_chemical_formula_sum   'Cs8 Rb2 Ti2 Te8'
+_cell_volume   1116.41316321
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.72274015  0.15358877  0.34519000  1.0
+  Cs  Cs1  1  0.77725985  0.65358877  0.15480999  1.0
+  Cs  Cs2  1  0.72274015  0.84641123  0.65480999  1.0
+  Cs  Cs3  1  0.27725985  0.84641121  0.34519001  1.0
+  Cs  Cs4  1  0.27725984  0.15358876  0.65480998  1.0
+  Cs  Cs5  1  0.22274016  0.34641123  0.15481000  1.0
+  Cs  Cs6  1  0.77725984  0.34641126  0.84519001  1.0
+  Cs  Cs7  1  0.22274016  0.65358876  0.84519000  1.0
+  Rb  Rb8  1  0.00000000  0.49999999  0.50000001  1.0
+  Rb  Rb9  1  0.50000001  0.00000001  0.00000000  1.0
+  Ti  Ti10  1  -0.00000001  -0.00000001  -0.00000001  1.0
+  Ti  Ti11  1  0.49999998  0.50000002  0.50000001  1.0
+  Te  Te12  1  0.82754517  0.18878606  0.10005481  1.0
+  Te  Te13  1  0.67245482  0.68878606  0.39994520  1.0
+  Te  Te14  1  0.82754518  0.81121394  0.89994519  1.0
+  Te  Te15  1  0.17245482  0.81121393  0.10005481  1.0
+  Te  Te16  1  0.17245483  0.18878604  0.89994519  1.0
+  Te  Te17  1  0.32754518  0.31121397  0.39994520  1.0
+  Te  Te18  1  0.67245482  0.31121396  0.60005481  1.0
+  Te  Te19  1  0.32754520  0.68878603  0.60005480  1.0

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Pr3AlAu5
+_symmetry_space_group_name_H-M   Cmcm
+_cell_length_a   7.67555499
+_cell_length_b   15.61766051
+_cell_length_c   13.84042800
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   63
+_chemical_formula_structural   Pr3AlAu5
+_chemical_formula_sum   'Pr24 Al8 Au40'
+_cell_volume   1659.11040007
+_cell_formula_units_Z   8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, -z'
+  3  '-x, -y, z+1/2'
+  4  'x, y, -z+1/2'
+  5  'x, -y, -z'
+  6  '-x, y, z'
+  7  '-x, y, -z+1/2'
+  8  'x, -y, z+1/2'
+  9  'x+1/2, y+1/2, z'
+  10  '-x+1/2, -y+1/2, -z'
+  11  '-x+1/2, -y+1/2, z+1/2'
+  12  'x+1/2, y+1/2, -z+1/2'
+  13  'x+1/2, -y+1/2, -z'
+  14  '-x+1/2, y+1/2, z'
+  15  '-x+1/2, y+1/2, -z+1/2'
+  16  'x+1/2, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  8  0.00000000  0.11808000  0.04948600  1.0
+  Pr  Pr1  8  0.00000000  0.36849300  0.53325100  1.0
+  Pr  Pr2  4  0.00000000  0.07055200  0.75000000  1.0
+  Pr  Pr3  4  0.00000000  0.31708000  0.25000000  1.0
+  Al  Al4  4  0.00000000  0.28178400  0.75000000  1.0
+  Al  Al5  4  0.00000000  0.46594000  0.75000000  1.0
+  Au  Au6  16  0.20881500  0.21622400  0.60586400  1.0
+  Au  Au7  16  0.21027750  0.47314250  0.10806000  1.0
+  Au  Au8  8  0.20234600  0.12770200  0.25000000  1.0

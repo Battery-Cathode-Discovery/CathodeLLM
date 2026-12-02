@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Y10ScAl4Sb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.06659186
+_cell_length_b   6.30268288
+_cell_length_c   9.06662117
+_cell_angle_alpha   90.00000061
+_cell_angle_beta   121.18993921
+_cell_angle_gamma   89.99999709
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y10ScAl4Sb
+_chemical_formula_sum   'Y10 Sc1 Al4 Sb1'
+_cell_volume   443.21277285
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.32417062  0.74953113  0.67803935  1.0
+  Y  Y1  1  0.32417061  0.25046888  0.67803935  1.0
+  Y  Y2  1  0.67321360  0.74949496  0.32909466  1.0
+  Y  Y3  1  0.67321359  0.25050503  0.32909466  1.0
+  Y  Y4  1  0.00291830  -0.00000000  0.74910380  1.0
+  Y  Y5  1  0.25737421  0.50000000  1.00202481  1.0
+  Y  Y6  1  0.23187422  0.00000001  0.23703238  1.0
+  Y  Y7  1  0.76625926  0.50000001  0.77102708  1.0
+  Y  Y8  1  0.74456865  -0.00000001  1.00841889  1.0
+  Y  Y9  1  0.99715519  0.50000001  0.26235460  1.0
+  Sc  Sc10  1  0.59362133  -0.00000001  0.59834644  1.0
+  Al  Al11  1  0.38902592  0.00000001  0.00578743  1.0
+  Al  Al12  1  0.60932262  0.50000001  1.00480932  1.0
+  Al  Al13  1  1.00088055  -0.00000002  0.39360167  1.0
+  Al  Al14  1  1.00012719  0.50000000  0.61425096  1.0
+  Sb  Sb15  1  0.40610414  0.49999998  0.41087459  1.0

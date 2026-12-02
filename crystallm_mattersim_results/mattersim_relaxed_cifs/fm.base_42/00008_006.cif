@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Yb2Er2AlOs7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.17909302
+_cell_length_b   5.17909285
+_cell_length_c   10.00826382
+_cell_angle_alpha   89.99999108
+_cell_angle_beta   90.00000765
+_cell_angle_gamma   120.00000108
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Yb2Er2AlOs7
+_chemical_formula_sum   'Yb2 Er2 Al1 Os7'
+_cell_volume   232.48598627
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Yb  Yb0  1  0.00000004  0.00000017  0.35003713  1.0
+  Yb  Yb1  1  0.66666661  0.33333316  0.84620636  1.0
+  Er  Er2  1  0.33333337  0.66666691  0.29032777  1.0
+  Er  Er3  1  0.33333328  0.66666646  0.79415464  1.0
+  Al  Al4  1  -0.00000002  -0.00000007  0.65180053  1.0
+  Os  Os5  1  0.67404295  0.83702143  0.04789866  1.0
+  Os  Os6  1  0.16297853  0.83702143  0.04789862  1.0
+  Os  Os7  1  0.16297855  0.32595707  0.04789872  1.0
+  Os  Os8  1  0.99296543  0.49648274  0.54914495  1.0
+  Os  Os9  1  0.50351728  0.49648275  0.54914494  1.0
+  Os  Os10  1  0.50351730  0.00703464  0.54914500  1.0
+  Os  Os11  1  0.66666667  0.33333330  0.13724269  1.0

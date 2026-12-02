@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs4Rb2ScInAs4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.17252774
+_cell_length_b   7.92237774
+_cell_length_c   16.46528421
+_cell_angle_alpha   90.00000197
+_cell_angle_beta   89.99999108
+_cell_angle_gamma   90.00000479
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4Rb2ScInAs4
+_chemical_formula_sum   'Cs8 Rb4 Sc2 In2 As8'
+_cell_volume   935.61465010
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.75752534  0.24722112  0.81918397  1.0
+  Cs  Cs1  1  0.74247470  0.74722114  0.68081605  1.0
+  Cs  Cs2  1  0.75752530  0.75277892  0.18081599  1.0
+  Cs  Cs3  1  0.24247471  0.75277889  0.81918397  1.0
+  Cs  Cs4  1  0.24247473  0.24722113  0.18081604  1.0
+  Cs  Cs5  1  0.25752539  0.25277895  0.68081597  1.0
+  Cs  Cs6  1  0.74247464  0.25277898  0.31918403  1.0
+  Cs  Cs7  1  0.25752528  0.74722113  0.31918396  1.0
+  Rb  Rb8  1  0.00000000  -0.00000000  0.50000000  1.0
+  Rb  Rb9  1  0.50000000  0.50000001  -0.00000001  1.0
+  Rb  Rb10  1  0.00000001  0.49999998  -0.00000000  1.0
+  Rb  Rb11  1  0.50000001  -0.00000003  0.50000000  1.0
+  Sc  Sc12  1  -0.00000001  0.50000001  0.50000001  1.0
+  Sc  Sc13  1  0.49999997  -0.00000000  -0.00000002  1.0
+  In  In14  1  -0.00000002  -0.00000003  0.00000001  1.0
+  In  In15  1  0.50000000  0.49999991  0.50000000  1.0
+  As  As16  1  0.74625076  0.18785168  0.09082558  1.0
+  As  As17  1  0.75374924  0.68785168  0.40917442  1.0
+  As  As18  1  0.74625082  0.81214831  0.90917441  1.0
+  As  As19  1  0.25374918  0.81214830  0.09082559  1.0
+  As  As20  1  0.25374921  0.18785170  0.90917442  1.0
+  As  As21  1  0.24625081  0.31214829  0.40917441  1.0
+  As  As22  1  0.75374918  0.31214828  0.59082560  1.0
+  As  As23  1  0.24625077  0.68785166  0.59082559  1.0

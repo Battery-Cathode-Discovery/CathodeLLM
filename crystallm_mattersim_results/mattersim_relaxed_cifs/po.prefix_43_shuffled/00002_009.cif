@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_PrY(HoEr3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.43421851
+_cell_length_b   7.08591344
+_cell_length_c   11.01674001
+_cell_angle_alpha   80.81662135
+_cell_angle_beta   104.34758352
+_cell_angle_gamma   89.94210044
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrY(HoEr3)2
+_chemical_formula_sum   'Pr2 Y2 Ho4 Er12'
+_cell_volume   629.12818282
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.61680809  0.83999489  0.63435398  1.0
+  Pr  Pr1  1  0.38319192  0.16000512  0.36564601  1.0
+  Y  Y2  1  1.01462858  0.94580660  0.23216756  1.0
+  Y  Y3  1  -0.01462857  0.05419341  0.76783245  1.0
+  Ho  Ho4  1  0.98492760  0.55181010  0.76800258  1.0
+  Ho  Ho5  1  0.01507239  0.44818989  0.23199744  1.0
+  Ho  Ho6  1  0.58448070  0.46288735  0.16524182  1.0
+  Ho  Ho7  1  0.41551929  0.53711265  0.83475818  1.0
+  Er  Er8  1  0.81624793  0.64448674  0.43269629  1.0
+  Er  Er9  1  0.18375208  0.35551324  0.56730370  1.0
+  Er  Er10  1  0.78214263  0.25881437  0.96593303  1.0
+  Er  Er11  1  0.21785738  0.74118564  0.03406697  1.0
+  Er  Er12  1  0.81957371  0.14820659  0.43240013  1.0
+  Er  Er13  1  0.18042629  0.85179340  0.56759987  1.0
+  Er  Er14  1  0.78354604  0.75706949  0.96790656  1.0
+  Er  Er15  1  0.21645397  0.24293052  0.03209341  1.0
+  Er  Er16  1  0.61710800  0.34239088  0.63437216  1.0
+  Er  Er17  1  0.38289200  0.65760911  0.36562785  1.0
+  Er  Er18  1  0.58304267  -0.03918549  0.16509908  1.0
+  Er  Er19  1  0.41695732  1.03918548  0.83490092  1.0

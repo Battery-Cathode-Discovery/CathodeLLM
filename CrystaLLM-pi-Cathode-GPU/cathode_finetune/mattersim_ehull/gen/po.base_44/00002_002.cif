@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_RbLiIn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.25390000
+_cell_length_b   4.79790000
+_cell_length_c   12.88920000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   102.02350000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbLiIn
+_chemical_formula_sum   'Rb4 Li4 In4'
+_cell_volume   499.23250128
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.23950000  0.00000000  0.18940000  1.0
+  Rb  Rb0  1  0.73950000  0.50000000  0.18940000  1.0
+  Rb  Rb0  1  0.76050000  0.00000000  0.81060000  1.0
+  Rb  Rb0  1  0.26050000  0.50000000  0.81060000  1.0
+  Li  Li1  1  0.14870000  0.50000000  0.42450000  1.0
+  Li  Li1  1  0.64870000  0.00000000  0.42450000  1.0
+  Li  Li1  1  0.85130000  0.50000000  0.57550000  1.0
+  Li  Li1  1  0.35130000  0.00000000  0.57550000  1.0
+  In  In2  1  0.02580000  0.00000000  0.60380000  1.0
+  In  In2  1  0.52580000  0.50000000  0.60380000  1.0
+  In  In2  1  0.97420000  0.00000000  0.39620000  1.0
+  In  In2  1  0.47420000  0.50000000  0.39620000  1.0

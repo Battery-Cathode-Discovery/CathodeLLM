@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs4Rb2ScInAs4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.17246429
+_cell_length_b   7.92570755
+_cell_length_c   16.46164704
+_cell_angle_alpha   90.00000605
+_cell_angle_beta   89.99999645
+_cell_angle_gamma   90.00000408
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4Rb2ScInAs4
+_chemical_formula_sum   'Cs8 Rb4 Sc2 In2 As8'
+_cell_volume   935.79285188
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.75768808  0.24588776  0.81913547  1.0
+  Cs  Cs1  1  0.74231195  0.74588773  0.68086454  1.0
+  Cs  Cs2  1  0.75768812  0.75411224  0.18086453  1.0
+  Cs  Cs3  1  0.24231191  0.75411223  0.81913546  1.0
+  Cs  Cs4  1  0.24231196  0.24588777  0.18086453  1.0
+  Cs  Cs5  1  0.25768808  0.25411227  0.68086454  1.0
+  Cs  Cs6  1  0.74231192  0.25411225  0.31913546  1.0
+  Cs  Cs7  1  0.25768814  0.74588775  0.31913546  1.0
+  Rb  Rb8  1  -0.00000001  0.00000002  0.50000000  1.0
+  Rb  Rb9  1  0.50000001  0.50000000  0.00000000  1.0
+  Rb  Rb10  1  -0.00000002  0.49999999  -0.00000000  1.0
+  Rb  Rb11  1  0.50000000  0.00000001  0.49999999  1.0
+  Sc  Sc12  1  -0.00000002  0.50000001  0.49999997  1.0
+  Sc  Sc13  1  0.49999996  -0.00000000  -0.00000000  1.0
+  In  In14  1  0.00000005  -0.00000001  -0.00000001  1.0
+  In  In15  1  0.49999999  0.50000000  0.50000000  1.0
+  As  As16  1  0.74617879  0.18791921  0.09081884  1.0
+  As  As17  1  0.75382113  0.68791919  0.40918119  1.0
+  As  As18  1  0.74617884  0.81208080  0.90918116  1.0
+  As  As19  1  0.25382115  0.81208080  0.09081884  1.0
+  As  As20  1  0.25382114  0.18791917  0.90918120  1.0
+  As  As21  1  0.24617884  0.31208082  0.40918118  1.0
+  As  As22  1  0.75382118  0.31208081  0.59081882  1.0
+  As  As23  1  0.24617881  0.68791918  0.59081882  1.0

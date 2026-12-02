@@ -1,0 +1,51 @@
+
+data_Cs4Cr4P16O48
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Cr 1.6600 1.4000 0.9400
+ P 2.1900 1.0000 0.5500
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 10.1070
+_cell_length_b 10.6816
+_cell_length_c 9.8082
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural CsCr(PO3)4
+_chemical_formula_sum 'Cs4 Cr4 P16 O48'
+_cell_volume 1059.5053
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.1329 0.7500 0.9670 1
+ Cr Cr1 4 0.0000 0.0000 0.5000 1
+ P P2 8 0.2026 0.0192 0.2386 1
+ P P3 4 0.0827 0.2500 0.7148 1
+ P P4 4 0.1883 0.2500 0.9342 1
+ O O5 8 0.0018 0.6186 0.4072 1
+ O O6 8 0.0577 0.1221 0.1830 1
+ O O7 8 0.1404 0.1147 0.6020 1
+ O O8 8 0.2267 0.1189 0.8385 1
+ O O9 8 0.2339 0.5194 0.1361 1
+ O O10 4 0.0496 0.2500 0.8526 1
+ O O11 4 0.1668 0.7500 0.5526 1
+

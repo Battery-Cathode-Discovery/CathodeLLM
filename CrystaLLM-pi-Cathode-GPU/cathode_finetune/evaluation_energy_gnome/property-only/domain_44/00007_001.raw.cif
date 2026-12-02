@@ -1,0 +1,45 @@
+
+data_Rb2Ti2P4Se12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Ti 1.5400 1.4000 0.8517
+ P 2.1900 1.0000 0.5500
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 8.9281
+_cell_length_b 10.4148
+_cell_length_c 7.1301
+_cell_angle_alpha 90.0000
+_cell_angle_beta 98.8798
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural RbTi(PSe3)2
+_chemical_formula_sum 'Rb2 Ti2 P4 Se12'
+_cell_volume 653.0765
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 2 0.0000 0.8958 0.0000 1.0
+ Ti Ti1 2 0.0000 0.4946 0.5000 1.0
+ P P2 4 0.1942 0.1426 0.5762 1.0
+ Se Se3 4 0.1291 0.3088 0.7294 1.0
+ Se Se4 4 0.1564 0.5267 0.2335 1.0
+ Se Se5 4 0.1778 0.6656 0.6629 1.0
+

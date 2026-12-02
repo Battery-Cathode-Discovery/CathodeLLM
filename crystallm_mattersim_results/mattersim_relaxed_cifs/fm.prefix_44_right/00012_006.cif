@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.08566088
+_cell_length_b   12.08565926
+_cell_length_c   9.32977028
+_cell_angle_alpha   89.99998656
+_cell_angle_beta   90.00002910
+_cell_angle_gamma   119.99998253
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1180.16412395
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53037674  0.46958964  0.31887503  1.0
+  Cs  Cs1  1  0.06078513  0.53037571  0.81887424  1.0
+  Cs  Cs2  1  0.93921207  0.46958989  0.31887418  1.0
+  Cs  Cs3  1  0.46962230  0.93921105  0.81887456  1.0
+  Cs  Cs4  1  0.53037486  0.06078331  0.31887466  1.0
+  Cs  Cs5  1  0.46959170  0.53037601  0.81887509  1.0
+  Cs  Cs6  1  0.86718547  0.73437025  0.00155805  1.0
+  Cs  Cs7  1  0.13280775  0.86718053  0.50156203  1.0
+  Cs  Cs8  1  0.86718267  0.13279946  0.00155540  1.0
+  Cs  Cs9  1  0.73437823  0.86718049  0.50154762  1.0
+  Cs  Cs10  1  0.13280425  0.26560888  0.50154494  1.0
+  Cs  Cs11  1  0.26561137  0.13279985  0.00154103  1.0
+  Al  Al12  1  0.66666535  0.33333067  0.71417692  1.0
+  Al  Al13  1  0.33333200  0.66666404  0.21417694  1.0
+  Te  Te14  1  0.78904164  0.57808271  0.61699878  1.0
+  Te  Te15  1  0.21095437  0.78903848  0.11699776  1.0
+  Te  Te16  1  0.78903708  0.21094739  0.61700546  1.0
+  Te  Te17  1  0.57808685  0.78903581  0.11700753  1.0
+  Te  Te18  1  0.21095295  0.42190624  0.11701417  1.0
+  Te  Te19  1  0.42190755  0.21095017  0.61701517  1.0
+  Te  Te20  1  0.66666446  0.33332687  0.00898219  1.0
+  Te  Te21  1  0.33332906  0.66666019  0.50898222  1.0
+  Br  Br22  1  -0.00000523  -0.00000383  0.75984301  1.0
+  Br  Br23  1  0.00000138  -0.00000385  0.25984301  1.0

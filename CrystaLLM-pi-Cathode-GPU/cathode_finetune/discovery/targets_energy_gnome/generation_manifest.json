@@ -1,0 +1,4052 @@
+[
+  {
+    "generation_id": "00000",
+    "file": "00000.raw.cif",
+    "seed": 2026,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb3Ce3SmBr12"
+  },
+  {
+    "generation_id": "00001",
+    "file": "00001.raw.cif",
+    "seed": 2027,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "KCrCoS3"
+  },
+  {
+    "generation_id": "00002",
+    "file": "00002.raw.cif",
+    "seed": 2028,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs9Rb3Zr(BiSb4)4"
+  },
+  {
+    "generation_id": "00003",
+    "file": "00003.raw.cif",
+    "seed": 2029,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "NaTb2(HoTe2)3"
+  },
+  {
+    "generation_id": "00004",
+    "file": "00004.raw.cif",
+    "seed": 2030,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K",
+      "Rb",
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "K3Rb5(AlAs3)2"
+  },
+  {
+    "generation_id": "00005",
+    "file": "00005.raw.cif",
+    "seed": 2031,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb4MnNbSe6"
+  },
+  {
+    "generation_id": "00006",
+    "file": "00006.raw.cif",
+    "seed": 2032,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Li",
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "RbLi(NbS2)2"
+  },
+  {
+    "generation_id": "00007",
+    "file": "00007.raw.cif",
+    "seed": 2033,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs",
+      "Mg"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsMgBiSb"
+  },
+  {
+    "generation_id": "00008",
+    "file": "00008.raw.cif",
+    "seed": 2034,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsLuTiSe4"
+  },
+  {
+    "generation_id": "00009",
+    "file": "00009.raw.cif",
+    "seed": 2035,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsRbUSe3"
+  },
+  {
+    "generation_id": "00010",
+    "file": "00010.raw.cif",
+    "seed": 2036,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb4Sc2TiBr12"
+  },
+  {
+    "generation_id": "00011",
+    "file": "00011.raw.cif",
+    "seed": 2037,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2Na(VH4)3"
+  },
+  {
+    "generation_id": "00012",
+    "file": "00012.raw.cif",
+    "seed": 2038,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs4Na2LuInAs4"
+  },
+  {
+    "generation_id": "00013",
+    "file": "00013.raw.cif",
+    "seed": 2039,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2ScV(CuTe3)2"
+  },
+  {
+    "generation_id": "00014",
+    "file": "00014.raw.cif",
+    "seed": 2040,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "RbTiTe4Au3"
+  },
+  {
+    "generation_id": "00015",
+    "file": "00015.raw.cif",
+    "seed": 2041,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs3KCr2F9"
+  },
+  {
+    "generation_id": "00016",
+    "file": "00016.raw.cif",
+    "seed": 2042,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsRbHfTe3"
+  },
+  {
+    "generation_id": "00017",
+    "file": "00017.raw.cif",
+    "seed": 2043,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K",
+      "Rb",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsK6Rb6SnAs4"
+  },
+  {
+    "generation_id": "00018",
+    "file": "00018.raw.cif",
+    "seed": 2044,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "RbScSiSe4"
+  },
+  {
+    "generation_id": "00019",
+    "file": "00019.raw.cif",
+    "seed": 2045,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2KTaZnP4"
+  },
+  {
+    "generation_id": "00020",
+    "file": "00020.raw.cif",
+    "seed": 2046,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs6Rb(InSe2)4"
+  },
+  {
+    "generation_id": "00021",
+    "file": "00021.raw.cif",
+    "seed": 2047,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Mg"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Na4Hf2Mg2P6N23"
+  },
+  {
+    "generation_id": "00022",
+    "file": "00022.raw.cif",
+    "seed": 2048,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs",
+      "Y"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2YSnSe4"
+  },
+  {
+    "generation_id": "00023",
+    "file": "00023.raw.cif",
+    "seed": 2049,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsRb2MnS3"
+  },
+  {
+    "generation_id": "00024",
+    "file": "00024.raw.cif",
+    "seed": 2050,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Ho16Al4TcRu3"
+  },
+  {
+    "generation_id": "00025",
+    "file": "00025.raw.cif",
+    "seed": 2051,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsNb2As3S"
+  },
+  {
+    "generation_id": "00026",
+    "file": "00026.raw.cif",
+    "seed": 2052,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs4Na2ScAs4"
+  },
+  {
+    "generation_id": "00027",
+    "file": "00027.raw.cif",
+    "seed": 2053,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K",
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "KRbP2Pt"
+  },
+  {
+    "generation_id": "00028",
+    "file": "00028.raw.cif",
+    "seed": 2054,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Li",
+      "Na"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "NaLiIn2(PS4)2"
+  },
+  {
+    "generation_id": "00029",
+    "file": "00029.raw.cif",
+    "seed": 2055,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs3K2Ba(PSe3)3"
+  },
+  {
+    "generation_id": "00030",
+    "file": "00030.raw.cif",
+    "seed": 2056,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": false,
+    "possible_working_ions": [],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "error": "Invalid CIF file with no structures!"
+  },
+  {
+    "generation_id": "00031",
+    "file": "00031.raw.cif",
+    "seed": 2057,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "RbNb2VS6"
+  },
+  {
+    "generation_id": "00032",
+    "file": "00032.raw.cif",
+    "seed": 2058,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Li",
+      "K"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "K4Li2TbAs4"
+  },
+  {
+    "generation_id": "00033",
+    "file": "00033.raw.cif",
+    "seed": 2059,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb4Zr6NiCl18"
+  },
+  {
+    "generation_id": "00034",
+    "file": "00034.raw.cif",
+    "seed": 2060,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs",
+      "Mg"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs3Mg2InBr9"
+  },
+  {
+    "generation_id": "00035",
+    "file": "00035.raw.cif",
+    "seed": 2061,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb6NdTmBr12"
+  },
+  {
+    "generation_id": "00036",
+    "file": "00036.raw.cif",
+    "seed": 2062,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "La3Pr2Al3PdPt2"
+  },
+  {
+    "generation_id": "00037",
+    "file": "00037.raw.cif",
+    "seed": 2063,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb2MnCuTe4"
+  },
+  {
+    "generation_id": "00038",
+    "file": "00038.raw.cif",
+    "seed": 2064,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2NaHoBi2"
+  },
+  {
+    "generation_id": "00039",
+    "file": "00039.raw.cif",
+    "seed": 2065,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Ca"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CaTb3(PrTe2)4"
+  },
+  {
+    "generation_id": "00040",
+    "file": "00040.raw.cif",
+    "seed": 2066,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Cs",
+      "Y"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs8Na4YEr3Bi8"
+  },
+  {
+    "generation_id": "00041",
+    "file": "00041.raw.cif",
+    "seed": 2067,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": false,
+    "possible_working_ions": [],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CeDyIr2(RhO7)2"
+  },
+  {
+    "generation_id": "00042",
+    "file": "00042.raw.cif",
+    "seed": 2068,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Y"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "YbY2IrRh2Pb3"
+  },
+  {
+    "generation_id": "00043",
+    "file": "00043.raw.cif",
+    "seed": 2069,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "RbNdSiSe4"
+  },
+  {
+    "generation_id": "00044",
+    "file": "00044.raw.cif",
+    "seed": 2070,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb",
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb6Al(SiTe3)2"
+  },
+  {
+    "generation_id": "00045",
+    "file": "00045.raw.cif",
+    "seed": 2071,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Rb",
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "RbNaAlInSb"
+  },
+  {
+    "generation_id": "00046",
+    "file": "00046.raw.cif",
+    "seed": 2072,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb",
+      "Cs",
+      "Y"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs5RbYTe4"
+  },
+  {
+    "generation_id": "00047",
+    "file": "00047.raw.cif",
+    "seed": 2073,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb8Tm6BI20"
+  },
+  {
+    "generation_id": "00048",
+    "file": "00048.raw.cif",
+    "seed": 2074,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb8TbTm5BI20"
+  },
+  {
+    "generation_id": "00049",
+    "file": "00049.raw.cif",
+    "seed": 2075,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "RbMn2(CuSe3)2"
+  },
+  {
+    "generation_id": "00050",
+    "file": "00050.raw.cif",
+    "seed": 2076,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsRb2MnBr6"
+  },
+  {
+    "generation_id": "00051",
+    "file": "00051.raw.cif",
+    "seed": 2077,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs",
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2NdEr7AlTe"
+  },
+  {
+    "generation_id": "00052",
+    "file": "00052.raw.cif",
+    "seed": 2078,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb4Na2DyHoAs4"
+  },
+  {
+    "generation_id": "00053",
+    "file": "00053.raw.cif",
+    "seed": 2079,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb3(Hf3Te5)2"
+  },
+  {
+    "generation_id": "00054",
+    "file": "00054.raw.cif",
+    "seed": 2080,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "RbSm6RuI12"
+  },
+  {
+    "generation_id": "00055",
+    "file": "00055.raw.cif",
+    "seed": 2081,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Y"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "NaY3C2O"
+  },
+  {
+    "generation_id": "00056",
+    "file": "00056.raw.cif",
+    "seed": 2082,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb2SrRhF7"
+  },
+  {
+    "generation_id": "00057",
+    "file": "00057.raw.cif",
+    "seed": 2083,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2VCuSe4"
+  },
+  {
+    "generation_id": "00058",
+    "file": "00058.raw.cif",
+    "seed": 2084,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Na2HfTe4Au"
+  },
+  {
+    "generation_id": "00059",
+    "file": "00059.raw.cif",
+    "seed": 2085,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs",
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2AlVTe4"
+  },
+  {
+    "generation_id": "00060",
+    "file": "00060.raw.cif",
+    "seed": 2086,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2RbTm3F12"
+  },
+  {
+    "generation_id": "00061",
+    "file": "00061.raw.cif",
+    "seed": 2087,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": false,
+    "possible_working_ions": [],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "error": "Invalid CIF file with no structures!"
+  },
+  {
+    "generation_id": "00062",
+    "file": "00062.raw.cif",
+    "seed": 2088,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsRb2ErI6"
+  },
+  {
+    "generation_id": "00063",
+    "file": "00063.raw.cif",
+    "seed": 2089,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb4SrVS6"
+  },
+  {
+    "generation_id": "00064",
+    "file": "00064.raw.cif",
+    "seed": 2090,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb2Er5Se12"
+  },
+  {
+    "generation_id": "00065",
+    "file": "00065.raw.cif",
+    "seed": 2091,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs4Na2TaTe4"
+  },
+  {
+    "generation_id": "00066",
+    "file": "00066.raw.cif",
+    "seed": 2092,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs4ZrScI12"
+  },
+  {
+    "generation_id": "00067",
+    "file": "00067.raw.cif",
+    "seed": 2093,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb4TiAg3S8"
+  },
+  {
+    "generation_id": "00068",
+    "file": "00068.raw.cif",
+    "seed": 2094,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2KTmI6"
+  },
+  {
+    "generation_id": "00069",
+    "file": "00069.raw.cif",
+    "seed": 2095,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb8Dy6PtBr20"
+  },
+  {
+    "generation_id": "00070",
+    "file": "00070.raw.cif",
+    "seed": 2096,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Li",
+      "K",
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "K2Li2AlTe4"
+  },
+  {
+    "generation_id": "00071",
+    "file": "00071.raw.cif",
+    "seed": 2097,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "NaTa9S14"
+  },
+  {
+    "generation_id": "00072",
+    "file": "00072.raw.cif",
+    "seed": 2098,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Li",
+      "Cs",
+      "Y"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2LiYBi2"
+  },
+  {
+    "generation_id": "00073",
+    "file": "00073.raw.cif",
+    "seed": 2099,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "KNdP12Ru19"
+  },
+  {
+    "generation_id": "00074",
+    "file": "00074.raw.cif",
+    "seed": 2100,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Li",
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Li2TbHoAlRh3"
+  },
+  {
+    "generation_id": "00075",
+    "file": "00075.raw.cif",
+    "seed": 2101,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Li",
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "LiNd2AlPt2"
+  },
+  {
+    "generation_id": "00076",
+    "file": "00076.raw.cif",
+    "seed": 2102,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K",
+      "Rb",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsK2Rb6SnBi2"
+  },
+  {
+    "generation_id": "00077",
+    "file": "00077.raw.cif",
+    "seed": 2103,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2RbCr(PSe4)2"
+  },
+  {
+    "generation_id": "00078",
+    "file": "00078.raw.cif",
+    "seed": 2104,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Ca",
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CaTb3Nd6(AlRu2)3"
+  },
+  {
+    "generation_id": "00079",
+    "file": "00079.raw.cif",
+    "seed": 2105,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2HfNiSe4"
+  },
+  {
+    "generation_id": "00080",
+    "file": "00080.raw.cif",
+    "seed": 2106,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": false,
+    "possible_working_ions": [],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "error": "Invalid CIF file with no structures!"
+  },
+  {
+    "generation_id": "00081",
+    "file": "00081.raw.cif",
+    "seed": 2107,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Cs",
+      "Y"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsNa(YSe2)2"
+  },
+  {
+    "generation_id": "00082",
+    "file": "00082.raw.cif",
+    "seed": 2108,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Li",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2LiUTe4"
+  },
+  {
+    "generation_id": "00083",
+    "file": "00083.raw.cif",
+    "seed": 2109,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb4CrCdBr12"
+  },
+  {
+    "generation_id": "00084",
+    "file": "00084.raw.cif",
+    "seed": 2110,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb5ZrSe5"
+  },
+  {
+    "generation_id": "00085",
+    "file": "00085.raw.cif",
+    "seed": 2111,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "NaHo3(TmTe3)2"
+  },
+  {
+    "generation_id": "00086",
+    "file": "00086.raw.cif",
+    "seed": 2112,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2KSc(SbTe3)2"
+  },
+  {
+    "generation_id": "00087",
+    "file": "00087.raw.cif",
+    "seed": 2113,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs4KTh2InBr12"
+  },
+  {
+    "generation_id": "00088",
+    "file": "00088.raw.cif",
+    "seed": 2114,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "RbTiAgTe3"
+  },
+  {
+    "generation_id": "00089",
+    "file": "00089.raw.cif",
+    "seed": 2115,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "KBa(NbSe2)6"
+  },
+  {
+    "generation_id": "00090",
+    "file": "00090.raw.cif",
+    "seed": 2116,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Rb"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Rb2NaSc(SbSe2)6"
+  },
+  {
+    "generation_id": "00091",
+    "file": "00091.raw.cif",
+    "seed": 2117,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsYbBeSe3"
+  },
+  {
+    "generation_id": "00092",
+    "file": "00092.raw.cif",
+    "seed": 2118,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Y"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "YbY2IrPt2Pb3"
+  },
+  {
+    "generation_id": "00093",
+    "file": "00093.raw.cif",
+    "seed": 2119,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "K",
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs3K(AsSe3)2"
+  },
+  {
+    "generation_id": "00094",
+    "file": "00094.raw.cif",
+    "seed": 2120,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "CsBa3(CoS3)2"
+  },
+  {
+    "generation_id": "00095",
+    "file": "00095.raw.cif",
+    "seed": 2121,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": false,
+    "carrier_host_present": false,
+    "possible_working_ions": [],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "NdHo(LuPt)6"
+  },
+  {
+    "generation_id": "00096",
+    "file": "00096.raw.cif",
+    "seed": 2122,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Na",
+      "Cs",
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs2NaAlBi2"
+  },
+  {
+    "generation_id": "00097",
+    "file": "00097.raw.cif",
+    "seed": 2123,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs",
+      "Al"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs4Hf6AlBr18"
+  },
+  {
+    "generation_id": "00098",
+    "file": "00098.raw.cif",
+    "seed": 2124,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Cs"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Cs8Dy6BI20"
+  },
+  {
+    "generation_id": "00099",
+    "file": "00099.raw.cif",
+    "seed": 2125,
+    "requested_properties": {
+      "average_voltage_V": 0.5551080775,
+      "capacity_mAh_g": 72.9408328541,
+      "ehull_discharge_eV_atom": 0.0054516815
+    },
+    "normalized_conditions": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "desired": [
+      0.06315172192965594,
+      0.0271765314814294,
+      0.0018740492800487763
+    ],
+    "carrier_charges": {
+      "Li": 1,
+      "Na": 1,
+      "K": 1,
+      "Rb": 1,
+      "Cs": 1,
+      "Mg": 2,
+      "Ca": 2,
+      "Zn": 2,
+      "Al": 3,
+      "Y": 3
+    },
+    "strict_valid": true,
+    "carrier_host_present": true,
+    "possible_working_ions": [
+      "Ca"
+    ],
+    "status": "candidate properties pending independent evaluation",
+    "target_label_source": "Energy-GNoME",
+    "formula": "Ca2HoU(Sb2Pt)2"
+  }
+]

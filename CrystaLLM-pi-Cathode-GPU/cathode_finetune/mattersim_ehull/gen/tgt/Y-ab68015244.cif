@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Y8BSCl12
+_symmetry_space_group_name_H-M   P2/m
+_cell_length_a   12.70020182
+_cell_length_b   3.90447200
+_cell_length_c   13.17549786
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.04130453
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   10
+_chemical_formula_structural   Y8BSCl12
+_chemical_formula_sum   'Y8 B1 S1 Cl12'
+_cell_volume   653.34091603
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, -z'
+  3  '-x, y, -z'
+  4  'x, -y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  2  0.10930300  0.00000000  0.91340100  1.0
+  Y  Y1  2  0.13021700  0.50000000  0.15310900  1.0
+  Y  Y2  2  0.37441300  0.50000000  0.64771400  1.0
+  Y  Y3  2  0.39477000  0.00000000  0.41672400  1.0
+  B  B4  1  0.50000000  0.50000000  0.50000000  1.0
+  S  S5  1  0.00000000  0.50000000  0.00000000  1.0
+  Cl  Cl6  2  0.02187700  0.00000000  0.25637200  1.0
+  Cl  Cl7  2  0.23164300  0.50000000  0.81803700  1.0
+  Cl  Cl8  2  0.24326700  0.00000000  0.57050400  1.0
+  Cl  Cl9  2  0.25640800  0.00000000  0.07069300  1.0
+  Cl  Cl10  2  0.26725500  0.50000000  0.31665500  1.0
+  Cl  Cl11  2  0.47831800  0.00000000  0.75661800  1.0

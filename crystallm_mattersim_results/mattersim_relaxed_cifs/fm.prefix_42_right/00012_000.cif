@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.07485952
+_cell_length_b   12.07487011
+_cell_length_c   9.30249532
+_cell_angle_alpha   90.00012160
+_cell_angle_beta   90.00005997
+_cell_angle_gamma   120.00018125
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1174.61043072
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53018398  0.46976623  0.31897510  1.0
+  Cs  Cs1  1  0.06040592  0.53018164  0.81897468  1.0
+  Cs  Cs2  1  0.93956854  0.46976558  0.31897643  1.0
+  Cs  Cs3  1  0.46980352  0.93957285  0.81897988  1.0
+  Cs  Cs4  1  0.53017468  0.06040884  0.31897896  1.0
+  Cs  Cs5  1  0.46975978  0.53018482  0.81897600  1.0
+  Cs  Cs6  1  0.86665325  0.73330859  0.01210813  1.0
+  Cs  Cs7  1  0.13333264  0.86664819  0.51211564  1.0
+  Cs  Cs8  1  0.86664537  0.13332819  0.01212061  1.0
+  Cs  Cs9  1  0.73330955  0.86664941  0.51210713  1.0
+  Cs  Cs10  1  0.13332968  0.26667724  0.51211605  1.0
+  Cs  Cs11  1  0.26667792  0.13333228  0.01211009  1.0
+  Al  Al12  1  0.66665364  0.33332426  0.71471468  1.0
+  Al  Al13  1  0.33332081  0.66665529  0.21471466  1.0
+  Te  Te14  1  0.78881957  0.57765522  0.61784827  1.0
+  Te  Te15  1  0.21115616  0.78881848  0.11784200  1.0
+  Te  Te16  1  0.78880809  0.21114859  0.61785149  1.0
+  Te  Te17  1  0.57765402  0.78881141  0.11785910  1.0
+  Te  Te18  1  0.21114848  0.42232093  0.11786311  1.0
+  Te  Te19  1  0.42231938  0.21116144  0.61786448  1.0
+  Te  Te20  1  0.66666104  0.33332382  0.01031822  1.0
+  Te  Te21  1  0.33332237  0.66666137  0.51031824  1.0
+  Br  Br22  1  -0.00000639  -0.00000097  0.77213354  1.0
+  Br  Br23  1  -0.00000202  -0.00000368  0.27213352  1.0

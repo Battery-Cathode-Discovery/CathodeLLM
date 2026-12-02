@@ -1,0 +1,45 @@
+
+data_Dy4Y4C2I10
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Dy 1.2200 1.7500 1.1310
+ Y 1.2200 1.8000 1.0400
+ C 2.5500 0.7000 0.3000
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 19.4313
+_cell_length_b 3.9906
+_cell_length_c 8.5458
+_cell_angle_alpha 90.0000
+_cell_angle_beta 102.4867
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Dy2Y2CI5
+_chemical_formula_sum 'Dy4 Y4 C2 I10'
+_cell_volume 650.3881
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 4 0.1233 0.0000 0.0579 1.0
+ Dy Dy1 4 0.0002 0.5000 0.8085 1.0
+ C C2 2 0.0000 0.0000 0.0000 1.0
+ I I3 4 0.1592 0.5000 0.3344 1.0
+ I I4 4 0.1642 0.5000 0.8241 1.0
+ I I5 2 0.0000 0.0000 0.5000 1.0
+

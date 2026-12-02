@@ -1,0 +1,45 @@
+
+data_Ce4Nd2Al4In2Ru4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ce 1.1200 1.8500 1.0800
+ Nd 1.1400 1.8500 1.2765
+ Al 1.6100 1.2500 0.6750
+ In 1.7800 1.5500 0.9400
+ Ru 2.2000 1.3000 0.6610
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 10.1855
+_cell_length_b 4.2412
+_cell_length_c 7.4328
+_cell_angle_alpha 90.0000
+_cell_angle_beta 91.9635
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Ce2NdAl2InRu2
+_chemical_formula_sum 'Ce4 Nd2 Al4 In2 Ru4'
+_cell_volume 320.5982
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ce Ce0 4 0.1405 0.5000 0.3338 1.0
+ Nd Nd1 2 0.0000 0.0000 0.0000 1.0
+ Al Al2 4 0.1656 0.5000 0.7636 1.0
+ In In3 2 0.0000 0.0000 0.5000 1.0
+ Ru Ru4 4 0.2157 0.5000 0.1395 1.0
+

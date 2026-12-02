@@ -1,0 +1,61 @@
+
+data_Ca1Ta8Co1S16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Ta 1.5000 1.4500 0.8200
+ Co 1.8800 1.3500 0.7683
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 7.0518
+_cell_length_b 7.3424
+_cell_length_c 12.6665
+_cell_angle_alpha 74.8411
+_cell_angle_beta 89.8736
+_cell_angle_gamma 89.9859
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural CaTa8CoS16
+_chemical_formula_sum 'Ca1 Ta8 Co1 S16'
+_cell_volume 632.9659
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 1 0.8534 0.1607 0.2699 1
+ Ta Ta1 1 0.0734 0.4408 0.4289 1
+ Ta Ta2 1 0.1328 0.0507 0.9295 1
+ Ta Ta3 1 0.3722 0.8311 0.2708 1
+ Ta Ta4 1 0.3894 0.3122 0.7733 1
+ Ta Ta5 1 0.5799 0.6864 0.0682 1
+ Ta Ta6 1 0.6252 0.1805 0.9367 1
+ Ta Ta7 1 0.8691 0.9447 0.5698 1
+ Ta Ta8 1 0.8710 0.5595 0.5716 1
+ Co Co9 1 0.6297 0.0650 0.4390 1
+ S S10 1 0.1192 0.6918 0.3286 1
+ S S11 1 0.1223 0.2464 0.1114 1
+ S S12 1 0.1293 0.7804 0.6331 1
+ S S13 1 0.1360 0.3167 0.6483 1
+ S S14 1 0.1439 0.8097 0.0949 1
+ S S15 1 0.3676 0.1763 0.3816 1
+ S S16 1 0.3731 0.5404 0.8949 1
+ S S17 1 0.3809 0.9592 0.8784 1
+ S S18 1 0.3839 0.9594 0.6101 1
+ S S19 1 0.6221 0.4587 0.6059 1
+ S S20 1 0.6239 0.0455 0.1233 1
+ S S21 1 0.6264 0.5594 0.3717 1
+ S S22 1 0.6309 0.8210 

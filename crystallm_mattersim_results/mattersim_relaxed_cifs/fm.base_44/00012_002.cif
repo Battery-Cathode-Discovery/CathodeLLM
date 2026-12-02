@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.11381155
+_cell_length_b   12.11383529
+_cell_length_c   9.33138354
+_cell_angle_alpha   90.00002737
+_cell_angle_beta   89.99953248
+_cell_angle_gamma   119.99960700
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1185.88034062
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53036152  0.46966105  0.14202525  1.0
+  Cs  Cs1  1  0.06069264  0.53036836  0.64202305  1.0
+  Cs  Cs2  1  0.93927985  0.46966109  0.14202294  1.0
+  Cs  Cs3  1  0.46961200  0.93929075  0.64202156  1.0
+  Cs  Cs4  1  0.53035951  0.06070011  0.14202169  1.0
+  Cs  Cs5  1  0.46964860  0.53036747  0.64202530  1.0
+  Cs  Cs6  1  0.86792814  0.73591376  0.46168530  1.0
+  Cs  Cs7  1  0.13202030  0.86793394  0.96169097  1.0
+  Cs  Cs8  1  0.86792491  0.13202321  0.46168638  1.0
+  Cs  Cs9  1  0.73590494  0.86792811  0.96167815  1.0
+  Cs  Cs10  1  0.13201658  0.26409917  0.96167651  1.0
+  Cs  Cs11  1  0.26409604  0.13208539  0.46167401  1.0
+  Al  Al12  1  0.66664957  0.33332736  0.74610242  1.0
+  Al  Al13  1  0.33331689  0.66665863  0.24610241  1.0
+  Te  Te14  1  0.78862419  0.57727246  0.84367156  1.0
+  Te  Te15  1  0.21134837  0.78863502  0.34367750  1.0
+  Te  Te16  1  0.78861285  0.21134838  0.84368127  1.0
+  Te  Te17  1  0.57725937  0.78861782  0.34368053  1.0
+  Te  Te18  1  0.21133457  0.42271973  0.34368520  1.0
+  Te  Te19  1  0.42271058  0.21137687  0.84369041  1.0
+  Te  Te20  1  0.66666657  0.33333575  0.45019556  1.0
+  Te  Te21  1  0.33333485  0.66667453  0.95019554  1.0
+  Br  Br22  1  0.00000096  -0.00000172  0.70454323  1.0
+  Br  Br23  1  -0.00000379  0.00000277  0.20454325  1.0

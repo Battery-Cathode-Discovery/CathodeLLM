@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Tl4ZnCr
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.98286001
+_cell_length_b   8.98286003
+_cell_length_c   8.98285988
+_cell_angle_alpha   89.99999974
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000066
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tl4ZnCr
+_chemical_formula_sum   'Tl16 Zn4 Cr4'
+_cell_volume   724.84290037
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  1  0.87491712  0.12508288  0.37491712  1.0
+  Tl  Tl1  1  0.62508288  0.37491712  0.37491712  1.0
+  Tl  Tl2  1  0.87491712  0.87491712  0.62508288  1.0
+  Tl  Tl3  1  0.37491712  0.62508288  0.37491712  1.0
+  Tl  Tl4  1  0.12508288  0.12508288  0.62508288  1.0
+  Tl  Tl5  1  0.12508288  0.87491712  0.37491712  1.0
+  Tl  Tl6  1  0.37491712  0.87491712  0.12508288  1.0
+  Tl  Tl7  1  0.87491712  0.62508288  0.87491712  1.0
+  Tl  Tl8  1  0.62508288  0.87491712  0.87491712  1.0
+  Tl  Tl9  1  0.12508288  0.62508288  0.12508288  1.0
+  Tl  Tl10  1  0.62508288  0.62508288  0.62508288  1.0
+  Tl  Tl11  1  0.12508288  0.37491712  0.87491712  1.0
+  Tl  Tl12  1  0.87491712  0.37491712  0.12508288  1.0
+  Tl  Tl13  1  0.37491712  0.12508288  0.87491712  1.0
+  Tl  Tl14  1  0.62508288  0.12508288  0.12508288  1.0
+  Tl  Tl15  1  0.37491712  0.37491712  0.62508288  1.0
+  Zn  Zn16  1  0.75000000  0.75000000  0.25000000  1.0
+  Zn  Zn17  1  0.25000000  0.25000000  0.25000000  1.0
+  Zn  Zn18  1  0.75000000  0.25000000  0.75000000  1.0
+  Zn  Zn19  1  0.25000000  0.75000000  0.75000000  1.0
+  Cr  Cr20  1  -0.00000000  0.50000000  0.50000000  1.0
+  Cr  Cr21  1  0.00000000  0.00000000  0.00000000  1.0
+  Cr  Cr22  1  0.50000000  -0.00000000  0.50000000  1.0
+  Cr  Cr23  1  0.50000000  0.50000000  0.00000000  1.0

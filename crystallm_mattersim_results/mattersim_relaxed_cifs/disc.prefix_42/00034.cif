@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Cs3Mg2InBr9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.93288447
+_cell_length_b   7.93288337
+_cell_length_c   9.73543974
+_cell_angle_alpha   90.00000585
+_cell_angle_beta   89.99999280
+_cell_angle_gamma   119.99998872
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs3Mg2InBr9
+_chemical_formula_sum   'Cs3 Mg2 In1 Br9'
+_cell_volume   530.57704029
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.33333334  0.66666666  0.66721332  1.0
+  Cs  Cs1  1  0.66666667  0.33333333  0.33278668  1.0
+  Cs  Cs2  1  0.00000000  0.00000000  -0.00000000  1.0
+  Mg  Mg3  1  0.33333333  0.66666666  0.16080629  1.0
+  Mg  Mg4  1  0.66666667  0.33333336  0.83919372  1.0
+  In  In5  1  0.00000000  0.00000002  0.49999999  1.0
+  Br  Br6  1  0.17627909  0.82372091  0.31803317  1.0
+  Br  Br7  1  0.17627910  0.35255819  0.31803316  1.0
+  Br  Br8  1  0.35255818  0.17627909  0.68196684  1.0
+  Br  Br9  1  0.82372089  0.17627909  0.68196685  1.0
+  Br  Br10  1  0.64744184  0.82372092  0.31803318  1.0
+  Br  Br11  1  0.82372089  0.64744181  0.68196683  1.0
+  Br  Br12  1  0.00000003  0.50000002  -0.00000001  1.0
+  Br  Br13  1  0.50000000  0.49999998  -0.00000001  1.0
+  Br  Br14  1  0.49999997  -0.00000005  -0.00000000  1.0

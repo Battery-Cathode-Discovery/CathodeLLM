@@ -1,0 +1,47 @@
+
+data_Tm1Mg1Ta8S16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Tm 1.2500 1.7500 1.0950
+ Mg 1.3100 1.5000 0.8600
+ Ta 1.5000 1.4500 0.8200
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M P-3m1
+_cell_length_a 6.6512
+_cell_length_b 6.6512
+_cell_length_c 13.2916
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 164
+_chemical_formula_structural TmMg(TaS2)8
+_chemical_formula_sum 'Tm1 Mg1 Ta8 S16'
+_cell_volume 508.6404
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Tm Tm0 1 0.0000 0.0000 0.5000 1.0
+ Mg Mg1 1 0.0000 0.0000 0.0000 1.0
+ Ta Ta2 6 0.0106 0.5053 0.2439 1.0
+ Ta Ta3 2 0.0000 0.0000 0.2425 1.0
+ S S4 6 0.1676 0.3353 0.8732 1.0
+ S S5 6 0.1688 0.3376 0.6400 1.0
+ S S6 2 0.3333 0.6667 0.1229 1.0
+ S S7 2 0.3333 0.6667 0.3653 1.0
+

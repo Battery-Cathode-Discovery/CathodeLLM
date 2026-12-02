@@ -1,0 +1,50 @@
+
+data_Dy10Y2Er10Al4Ru8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Dy 1.2200 1.7500 1.1310
+ Y 1.2200 1.8000 1.0400
+ Er 1.2400 1.7500 1.0300
+ Al 1.6100 1.2500 0.6750
+ Ru 2.2000 1.3000 0.6610
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 13.4581
+_cell_length_b 9.5811
+_cell_length_c 9.5703
+_cell_angle_alpha 90.0000
+_cell_angle_beta 134.9405
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural Dy5YEr5(AlRu2)2
+_chemical_formula_sum 'Dy10 Y2 Er10 Al4 Ru8'
+_cell_volume 862.2628
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Dy Dy0 4 0.1461 0.6468 0.2477 1.0
+ Dy Dy1 4 0.1881 0.7503 0.6870 1.0
+ Y Y2 2 0.0000 0.0617 0.5000 1.0
+ Dy Dy3 2 0.0000 0.4380 0.5000 1.0
+ Er Er4 4 0.0633 0.2494 0.8351 1.0
+ Er Er5 4 0.2497 0.9998 0.4343 1.0
+ Er Er6 2 0.0000 0.9382 0.0000 1.0
+ Al Al7 4 0.1435 0.3573 0.2502 1.0
+ Ru Ru8 4 0.1347 0.7505 0.8669 1.0
+ Ru Ru9 4 0.2497 0.0000 0.8733 1.0
+

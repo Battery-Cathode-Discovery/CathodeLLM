@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Ta6MoRu5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.50304036
+_cell_length_b   6.36014538
+_cell_length_c   13.46339493
+_cell_angle_alpha   89.99999929
+_cell_angle_beta   89.99999992
+_cell_angle_gamma   90.00000084
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta6MoRu5
+_chemical_formula_sum   'Ta12 Mo2 Ru10'
+_cell_volume   385.59151464
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.50000000  0.25185698  0.33539829  1.0
+  Ta  Ta1  1  0.50000000  0.74814303  0.33539829  1.0
+  Ta  Ta2  1  0.00000000  0.24814303  0.83539829  1.0
+  Ta  Ta3  1  0.00000001  0.75185697  0.83539829  1.0
+  Ta  Ta4  1  0.00000001  0.75185698  0.16460171  1.0
+  Ta  Ta5  1  0.00000001  0.24814302  0.16460171  1.0
+  Ta  Ta6  1  0.49999999  0.74814304  0.66460171  1.0
+  Ta  Ta7  1  0.49999999  0.25185697  0.66460171  1.0
+  Ta  Ta8  1  0.50000000  0.24671185  0.00000000  1.0
+  Ta  Ta9  1  0.49999999  0.75328816  0.00000000  1.0
+  Ta  Ta10  1  0.00000001  0.25328814  0.50000001  1.0
+  Ta  Ta11  1  -0.00000000  0.74671186  0.50000000  1.0
+  Mo  Mo12  1  0.50000000  0.50000000  0.50000000  1.0
+  Mo  Mo13  1  0.00000000  -0.00000001  0.00000000  1.0
+  Ru  Ru14  1  0.49999999  0.50000000  0.16804343  1.0
+  Ru  Ru15  1  0.00000000  0.00000000  0.66804342  1.0
+  Ru  Ru16  1  0.00000000  0.00000000  0.33195657  1.0
+  Ru  Ru17  1  0.49999999  0.49999999  0.83195657  1.0
+  Ru  Ru18  1  0.49999999  -0.00000000  0.16845587  1.0
+  Ru  Ru19  1  0.00000001  0.50000000  0.66845587  1.0
+  Ru  Ru20  1  0.00000000  0.50000000  0.33154413  1.0
+  Ru  Ru21  1  0.50000001  0.00000001  0.83154413  1.0
+  Ru  Ru22  1  0.50000000  -0.00000000  0.50000000  1.0
+  Ru  Ru23  1  -0.00000000  0.50000000  -0.00000000  1.0

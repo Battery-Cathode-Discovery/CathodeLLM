@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ta2Al2Os
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.47434991
+_cell_length_b   6.47434989
+_cell_length_c   3.85066082
+_cell_angle_alpha   89.99999993
+_cell_angle_beta   90.00000131
+_cell_angle_gamma   89.99999853
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta2Al2Os
+_chemical_formula_sum   'Ta4 Al4 Os2'
+_cell_volume   161.40894535
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.17119762  0.67119761  0.49999999  1.0
+  Ta  Ta1  1  0.32880238  0.17119761  0.49999998  1.0
+  Ta  Ta2  1  0.67119762  0.82880238  0.49999998  1.0
+  Ta  Ta3  1  0.82880237  0.32880238  0.49999999  1.0
+  Al  Al4  1  0.13500480  0.36499521  0.00000001  1.0
+  Al  Al5  1  0.63500479  0.13500480  0.00000000  1.0
+  Al  Al6  1  0.36499521  0.86499521  -0.00000000  1.0
+  Al  Al7  1  0.86499520  0.63500479  0.00000000  1.0
+  Os  Os8  1  0.00000002  0.00000000  0.00000002  1.0
+  Os  Os9  1  0.50000000  0.50000000  0.00000002  1.0

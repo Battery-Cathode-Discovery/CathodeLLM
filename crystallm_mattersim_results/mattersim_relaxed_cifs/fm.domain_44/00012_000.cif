@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.07676342
+_cell_length_b   12.07675304
+_cell_length_c   9.29920533
+_cell_angle_alpha   89.99997685
+_cell_angle_beta   89.99972677
+_cell_angle_gamma   120.00016785
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1174.56343838
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53046291  0.46954414  0.32007553  1.0
+  Cs  Cs1  1  0.06091462  0.53045666  0.82007577  1.0
+  Cs  Cs2  1  0.93907172  0.46953654  0.32008204  1.0
+  Cs  Cs3  1  0.46954150  0.93907591  0.82008225  1.0
+  Cs  Cs4  1  0.53045507  0.06091729  0.32007914  1.0
+  Cs  Cs5  1  0.46953363  0.53045927  0.82007867  1.0
+  Cs  Cs6  1  0.86665403  0.73328545  0.01343977  1.0
+  Cs  Cs7  1  0.13336715  0.86665469  0.51344423  1.0
+  Cs  Cs8  1  0.86665534  0.13336332  0.01344493  1.0
+  Cs  Cs9  1  0.73329067  0.86666021  0.51344234  1.0
+  Cs  Cs10  1  0.13336857  0.26671905  0.51343902  1.0
+  Cs  Cs11  1  0.26671809  0.13334401  0.01344134  1.0
+  Al  Al12  1  0.66666409  0.33333674  0.71622658  1.0
+  Al  Al13  1  0.33333070  0.66666070  0.21622650  1.0
+  Te  Te14  1  0.78882632  0.57766399  0.61958211  1.0
+  Te  Te15  1  0.21116709  0.78882070  0.11958064  1.0
+  Te  Te16  1  0.78882235  0.21117027  0.61958012  1.0
+  Te  Te17  1  0.57765789  0.78882227  0.11958055  1.0
+  Te  Te18  1  0.21116337  0.42233482  0.11958278  1.0
+  Te  Te19  1  0.42234043  0.21117680  0.61958209  1.0
+  Te  Te20  1  0.66666243  0.33332715  0.01197278  1.0
+  Te  Te21  1  0.33332922  0.66666866  0.51197276  1.0
+  Br  Br22  1  0.00000132  0.00000428  0.77319403  1.0
+  Br  Br23  1  0.00000150  -0.00000291  0.27319406  1.0

@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Pm6Tm2Th3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.94000000
+_cell_length_b   11.74070000
+_cell_length_c   11.01620000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   96.96150000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pm6Tm2Th3
+_chemical_formula_sum   'Pm12 Tm4 Th6'
+_cell_volume   762.60331694
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pm  Pm0  1  0.08790000  0.84460000  0.72980000  1.0
+  Pm  Pm0  1  0.58790000  0.65540000  0.72980000  1.0
+  Pm  Pm0  1  0.91210000  0.15540000  0.27020000  1.0
+  Pm  Pm0  1  0.91210000  0.84460000  0.27020000  1.0
+  Pm  Pm0  1  0.08790000  0.15540000  0.72980000  1.0
+  Pm  Pm0  1  0.41210000  0.65540000  0.27020000  1.0
+  Pm  Pm0  1  0.41210000  0.34460000  0.27020000  1.0
+  Pm  Pm0  1  0.58790000  0.34460000  0.72980000  1.0
+  Pm  Pm1  1  0.10000000  0.50000000  0.76910000  1.0
+  Pm  Pm1  1  0.60000000  0.00000000  0.76910000  1.0
+  Pm  Pm1  1  0.90000000  0.50000000  0.23090000  1.0
+  Pm  Pm1  1  0.40000000  0.00000000  0.23090000  1.0
+  Tm  Tm2  1  0.00000000  0.64720000  0.50000000  1.0
+  Tm  Tm2  1  0.50000000  0.85280000  0.50000000  1.0
+  Tm  Tm2  1  0.00000000  0.35280000  0.50000000  1.0
+  Tm  Tm2  1  0.50000000  0.14720000  0.50000000  1.0
+  Th  Th3  1  0.00000000  0.68010000  0.00000000  1.0
+  Th  Th3  1  0.50000000  0.81990000  0.00000000  1.0
+  Th  Th3  1  0.00000000  0.31990000  0.00000000  1.0
+  Th  Th3  1  0.50000000  0.18010000  0.00000000  1.0
+  Th  Th4  1  0.00000000  0.00000000  0.00000000  1.0
+  Th  Th4  1  0.50000000  0.50000000  0.00000000  1.0

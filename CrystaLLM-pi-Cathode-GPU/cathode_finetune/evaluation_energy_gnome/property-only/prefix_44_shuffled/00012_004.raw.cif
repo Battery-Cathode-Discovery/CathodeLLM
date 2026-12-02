@@ -1,0 +1,46 @@
+
+data_Li2Ta2S4O16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Li 0.9800 1.4500 0.9000
+ Ta 1.5000 1.4500 0.8200
+ S 2.5800 1.0000 0.8800
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P2_1/c
+_cell_length_a 4.7711
+_cell_length_b 8.1397
+_cell_length_c 9.8426
+_cell_angle_alpha 90.0000
+_cell_angle_beta 116.0751
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 14
+_chemical_formula_structural LiTa(SO4)2
+_chemical_formula_sum 'Li2 Ta2 S4 O16'
+_cell_volume 340.5411
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Li Li0 2 0.0000 0.0000 0.0000 1.0
+ Ta Ta1 2 0.0000 0.0000 0.5000 1.0
+ S S2 4 0.4230 0.2016 0.7412 1.0
+ O O3 4 0.1908 0.0595 0.6940 1.0
+ O O4 4 0.2657 0.0993 0.2091 1.0
+ O O5 4 0.2949 0.7388 0.1210 1.0
+ O O6 4 0.4711 0.1859 0.0998 1.0
+

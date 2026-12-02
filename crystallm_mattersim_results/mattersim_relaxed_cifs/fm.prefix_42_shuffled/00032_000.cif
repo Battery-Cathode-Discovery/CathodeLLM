@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Cs2TbSm(SbAu)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.82196006
+_cell_length_b   4.82196142
+_cell_length_c   18.73991586
+_cell_angle_alpha   89.99998848
+_cell_angle_beta   89.99998164
+_cell_angle_gamma   119.99999237
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2TbSm(SbAu)4
+_chemical_formula_sum   'Cs2 Tb1 Sm1 Sb4 Au4'
+_cell_volume   377.35111811
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.00000020  0.00000013  0.25051967  1.0
+  Cs  Cs1  1  -0.00000009  -0.00000007  0.74948035  1.0
+  Tb  Tb2  1  -0.00000000  -0.00000002  0.50000001  1.0
+  Sm  Sm3  1  0.00000001  0.00000003  0.00000000  1.0
+  Sb  Sb4  1  0.33333303  0.66666648  0.40254376  1.0
+  Sb  Sb5  1  0.66666686  0.33333349  0.59745622  1.0
+  Sb  Sb6  1  0.33333338  0.66666669  0.09826323  1.0
+  Sb  Sb7  1  0.66666659  0.33333328  0.90173675  1.0
+  Au  Au8  1  0.33333329  0.66666663  0.91678928  1.0
+  Au  Au9  1  0.66666670  0.33333336  0.08321075  1.0
+  Au  Au10  1  0.33333334  0.66666666  0.57820256  1.0
+  Au  Au11  1  0.66666668  0.33333335  0.42179742  1.0

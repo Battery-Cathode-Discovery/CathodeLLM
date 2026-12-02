@@ -1,0 +1,17 @@
+# Install in a fresh Python 3.12 environment, not the global Python installation.
+# Compatible API family; each training run records exact installed versions.
+torch>=2.13,<3
+transformers>=4.57,<5
+huggingface_hub>=0.36,<1
+accelerate>=1.15,<2
+datasets>=5,<6
+pymatgen==2025.10.7
+mp-api==0.45.15
+emmet-core==0.86.3
+numpy>=2,<3
+pandas>=2.2,<4
+pyarrow>=15
+commentjson==0.9.0
+nbformat>=5.10,<6
+ipykernel>=6
+pytest>=8

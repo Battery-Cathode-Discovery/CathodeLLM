@@ -1,0 +1,46 @@
+
+data_Yb2Y4Ir2Rh4Pb6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Yb 1.1000 1.7500 1.0840
+ Y 1.2200 1.8000 1.0400
+ Ir 2.2000 1.3500 0.7650
+ Rh 2.2800 1.3500 0.7450
+ Pb 2.3300 1.8000 1.1225
+
+_symmetry_space_group_name_H-M Amm2
+_cell_length_a 3.8368
+_cell_length_b 13.5324
+_cell_length_c 7.7377
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 38
+_chemical_formula_structural YbY2IrRh2Pb3
+_chemical_formula_sum 'Yb2 Y4 Ir2 Rh4 Pb6'
+_cell_volume 401.5207
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Yb Yb0 2 0.5000 0.0000 0.7374 1.0
+ Y Y1 4 0.5000 0.2000 0.2003 1.0
+ Ir Ir2 2 0.0000 0.0000 0.0114 1.0
+ Rh Rh3 4 0.0000 0.1715 0.4955 1.0
+ Pb Pb4 4 0.0000 0.1305 0.8653 1.0
+ Pb Pb5 2 0.5000 0.0000 0.2690 1.0
+

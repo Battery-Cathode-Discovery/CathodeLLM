@@ -1,0 +1,59 @@
+
+data_Cs36Rb12Zr4Bi16Sb64
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Zr 1.3300 1.5500 0.8600
+ Bi 2.0200 1.6000 1.0350
+ Sb 2.0500 1.4500 0.8300
+
+_symmetry_space_group_name_H-M C222_1
+_cell_length_a 13.4342
+_cell_length_b 19.1924
+_cell_length_c 19.1289
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 20
+_chemical_formula_structural Cs9Rb3ZrBi4Sb16
+_chemical_formula_sum 'Cs36 Rb12 Zr4 Bi16 Sb64'
+_cell_volume 4901.1077
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 8 0.2176 0.2499 0.6739 1.0
+ Cs Cs1 8 0.2217 0.4181 0.4322 1.0
+ Cs Cs2 8 0.2213 0.0820 0.5675 1.0
+ Cs Cs3 8 0.2218 0.0821 0.9327 1.0
+ Cs Cs4 4 0.0000 0.0756 0.7500 1.0
+ Rb Rb5 4 0.0000 0.1692 0.2500 1.0
+ Rb Rb6 4 0.0000 0.3290 0.7500 1.0
+ Rb Rb7 4 0.0000 0.3301 0.2500 1.0
+ Zr Zr8 4 0.0000 0.4995 0.7500 1.0
+ Bi Bi9 8 0.0111 0.4993 0.8555 1.0
+ Bi Bi10 8 0.0118 0.0005 0.1446 1.0
+ Sb Sb11 8 0.0007 0.1605 0.5004 1.0
+ Sb Sb12 8 0.0018 0.3399 0.0001 1.0
+ Sb Sb13 8 0.1627 0.2467 0.8391 1.0
+ Sb Sb14 8 0.1638 0.0963 0.3416 1.0
+ Sb Sb15 8 0.1648 0.4026 0.1590 1.0
+ Sb Sb16 8 0.1667 0.2525 0.3387 1.0
+ Sb Sb17 8 0.1679 0.4038 0.8413 1.0
+ Sb Sb18 8 0.1687 0.0973 0.1593 1.0
+

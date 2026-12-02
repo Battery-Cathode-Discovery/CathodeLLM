@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_Y4ErAl2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.32475672
+_cell_length_b   5.32475722
+_cell_length_c   23.37975887
+_cell_angle_alpha   90.00000210
+_cell_angle_beta   90.00000254
+_cell_angle_gamma   120.00000020
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y4ErAl2
+_chemical_formula_sum   'Y12 Er3 Al6'
+_cell_volume   574.07712143
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.33333334  0.66666668  0.80762413  1.0
+  Y  Y1  1  -0.00000000  -0.00000000  0.14095748  1.0
+  Y  Y2  1  0.66666666  0.33333333  0.47429080  1.0
+  Y  Y3  1  -0.00000001  -0.00000002  0.85904253  1.0
+  Y  Y4  1  0.33333334  0.66666668  0.52570919  1.0
+  Y  Y5  1  0.66666667  0.33333333  0.19237586  1.0
+  Y  Y6  1  0.33333332  0.66666667  0.07543812  1.0
+  Y  Y7  1  0.00000000  0.00000001  0.40877145  1.0
+  Y  Y8  1  0.66666667  0.33333334  0.74210479  1.0
+  Y  Y9  1  0.00000001  -0.00000001  0.59122855  1.0
+  Y  Y10  1  0.33333334  0.66666665  0.25789522  1.0
+  Y  Y11  1  0.66666667  0.33333332  0.92456187  1.0
+  Er  Er12  1  0.33333333  0.66666667  0.66666667  1.0
+  Er  Er13  1  0.00000001  0.00000000  0.00000000  1.0
+  Er  Er14  1  0.66666666  0.33333333  0.33333334  1.0
+  Al  Al15  1  0.33333333  0.66666666  0.93871032  1.0
+  Al  Al16  1  -0.00000000  0.00000001  0.27204365  1.0
+  Al  Al17  1  0.66666668  0.33333333  0.60537699  1.0
+  Al  Al18  1  -0.00000000  -0.00000000  0.72795635  1.0
+  Al  Al19  1  0.33333333  0.66666668  0.39462301  1.0
+  Al  Al20  1  0.66666666  0.33333334  0.06128969  1.0

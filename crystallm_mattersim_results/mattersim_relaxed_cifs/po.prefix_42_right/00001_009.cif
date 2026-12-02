@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Y2AlPdPt2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.10744382
+_cell_length_b   4.12520827
+_cell_length_c   8.16357376
+_cell_angle_alpha   89.99999992
+_cell_angle_beta   90.50757897
+_cell_angle_gamma   90.00000192
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y2AlPdPt2
+_chemical_formula_sum   'Y4 Al2 Pd2 Pt4'
+_cell_volume   239.34402719
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.04645868  0.75000000  0.32265189  1.0
+  Y  Y1  1  0.95354131  0.25000000  0.67734809  1.0
+  Y  Y2  1  0.47129306  0.25000000  0.79679205  1.0
+  Y  Y3  1  0.52870692  0.75000001  0.20320794  1.0
+  Al  Al4  1  0.13334607  0.75000001  0.93788463  1.0
+  Al  Al5  1  0.86665393  0.25000000  0.06211538  1.0
+  Pd  Pd6  1  0.35692507  0.25000000  0.43064284  1.0
+  Pd  Pd7  1  0.64307495  0.75000000  0.56935717  1.0
+  Pt  Pt8  1  0.23008024  0.24999999  0.09844782  1.0
+  Pt  Pt9  1  0.76991975  0.75000000  0.90155219  1.0
+  Pt  Pt10  1  0.23857781  0.75000000  0.64524386  1.0
+  Pt  Pt11  1  0.76142221  0.25000000  0.35475612  1.0

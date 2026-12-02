@@ -1,0 +1,44 @@
+
+data_Sc40Al4Sb8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Sc 1.3600 1.6000 0.8850
+ Al 1.6100 1.2500 0.6750
+ Sb 2.0500 1.4500 0.8300
+
+_symmetry_space_group_name_H-M Cmcm
+_cell_length_a 13.2650
+_cell_length_b 9.9247
+_cell_length_c 9.6544
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 63
+_chemical_formula_structural Sc10AlSb2
+_chemical_formula_sum 'Sc40 Al4 Sb8'
+_cell_volume 1267.7346
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Sc Sc0 16 0.1280 0.1554 0.0533 1.0
+ Sc Sc1 8 0.0000 0.3845 0.5571 1.0
+ Sc Sc2 8 0.1385 0.4447 0.2500 1.0
+ Sc Sc3 8 0.2389 0.1157 0.2500 1.0
+ Al Al4 4 0.0000 0.3598 0.2500 1.0
+ Sb Sb5 8 0.2107 0.1319 0.7500 1.0
+

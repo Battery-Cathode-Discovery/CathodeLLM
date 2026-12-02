@@ -1,0 +1,53 @@
+
+data_Y4Ta4W1I1Cl14
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Ta 1.5000 1.4500 0.8200
+ W 2.3600 1.3500 0.7667
+ I 2.6600 1.4000 1.2733
+ Cl 3.1600 1.0000 0.7800
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 8.0375
+_cell_length_b 8.6913
+_cell_length_c 13.4825
+_cell_angle_alpha 83.8240
+_cell_angle_beta 88.2656
+_cell_angle_gamma 62.6427
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Y4Ta4WICl14
+_chemical_formula_sum 'Y4 Ta4 W1 I1 Cl14'
+_cell_volume 830.5773
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 2 0.2862 0.4954 0.7555 1.0
+ Y Y1 2 0.3390 0.8082 0.2400 1.0
+ Ta Ta2 2 0.3760 0.0558 0.1360 1.0
+ Ta Ta3 2 0.4660 0.1903 0.9875 1.0
+ W W4 1 0.5000 0.0000 0.0000 1.0
+ I I5 1 0.0000 0.0000 0.0000 1.0
+ Cl Cl6 2 0.1013 0.9177 0.7245 1.0
+ Cl Cl7 2 0.1062 0.6661 0.2858 1.0
+ Cl Cl8 2 0.2631 0.2846 0.1339 1.0
+ Cl Cl9 2 0.2739 0.4095 0.9002 1.0
+ Cl Cl10 2 0.3192 0.1795 0.4301 1.0
+ Cl Cl11 2 0.3836 0.9095 0.8354 1.0
+ Cl Cl12 2 0.4586 0.5927 0.6108 1.0
+

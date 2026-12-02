@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Dy2Y2Sc2AlPt4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.15283615
+_cell_length_b   4.10502865
+_cell_length_c   8.64730349
+_cell_angle_alpha   90.00000025
+_cell_angle_beta   88.31687783
+_cell_angle_gamma   89.99999468
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy2Y2Sc2AlPt4
+_chemical_formula_sum   'Dy2 Y2 Sc2 Al1 Pt4'
+_cell_volume   253.79774327
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.44262039  -0.00000001  0.83272640  1.0
+  Dy  Dy1  1  0.53719082  0.50000003  0.17303308  1.0
+  Y  Y2  1  0.03553384  0.49999999  0.32978879  1.0
+  Y  Y3  1  0.94882329  0.00000001  0.66979041  1.0
+  Sc  Sc4  1  0.37682203  0.00000001  0.44713395  1.0
+  Sc  Sc5  1  0.88993751  -0.00000002  0.04725613  1.0
+  Al  Al6  1  0.63813359  0.50000000  0.56364046  1.0
+  Pt  Pt7  1  0.24955425  -0.00000002  0.14317108  1.0
+  Pt  Pt8  1  0.26302447  0.50000000  0.62503722  1.0
+  Pt  Pt9  1  0.74560278  0.00000000  0.36968838  1.0
+  Pt  Pt10  1  0.74845703  0.50000001  0.87243411  1.0

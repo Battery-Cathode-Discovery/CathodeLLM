@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs3K(AsSe3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.26875970
+_cell_length_b   12.95257969
+_cell_length_c   8.79366035
+_cell_angle_alpha   90.00000384
+_cell_angle_beta   107.22076818
+_cell_angle_gamma   90.00000334
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs3K(AsSe3)2
+_chemical_formula_sum   'Cs6 K2 As4 Se12'
+_cell_volume   790.80144094
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  -0.00000001  0.65440825  0.49999997  1.0
+  Cs  Cs1  1  0.50000001  0.84559176  0.50000001  1.0
+  Cs  Cs2  1  0.00000001  0.34559176  0.50000002  1.0
+  Cs  Cs3  1  0.50000000  0.15440823  0.49999997  1.0
+  Cs  Cs4  1  0.00000001  -0.00000000  0.50000002  1.0
+  Cs  Cs5  1  0.50000000  0.49999999  0.50000000  1.0
+  K  K6  1  -0.00000001  0.50000002  -0.00000001  1.0
+  K  K7  1  0.50000001  0.00000000  -0.00000001  1.0
+  As  As8  1  0.00000002  0.82937525  0.00000002  1.0
+  As  As9  1  0.50000001  0.67062475  -0.00000002  1.0
+  As  As10  1  -0.00000006  0.17062475  0.00000001  1.0
+  As  As11  1  0.49999995  0.32937522  0.00000002  1.0
+  Se  Se12  1  0.24777811  0.80547238  0.81893210  1.0
+  Se  Se13  1  0.74777815  0.69452760  0.81893211  1.0
+  Se  Se14  1  0.75222191  0.19452759  0.18106789  1.0
+  Se  Se15  1  0.75222189  0.80547240  0.18106789  1.0
+  Se  Se16  1  0.24777823  0.19452761  0.81893211  1.0
+  Se  Se17  1  0.25222181  0.69452760  0.18106789  1.0
+  Se  Se18  1  0.25222191  0.30547246  0.18106792  1.0
+  Se  Se19  1  0.74777810  0.30547241  0.81893210  1.0
+  Se  Se20  1  0.17788663  -0.00000003  0.18048502  1.0
+  Se  Se21  1  0.67788660  0.50000000  0.18048499  1.0
+  Se  Se22  1  0.82211335  -0.00000002  0.81951498  1.0
+  Se  Se23  1  0.32211337  0.50000001  0.81951498  1.0

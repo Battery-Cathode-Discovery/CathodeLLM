@@ -1,0 +1,45 @@
+
+data_Cs4Rb4Cr4S12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Cr 1.6600 1.4000 0.9400
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M P2_1/c
+_cell_length_a 8.9661
+_cell_length_b 13.3835
+_cell_length_c 6.6934
+_cell_angle_alpha 90.0000
+_cell_angle_beta 109.6985
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 14
+_chemical_formula_structural CsRbCrS3
+_chemical_formula_sum 'Cs4 Rb4 Cr4 S12'
+_cell_volume 756.9176
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.3317 0.0521 0.6627 1.0
+ Rb Rb1 4 0.0931 0.1436 0.0868 1.0
+ Cr Cr2 4 0.2684 0.7493 0.8268 1.0
+ S S3 4 0.0892 0.6531 0.0147 1.0
+ S S4 4 0.2696 0.6473 0.5726 1.0
+ S S5 4 0.4935 0.6919 0.0241 1.0
+

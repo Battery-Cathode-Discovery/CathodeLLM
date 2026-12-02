@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiMnGa
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.52360000
+_cell_length_b   2.89520000
+_cell_length_c   12.81780000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   97.61320000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiMnGa
+_chemical_formula_sum   'Li4 Mn4 Ga4'
+_cell_volume   166.39144634
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.13740000  0.00000000  0.90780000  1.0
+  Li  Li0  1  0.63740000  0.50000000  0.90780000  1.0
+  Li  Li0  1  0.86260000  0.00000000  0.09220000  1.0
+  Li  Li0  1  0.36260000  0.50000000  0.09220000  1.0
+  Mn  Mn1  1  0.20280000  0.50000000  0.72810000  1.0
+  Mn  Mn1  1  0.70280000  0.00000000  0.72810000  1.0
+  Mn  Mn1  1  0.79720000  0.50000000  0.27190000  1.0
+  Mn  Mn1  1  0.29720000  0.00000000  0.27190000  1.0
+  Ga  Ga2  1  0.19750000  0.50000000  0.41570000  1.0
+  Ga  Ga2  1  0.69750000  0.00000000  0.41570000  1.0
+  Ga  Ga2  1  0.80250000  0.50000000  0.58430000  1.0
+  Ga  Ga2  1  0.30250000  0.00000000  0.58430000  1.0

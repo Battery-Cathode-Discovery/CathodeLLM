@@ -1,0 +1,56 @@
+
+data_Nd3Y3Ir1I10
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Nd 1.1400 1.8500 1.2765
+ Y 1.2200 1.8000 1.0400
+ Ir 2.2000 1.3500 0.7650
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 7.8443
+_cell_length_b 9.8751
+_cell_length_c 9.9698
+_cell_angle_alpha 107.0016
+_cell_angle_beta 96.8086
+_cell_angle_gamma 104.7202
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural Nd3Y3IrI10
+_chemical_formula_sum 'Nd3 Y3 Ir1 I10'
+_cell_volume 696.8174
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Nd Nd0 1 0.0319 0.7147 0.9111 1.0
+ Nd Nd1 1 0.8535 0.0738 0.7469 1.0
+ Nd Nd2 1 0.9760 0.2858 0.0886 1.0
+ Y Y3 1 0.1121 0.0410 0.2494 1.0
+ Y Y4 1 0.3471 0.1242 0.9559 1.0
+ Y Y5 1 0.6503 0.8763 0.0455 1.0
+ Ir Ir6 1 0.0000 0.0003 0.0002 1.0
+ I I7 1 0.0841 0.3703 0.8170 1.0
+ I I8 1 0.2260 0.7453 0.6572 1.0
+ I I9 1 0.2548 0.0880 0.6532 1.0
+ I I10 1 0.3517 0.4500 0.2739 1.0
+ I I11 1 0.4576 0.8175 0.3170 1.0
+ I I12 1 0.5433 0.1840 0.6811 1.0
+ I I13 1 0.6490 0.5482 0.7250 1.0
+ I I14 1 0.7459 0.9132 0.3448 1.0
+ I I15 1 0.7713 0.2527 0.3439 1.0
+ I I16 1 0.9150 0.6294 0.1826 1.0
+

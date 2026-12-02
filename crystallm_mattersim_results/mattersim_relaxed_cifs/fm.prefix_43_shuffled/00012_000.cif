@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.07782375
+_cell_length_b   12.07786558
+_cell_length_c   9.31168818
+_cell_angle_alpha   90.00097114
+_cell_angle_beta   90.00008381
+_cell_angle_gamma   120.00021107
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1176.35123181
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53015793  0.46979090  0.32738076  1.0
+  Cs  Cs1  1  0.06036327  0.53015599  0.82737881  1.0
+  Cs  Cs2  1  0.93963242  0.46979072  0.32737872  1.0
+  Cs  Cs3  1  0.46984308  0.93963046  0.82737974  1.0
+  Cs  Cs4  1  0.53015251  0.06036074  0.32737986  1.0
+  Cs  Cs5  1  0.46979318  0.53015589  0.82738083  1.0
+  Cs  Cs6  1  0.86678949  0.73358004  0.01713364  1.0
+  Cs  Cs7  1  0.13319848  0.86678091  0.51714052  1.0
+  Cs  Cs8  1  0.86678989  0.13320752  0.01714970  1.0
+  Cs  Cs9  1  0.73357767  0.86678745  0.51713642  1.0
+  Cs  Cs10  1  0.13321070  0.26641991  0.51715259  1.0
+  Cs  Cs11  1  0.26642229  0.13320152  0.01714582  1.0
+  Al  Al12  1  0.66666532  0.33332987  0.72135328  1.0
+  Al  Al13  1  0.33333110  0.66666306  0.22135344  1.0
+  Te  Te14  1  0.78896015  0.57792182  0.62367610  1.0
+  Te  Te15  1  0.21103182  0.78895573  0.12367225  1.0
+  Te  Te16  1  0.78895924  0.21102731  0.62367811  1.0
+  Te  Te17  1  0.57792707  0.78895675  0.12368619  1.0
+  Te  Te18  1  0.21103230  0.42206246  0.12368805  1.0
+  Te  Te19  1  0.42206491  0.21102639  0.62369202  1.0
+  Te  Te20  1  0.66666456  0.33332641  0.01744620  1.0
+  Te  Te21  1  0.33332848  0.66665975  0.51744626  1.0
+  Br  Br22  1  0.00000143  0.00000422  0.77768537  1.0
+  Br  Br23  1  0.00000273  0.00000418  0.27768532  1.0

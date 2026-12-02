@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_La3Sm3Dy4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.70043066
+_cell_length_b   13.73636319
+_cell_length_c   13.74278778
+_cell_angle_alpha   89.99999966
+_cell_angle_beta   89.99999957
+_cell_angle_gamma   89.99999751
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La3Sm3Dy4
+_chemical_formula_sum   'La6 Sm6 Dy8'
+_cell_volume   698.55221768
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.00000000  0.75224992  0.24944644  1.0
+  La  La1  1  0.00000000  0.74775008  0.74944643  1.0
+  La  La2  1  0.00000000  0.24775008  0.24944644  1.0
+  La  La3  1  -0.00000000  0.25224992  0.74944644  1.0
+  La  La4  1  0.50000000  -0.00000000  0.82648621  1.0
+  La  La5  1  0.50000000  0.50000000  0.32648621  1.0
+  Sm  Sm6  1  0.50000000  0.82644515  0.49960733  1.0
+  Sm  Sm7  1  0.49999999  0.67355485  0.99960733  1.0
+  Sm  Sm8  1  0.49999999  0.17355484  0.49960734  1.0
+  Sm  Sm9  1  0.50000000  0.32644516  0.99960733  1.0
+  Sm  Sm10  1  0.50000000  -0.00000000  0.17397658  1.0
+  Sm  Sm11  1  0.50000000  0.50000000  0.67397658  1.0
+  Dy  Dy12  1  0.00000000  0.87743600  0.00198827  1.0
+  Dy  Dy13  1  -0.00000000  0.62256401  0.50198827  1.0
+  Dy  Dy14  1  0.00000000  0.12256400  0.00198827  1.0
+  Dy  Dy15  1  0.00000000  0.37743600  0.50198827  1.0
+  Dy  Dy16  1  -0.00000000  -0.00000000  0.37754005  1.0
+  Dy  Dy17  1  0.00000000  0.50000000  0.87754005  1.0
+  Dy  Dy18  1  0.00000001  0.00000000  0.62191307  1.0
+  Dy  Dy19  1  0.00000000  0.50000000  0.12191308  1.0

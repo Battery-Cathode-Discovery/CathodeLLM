@@ -1,0 +1,43 @@
+
+data_Ac3Er3P3Se3
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ac 1.1000 1.9500 1.2600
+ Er 1.2400 1.7500 1.0300
+ P 2.1900 1.0000 0.5500
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M R3m
+_cell_length_a 4.1619
+_cell_length_b 4.1619
+_cell_length_c 21.5187
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 160
+_chemical_formula_structural AcErPSe
+_chemical_formula_sum 'Ac3 Er3 P3 Se3'
+_cell_volume 323.8065
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ac Ac0 3 0.0000 0.0000 0.1571 1
+ Er Er1 3 0.0000 0.0000 0.9728 1
+ P P2 3 0.0000 0.0000 0.5763 1
+ Se Se3 3 0.0000 0.0000 0.3886 1
+

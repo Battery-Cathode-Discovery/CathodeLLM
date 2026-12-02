@@ -1,0 +1,45 @@
+
+data_Cs2Rb2Mn4Se8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Mn 1.5500 1.4000 0.8775
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 7.8469
+_cell_length_b 12.6219
+_cell_length_c 5.5134
+_cell_angle_alpha 90.0000
+_cell_angle_beta 111.9626
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural CsRb(MnSe2)2
+_chemical_formula_sum 'Cs2 Rb2 Mn4 Se8'
+_cell_volume 508.4131
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.0000 0.3557 0.0000 1.0
+ Rb Rb1 2 0.0000 0.6421 0.5000 1.0
+ Mn Mn2 2 0.0000 0.0002 0.5000 1.0
+ Mn Mn3 2 0.0000 0.0003 0.0000 1.0
+ Se Se4 4 0.1854 0.8966 0.3397 1.0
+ Se Se5 4 0.1867 0.1031 0.8458 1.0
+

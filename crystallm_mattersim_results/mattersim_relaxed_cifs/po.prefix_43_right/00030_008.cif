@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Y3ScAl2CoIr2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.02213609
+_cell_length_b   12.39225359
+_cell_length_c   7.14936115
+_cell_angle_alpha   89.99999970
+_cell_angle_beta   89.99999987
+_cell_angle_gamma   89.99999983
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y3ScAl2CoIr2
+_chemical_formula_sum   'Y6 Sc2 Al4 Co2 Ir4'
+_cell_volume   356.34797022
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.50000000  0.78606091  0.20057858  1.0
+  Y  Y1  1  0.50000001  0.71393909  0.70057858  1.0
+  Y  Y2  1  0.49999999  0.21393908  0.20057858  1.0
+  Y  Y3  1  0.50000001  0.28606092  0.70057858  1.0
+  Y  Y4  1  0.50000000  -0.00000000  0.60074811  1.0
+  Y  Y5  1  0.49999999  0.50000000  0.10074811  1.0
+  Sc  Sc6  1  -0.00000000  0.00000000  0.23463146  1.0
+  Sc  Sc7  1  -0.00000000  0.50000000  0.73463145  1.0
+  Al  Al8  1  -0.00000000  0.88099658  0.87789740  1.0
+  Al  Al9  1  0.00000000  0.61900343  0.37789740  1.0
+  Al  Al10  1  0.00000001  0.11900342  0.87789739  1.0
+  Al  Al11  1  0.00000000  0.38099657  0.37789740  1.0
+  Co  Co12  1  0.50000000  0.00000001  0.99175902  1.0
+  Co  Co13  1  0.50000000  0.50000000  0.49175901  1.0
+  Ir  Ir14  1  -0.00000000  0.83383468  0.49565474  1.0
+  Ir  Ir15  1  0.00000000  0.66616533  0.99565475  1.0
+  Ir  Ir16  1  0.00000001  0.16616533  0.49565473  1.0
+  Ir  Ir17  1  0.00000000  0.33383466  0.99565473  1.0

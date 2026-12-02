@@ -1,0 +1,45 @@
+
+data_Li48Al16Zn8Ga48Ir16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Li 0.9800 1.4500 0.9000
+ Al 1.6100 1.2500 0.6750
+ Zn 1.6500 1.3500 0.8800
+ Ga 1.8100 1.3000 0.7600
+ Ir 2.2000 1.3500 0.7650
+
+_symmetry_space_group_name_H-M Fd-3m
+_cell_length_a 12.4427
+_cell_length_b 12.4427
+_cell_length_c 12.4427
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 227
+_chemical_formula_structural Li6Al2Zn(Ga3Ir)2
+_chemical_formula_sum 'Li48 Al16 Zn8 Ga48 Ir16'
+_cell_volume 1926.7773
+_cell_formula_units_Z 8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Li Li0 48 0.0000 0.0000 0.2868 1.0
+ Al Al1 16 0.1250 0.1250 0.1250 1.0
+ Zn Zn2 8 0.0000 0.0000 0.0000 1.0
+ Ga Ga3 48 0.0000 0.0000 0.3630 1.0
+ Ir Ir4 16 0.1250 0.1250 0.6250 1.0
+

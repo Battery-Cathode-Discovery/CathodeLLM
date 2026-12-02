@@ -1,0 +1,47 @@
+
+data_Cs8Hf2Ti2V2F20
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Hf 1.3000 1.5500 0.8500
+ Ti 1.5400 1.4000 0.8517
+ V 1.6300 1.3500 0.7775
+ F 3.9800 0.5000 0.7050
+
+_symmetry_space_group_name_H-M I4mm
+_cell_length_a 8.3996
+_cell_length_b 8.3996
+_cell_length_c 10.0513
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 107
+_chemical_formula_structural Cs4HfTiVF10
+_chemical_formula_sum 'Cs8 Hf2 Ti2 V2 F20'
+_cell_volume 709.1074
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 8 0.2416 0.2416 0.2498 1.0
+ Hf Hf1 2 0.0000 0.0000 0.9950 1.0
+ Ti Ti2 2 0.0000 0.0000 0.5059 1.0
+ V V3 2 0.0000 0.0000 0.7458 1.0
+ F F4 8 0.0000 0.2247 0.9943 1.0
+ F F5 8 0.0000 0.2270 0.5089 1.0
+ F F6 4 0.0000 0.5000 0.2493 1.0
+

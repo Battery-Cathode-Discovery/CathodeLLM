@@ -1,0 +1,59 @@
+
+data_Pr1Y4Th3S12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Pr 1.1300 1.8500 1.0600
+ Y 1.2200 1.8000 1.0400
+ Th 1.3000 1.8000 1.0800
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 6.8350
+_cell_length_b 8.5326
+_cell_length_c 8.5633
+_cell_angle_alpha 83.2330
+_cell_angle_beta 72.0741
+_cell_angle_gamma 71.4538
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural PrY4(ThS4)3
+_chemical_formula_sum 'Pr1 Y4 Th3 S12'
+_cell_volume 447.4463
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Pr Pr0 1 0.2175 0.1165 0.6060 1.0
+ Y Y1 1 0.2844 0.8840 0.8910 1.0
+ Y Y2 1 0.7132 0.1148 0.1094 1.0
+ Y Y3 1 0.7840 0.8846 0.3913 1.0
+ Y Y4 1 0.9993 0.5006 0.9995 1.0
+ Th Th5 1 0.2865 0.3846 0.3913 1.0
+ Th Th6 1 0.4994 0.5014 0.9994 1.0
+ Th Th7 1 0.7139 0.6157 0.6097 1.0
+ S S8 1 0.0602 0.6873 0.6774 1.0
+ S S9 1 0.1071 0.9535 0.2991 1.0
+ S S10 1 0.1201 0.3524 0.7112 1.0
+ S S11 1 0.3517 0.5468 0.2971 1.0
+ S S12 1 0.3770 0.1952 0.9494 1.0
+ S S13 1 0.4335 0.8052 0.5642 1.0
+ S S14 1 0.5639 0.1936 0.4367 1.0
+ S S15 1 0.6382 0.8063 0.0500 1.0
+ S S16 1 0.6467 0.4525 0.7107 1.0
+ S S17 1 0.8803 0.6446 0.2893 1.0
+ S S18 1 0.8818 0.0466 0.7007 1.0
+ S S19 1 0.9367 0.3144 0.3213 1.0
+

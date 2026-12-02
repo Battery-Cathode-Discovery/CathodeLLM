@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Cs2BaPuCl8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.01780000
+_cell_length_b   10.85580000
+_cell_length_c   7.97220000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   106.22680000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2BaPuCl8
+_chemical_formula_sum   'Cs2 Ba1 Pu1 Cl8'
+_cell_volume   416.96381734
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.50000000  0.75600000  0.50000000  1.0
+  Cs  Cs0  1  0.50000000  0.24400000  0.50000000  1.0
+  Ba  Ba1  1  0.00000000  0.50000000  0.00000000  1.0
+  Pu  Pu2  1  0.00000000  0.00000000  0.00000000  1.0
+  Cl  Cl3  1  0.07700000  0.81150000  0.81190000  1.0
+  Cl  Cl3  1  0.92300000  0.18850000  0.18810000  1.0
+  Cl  Cl3  1  0.92300000  0.81150000  0.18810000  1.0
+  Cl  Cl3  1  0.07700000  0.18850000  0.81190000  1.0
+  Cl  Cl4  1  0.40990000  0.00000000  0.19480000  1.0
+  Cl  Cl4  1  0.59010000  0.00000000  0.80520000  1.0
+  Cl  Cl5  1  0.49970000  0.50000000  0.77850000  1.0
+  Cl  Cl5  1  0.50030000  0.50000000  0.22150000  1.0

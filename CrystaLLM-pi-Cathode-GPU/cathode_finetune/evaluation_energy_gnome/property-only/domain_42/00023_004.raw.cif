@@ -1,0 +1,60 @@
+
+data_Y4Th1Al1Rh1I12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Th 1.3000 1.8000 1.0800
+ Al 1.6100 1.2500 0.6750
+ Rh 2.2800 1.3500 0.7450
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 9.7872
+_cell_length_b 10.0081
+_cell_length_c 10.0416
+_cell_angle_alpha 106.9610
+_cell_angle_beta 106.9912
+_cell_angle_gamma 106.7774
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural Y4ThAlRhI12
+_chemical_formula_sum 'Y4 Th1 Al1 Rh1 I12'
+_cell_volume 816.2606
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 1 0.0219 0.0954 0.2952 1.0
+ Y Y1 1 0.1011 0.3058 0.0233 1.0
+ Y Y2 1 0.7075 0.4055 0.4061 1.0
+ Y Y3 1 0.9024 0.6941 0.9786 1.0
+ Th Th4 1 0.9951 0.9937 0.9920 1.0
+ Al Al5 1 0.0195 0.5097 0.5099 1.0
+ Rh Rh6 1 0.0025 0.9969 0.0002 1.0
+ I I7 1 0.0717 0.2263 0.6824 1.0
+ I I8 1 0.1623 0.4603 0.3185 1.0
+ I I9 1 0.2248 0.8250 0.0793 1.0
+ I I10 1 0.3239 0.0761 0.4842 1.0
+ I I11 1 0.3841 0.4577 0.0760 1.0
+ I I12 1 0.4598 0.1625 0.1656 1.0
+ I I13 1 0.5498 0.8367 0.8333 1.0
+ I I14 1 0.6186 0.5401 0.9233 1.0
+ I I15 1 0.6837 0.9290 0.5009 1.0
+ I I16 1 0.7705 0.1793 0.9192 1.0
+ I I17 1 0.8417 0.5391 0.6834 1.0
+ I I18 1 0.9267 0.7735 0.3145 1.0
+ I I19 1 0.9691 0.1759 0.3815 1.0
+

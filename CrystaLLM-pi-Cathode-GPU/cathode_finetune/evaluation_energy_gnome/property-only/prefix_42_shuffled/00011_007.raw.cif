@@ -1,0 +1,45 @@
+
+data_Cs2Cr2Si2O8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Cr 1.6600 1.4000 0.9400
+ Si 1.9000 1.1000 0.5400
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 5.1860
+_cell_length_b 5.6929
+_cell_length_c 7.9909
+_cell_angle_alpha 90.0000
+_cell_angle_beta 92.5193
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural CsCrSiO4
+_chemical_formula_sum 'Cs2 Cr2 Si2 O8'
+_cell_volume 238.3873
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.2650 0.2500 0.8982 1.0
+ Cr Cr1 2 0.3028 0.7500 0.5264 1.0
+ Si Si2 2 0.1823 0.2500 0.3551 1.0
+ O O3 4 0.3819 0.0278 0.3562 1.0
+ O O4 2 0.0591 0.2500 0.5570 1.0
+ O O5 2 0.1040 0.7500 0.7588 1.0
+

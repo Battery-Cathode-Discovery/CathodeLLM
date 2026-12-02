@@ -1,0 +1,61 @@
+
+data_Rb4Ir2S12O42
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Ir 2.2000 1.3500 0.7650
+ S 2.5800 1.0000 0.8800
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 9.7548
+_cell_length_b 10.4180
+_cell_length_c 10.5636
+_cell_angle_alpha 70.2816
+_cell_angle_beta 81.5257
+_cell_angle_gamma 65.2121
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Rb2Ir(S2O7)3
+_chemical_formula_sum 'Rb4 Ir2 S12 O42'
+_cell_volume 911.2477
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 2 0.0239 0.6750 0.7456 1
+ Rb Rb1 2 0.4161 0.0403 0.7613 1
+ Ir Ir2 2 0.2174 0.2265 0.9995 1
+ S S3 2 0.1203 0.0086 0.1768 1
+ S S4 2 0.1493 0.7063 0.3577 1
+ S S5 2 0.1612 0.4108 0.8679 1
+ S S6 2 0.3742 0.4005 0.1625 1
+ S S7 2 0.3774 0.6239 0.6288 1
+ S S8 2 0.4997 0.1974 0.4930 1
+ O O9 2 0.0038 0.0989 0.8206 1
+ O O10 2 0.0208 0.8783 0.5719 1
+ O O11 2 0.0599 0.6287 0.4020 1
+ O O12 2 0.0812 0.7968 0.0960 1
+ O O13 2 0.1165 0.3222 0.7799 1
+ O O14 2 0.1601 0.5462 0.9292 1
+ O O15 2 0.1906 0.6394 0.1773 1
+ O O16 2 0.2036 0.3033 0.4883 1
+ O O17 2 0.2335 0.1079 0.1201 1
+ O O18 2 0.2562 0.9043 0.3721 1
+ O O19 2 0.2698 0.3956 0.2501 1
+ O O20 2 0.2977 0.7361 0.5221 1
+ O O21 2 0.3059 0.1981 0.8797 1
+ O O22 2 0.3225 0

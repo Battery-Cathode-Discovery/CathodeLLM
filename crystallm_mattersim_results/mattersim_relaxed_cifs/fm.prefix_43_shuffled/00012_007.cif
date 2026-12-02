@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.07081316
+_cell_length_b   12.07082319
+_cell_length_c   9.31425721
+_cell_angle_alpha   90.00015921
+_cell_angle_beta   90.00005420
+_cell_angle_gamma   120.00004426
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1175.30905189
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53048405  0.46948421  0.32125250  1.0
+  Cs  Cs1  1  0.06099665  0.53048243  0.82125131  1.0
+  Cs  Cs2  1  0.93899870  0.46948365  0.32125083  1.0
+  Cs  Cs3  1  0.46951518  0.93899711  0.82125144  1.0
+  Cs  Cs4  1  0.53048017  0.06099361  0.32125243  1.0
+  Cs  Cs5  1  0.46948672  0.53048197  0.82125299  1.0
+  Cs  Cs6  1  0.86657450  0.73314821  0.01090190  1.0
+  Cs  Cs7  1  0.13341555  0.86656745  0.51090786  1.0
+  Cs  Cs8  1  0.86657373  0.13341432  0.01090840  1.0
+  Cs  Cs9  1  0.73315211  0.86656973  0.51089676  1.0
+  Cs  Cs10  1  0.13341818  0.26683670  0.51090321  1.0
+  Cs  Cs11  1  0.26684040  0.13341214  0.01089732  1.0
+  Al  Al12  1  0.66666422  0.33332858  0.71636963  1.0
+  Al  Al13  1  0.33333093  0.66666184  0.21636962  1.0
+  Te  Te14  1  0.78900325  0.57800675  0.62026380  1.0
+  Te  Te15  1  0.21099234  0.78900012  0.12026228  1.0
+  Te  Te16  1  0.78899914  0.21098454  0.62027039  1.0
+  Te  Te17  1  0.57801174  0.78899772  0.12027371  1.0
+  Te  Te18  1  0.21099013  0.42197985  0.12028008  1.0
+  Te  Te19  1  0.42198133  0.21098706  0.62028180  1.0
+  Te  Te20  1  0.66666571  0.33332788  0.01083004  1.0
+  Te  Te21  1  0.33332882  0.66666121  0.51083004  1.0
+  Br  Br22  1  -0.00000501  -0.00000354  0.76982084  1.0
+  Br  Br23  1  0.00000146  -0.00000356  0.26982082  1.0

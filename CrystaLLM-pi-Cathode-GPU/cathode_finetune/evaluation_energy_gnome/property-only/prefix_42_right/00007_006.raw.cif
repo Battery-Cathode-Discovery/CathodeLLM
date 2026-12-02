@@ -1,0 +1,45 @@
+
+data_Al40Os20
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Al 1.6100 1.2500 0.6750
+ Os 2.2000 1.3000 0.6730
+
+_symmetry_space_group_name_H-M Cmcm
+_cell_length_a 5.0402
+_cell_length_b 9.0836
+_cell_length_c 17.8519
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 63
+_chemical_formula_structural Al2Os
+_chemical_formula_sum 'Al40 Os20'
+_cell_volume 816.5269
+_cell_formula_units_Z 10
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Al Al0 8 0.0000 0.0599 0.0788 1.0
+ Al Al1 8 0.0000 0.1560 0.6640 1.0
+ Al Al2 8 0.0000 0.3069 0.5280 1.0
+ Al Al3 8 0.0000 0.3765 0.1277 1.0
+ Al Al4 8 0.2441 0.1197 0.2500 1.0
+ Os Os5 8 0.0000 0.1816 0.6022 1.0
+ Os Os6 8 0.2439 0.4161 0.7500 1.0
+ Os Os7 4 0.0000 0.5000 0.0000 1.0
+

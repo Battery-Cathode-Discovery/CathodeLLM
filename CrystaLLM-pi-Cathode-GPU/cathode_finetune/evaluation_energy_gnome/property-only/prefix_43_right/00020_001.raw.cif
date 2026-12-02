@@ -1,0 +1,44 @@
+
+data_Cs4Rb2Nd2Br12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Nd 1.1400 1.8500 1.2765
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 14.5427
+_cell_length_b 8.5056
+_cell_length_c 8.9280
+_cell_angle_alpha 90.0000
+_cell_angle_beta 123.9991
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Cs2RbNdBr6
+_chemical_formula_sum 'Cs4 Rb2 Nd2 Br12'
+_cell_volume 918.3266
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.2458 0.5000 0.2304 1.0
+ Rb Rb1 2 0.0000 0.5000 0.5000 1.0
+ Nd Nd2 2 0.0000 0.0000 0.0000 1.0
+ Br Br3 8 0.0590 0.2394 0.8366 1.0
+ Br Br4 4 0.2202 0.0000 0.3242 1.0
+

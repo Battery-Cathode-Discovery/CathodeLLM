@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Zr6CdIn3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.14315238
+_cell_length_b   6.99069701
+_cell_length_c   11.62747945
+_cell_angle_alpha   90.00000043
+_cell_angle_beta   133.49567144
+_cell_angle_gamma   90.00000347
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr6CdIn3
+_chemical_formula_sum   'Zr12 Cd2 In6'
+_cell_volume   480.16661611
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.10376420  0.37381971  0.94651041  1.0
+  Zr  Zr1  1  0.89623576  0.62618024  0.05348958  1.0
+  Zr  Zr2  1  0.89623575  0.87381975  0.55348957  1.0
+  Zr  Zr3  1  0.10376424  0.12618025  0.44651044  1.0
+  Zr  Zr4  1  0.28560005  0.87048555  0.94697164  1.0
+  Zr  Zr5  1  0.71439991  0.12951453  0.05302838  1.0
+  Zr  Zr6  1  0.71439996  0.37048548  0.55302837  1.0
+  Zr  Zr7  1  0.28560008  0.62951455  0.44697163  1.0
+  Zr  Zr8  1  0.56581942  0.34109723  0.74787992  1.0
+  Zr  Zr9  1  0.43418060  0.65890279  0.25212010  1.0
+  Zr  Zr10  1  0.43418059  0.84109725  0.75212008  1.0
+  Zr  Zr11  1  0.56581943  0.15890274  0.24787993  1.0
+  Cd  Cd12  1  -0.00000000  0.49999998  0.49999999  1.0
+  Cd  Cd13  1  0.00000002  0.00000002  0.00000001  1.0
+  In  In14  1  0.20485182  0.29494913  0.25105786  1.0
+  In  In15  1  0.79514816  0.70505086  0.74894212  1.0
+  In  In16  1  0.79514814  0.79494913  0.24894212  1.0
+  In  In17  1  0.20485184  0.20505085  0.75105786  1.0
+  In  In18  1  0.50000001  0.49999999  -0.00000001  1.0
+  In  In19  1  0.50000001  -0.00000004  0.49999999  1.0

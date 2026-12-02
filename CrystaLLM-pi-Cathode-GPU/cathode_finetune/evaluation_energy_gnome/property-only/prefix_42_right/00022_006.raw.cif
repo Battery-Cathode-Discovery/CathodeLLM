@@ -1,0 +1,45 @@
+
+data_Ca4Dy4Mg4W4O24
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Dy 1.2200 1.7500 1.1310
+ Mg 1.3100 1.5000 0.8600
+ W 2.3600 1.3500 0.7667
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M F-43m
+_cell_length_a 7.8667
+_cell_length_b 7.8667
+_cell_length_c 7.8667
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 216
+_chemical_formula_structural CaDyMgWO6
+_chemical_formula_sum 'Ca4 Dy4 Mg4 W4 O24'
+_cell_volume 486.8035
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 4 0.2500 0.2500 0.2500 1.0
+ Dy Dy1 4 0.2500 0.2500 0.7500 1.0
+ Mg Mg2 4 0.0000 0.0000 0.0000 1.0
+ W W3 4 0.0000 0.0000 0.5000 1.0
+ O O4 24 0.0000 0.0000 0.2531 1.0
+

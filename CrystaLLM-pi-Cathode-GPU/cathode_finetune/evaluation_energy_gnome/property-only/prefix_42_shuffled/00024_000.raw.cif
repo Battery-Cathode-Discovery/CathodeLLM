@@ -1,0 +1,47 @@
+
+data_Ca2Mn4Fe4F22
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Mn 1.5500 1.4000 0.8775
+ Fe 1.8300 1.4000 0.8525
+ F 3.9800 0.5000 0.7050
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 9.6029
+_cell_length_b 6.6795
+_cell_length_c 7.5360
+_cell_angle_alpha 90.0000
+_cell_angle_beta 114.6717
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural CaMn2Fe2F11
+_chemical_formula_sum 'Ca2 Mn4 Fe4 F22'
+_cell_volume 439.3558
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 2 0.0000 0.0000 0.0000 1.0
+ Mn Mn1 4 0.1929 0.0000 0.6963 1.0
+ Fe Fe2 4 0.0000 0.2503 0.5000 1.0
+ F F3 8 0.1590 0.2095 0.8270 1.0
+ F F4 4 0.0719 0.5000 0.3730 1.0
+ F F5 4 0.0801 0.0000 0.3785 1.0
+ F F6 4 0.2287 0.5000 0.6721 1.0
+ F F7 2 0.0000 0.5000 0.0000 1.0
+

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_CsKRb2(CoS3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.30197521
+_cell_length_b   8.49702532
+_cell_length_c   9.95256373
+_cell_angle_alpha   80.35169309
+_cell_angle_beta   105.17500367
+_cell_angle_gamma   70.78373236
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsKRb2(CoS3)2
+_chemical_formula_sum   'Cs2 K2 Rb4 Co4 S12'
+_cell_volume   910.62928340
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.00000005  0.00000004  0.00000007  1.0
+  Cs  Cs1  1  0.49999999  0.50000002  0.00000000  1.0
+  K  K2  1  0.00000003  -0.00000004  0.49999996  1.0
+  K  K3  1  0.49999997  0.49999998  0.50000008  1.0
+  Rb  Rb4  1  0.05671910  0.45178781  0.31396815  1.0
+  Rb  Rb5  1  0.55671911  -0.04821221  0.31396816  1.0
+  Rb  Rb6  1  0.94328088  0.54821221  0.68603184  1.0
+  Rb  Rb7  1  0.44328086  0.04821222  0.68603183  1.0
+  Co  Co8  1  0.22379665  -0.04994615  0.82255005  1.0
+  Co  Co9  1  0.72379668  0.45005381  0.82255006  1.0
+  Co  Co10  1  0.77620333  0.04994616  0.17744992  1.0
+  Co  Co11  1  0.27620336  0.54994612  0.17744997  1.0
+  S  S12  1  0.17997691  0.73118331  0.79278474  1.0
+  S  S13  1  0.64566841  0.68800856  0.66059277  1.0
+  S  S14  1  0.82002307  0.26881667  0.20721527  1.0
+  S  S15  1  0.85433155  0.81199146  0.33940721  1.0
+  S  S16  1  0.14566838  0.18800858  0.66059272  1.0
+  S  S17  1  0.32002314  0.76881665  0.20721529  1.0
+  S  S18  1  0.35433159  0.31199140  0.33940728  1.0
+  S  S19  1  0.67997704  0.23118327  0.79278470  1.0
+  S  S20  1  0.15366447  0.58429590  0.96966855  1.0
+  S  S21  1  0.65366447  0.08429590  0.96966850  1.0
+  S  S22  1  0.84633546  0.41570416  0.03033145  1.0
+  S  S23  1  0.34633551  -0.08429583  0.03033143  1.0

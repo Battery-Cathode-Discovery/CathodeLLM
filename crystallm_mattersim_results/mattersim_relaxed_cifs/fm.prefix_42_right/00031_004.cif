@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Cs2HfZn3Sb4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.37012310
+_cell_length_b   15.82532158
+_cell_length_c   6.37266406
+_cell_angle_alpha   90.00000739
+_cell_angle_beta   89.99999945
+_cell_angle_gamma   90.00000129
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2HfZn3Sb4
+_chemical_formula_sum   'Cs4 Hf2 Zn6 Sb8'
+_cell_volume   642.42346268
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.74999999  0.24999999  0.25419846  1.0
+  Cs  Cs1  1  0.74999999  0.75000001  0.74580137  1.0
+  Cs  Cs2  1  0.25000000  0.75000002  0.25419850  1.0
+  Cs  Cs3  1  0.25000000  0.25000001  0.74580146  1.0
+  Hf  Hf4  1  0.00000000  -0.00000000  0.00000000  1.0
+  Hf  Hf5  1  0.50000001  0.50000000  -0.00000000  1.0
+  Zn  Zn6  1  0.00000000  -0.00000000  0.50000001  1.0
+  Zn  Zn7  1  0.49999999  0.50000000  0.50000000  1.0
+  Zn  Zn8  1  0.00000001  0.50000000  0.00000001  1.0
+  Zn  Zn9  1  0.50000000  -0.00000000  -0.00000000  1.0
+  Zn  Zn10  1  0.00000000  0.50000000  0.50000000  1.0
+  Zn  Zn11  1  0.50000000  -0.00000000  0.50000001  1.0
+  Sb  Sb12  1  0.75396479  0.39796870  0.74783320  1.0
+  Sb  Sb13  1  0.74603522  0.89796872  0.25216687  1.0
+  Sb  Sb14  1  0.75396478  0.60203127  0.25216688  1.0
+  Sb  Sb15  1  0.24603522  0.60203129  0.74783316  1.0
+  Sb  Sb16  1  0.24603521  0.39796871  0.25216682  1.0
+  Sb  Sb17  1  0.25396479  0.10203129  0.25216685  1.0
+  Sb  Sb18  1  0.74603521  0.10203130  0.74783319  1.0
+  Sb  Sb19  1  0.25396479  0.89796870  0.74783321  1.0

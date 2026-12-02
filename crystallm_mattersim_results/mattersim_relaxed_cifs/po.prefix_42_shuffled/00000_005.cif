@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs2RbScBi2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.11482740
+_cell_length_b   17.27110305
+_cell_length_c   7.52468655
+_cell_angle_alpha   90.00000099
+_cell_angle_beta   90.00000374
+_cell_angle_gamma   90.00000290
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2RbScBi2
+_chemical_formula_sum   'Cs8 Rb4 Sc4 Bi8'
+_cell_volume   1184.55965736
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.70256521  0.18540467  0.50000000  1.0
+  Cs  Cs1  1  0.29743479  0.81459533  0.50000000  1.0
+  Cs  Cs2  1  0.29743479  0.18540467  -0.00000000  1.0
+  Cs  Cs3  1  0.79743480  0.31459533  -0.00000001  1.0
+  Cs  Cs4  1  0.79743480  0.68540467  0.50000000  1.0
+  Cs  Cs5  1  0.20256520  0.68540466  0.00000000  1.0
+  Cs  Cs6  1  0.20256521  0.31459534  0.50000000  1.0
+  Cs  Cs7  1  0.70256521  0.81459533  -0.00000001  1.0
+  Rb  Rb8  1  0.50000000  0.50000000  0.75000001  1.0
+  Rb  Rb9  1  0.50000000  0.50000000  0.24999999  1.0
+  Rb  Rb10  1  0.00000000  -0.00000001  0.25000001  1.0
+  Rb  Rb11  1  -0.00000001  -0.00000001  0.75000000  1.0
+  Sc  Sc12  1  0.50000001  -0.00000002  0.74999999  1.0
+  Sc  Sc13  1  0.49999999  -0.00000001  0.24999998  1.0
+  Sc  Sc14  1  -0.00000002  0.50000000  0.24999997  1.0
+  Sc  Sc15  1  -0.00000001  0.50000000  0.75000001  1.0
+  Bi  Bi16  1  0.68623132  0.08816386  0.00000002  1.0
+  Bi  Bi17  1  0.31376868  0.91183616  0.00000001  1.0
+  Bi  Bi18  1  0.31376868  0.08816385  0.50000000  1.0
+  Bi  Bi19  1  0.81376867  0.41183616  0.50000000  1.0
+  Bi  Bi20  1  0.81376869  0.58816384  0.00000001  1.0
+  Bi  Bi21  1  0.18623135  0.58816385  0.50000000  1.0
+  Bi  Bi22  1  0.18623131  0.41183617  0.00000000  1.0
+  Bi  Bi23  1  0.68623132  0.91183616  0.50000001  1.0

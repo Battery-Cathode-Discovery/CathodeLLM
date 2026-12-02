@@ -1,0 +1,51 @@
+
+data_Sc4Al6Ru1Pt1
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Sc 1.3600 1.6000 0.8850
+ Al 1.6100 1.2500 0.6750
+ Ru 2.2000 1.3000 0.6610
+ Pt 2.2800 1.3500 0.8050
+
+_symmetry_space_group_name_H-M Pm
+_cell_length_a 6.7475
+_cell_length_b 4.1750
+_cell_length_c 7.8065
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.1064
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 6
+_chemical_formula_structural Sc4Al6RuPt
+_chemical_formula_sum 'Sc4 Al6 Ru1 Pt1'
+_cell_volume 220.0870
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Sc Sc0 1 0.0302 0.5000 0.3143 1.0
+ Sc Sc1 1 0.4683 0.0000 0.8145 1.0
+ Sc Sc2 1 0.5301 0.5000 0.1832 1.0
+ Sc Sc3 1 0.9703 0.0000 0.6852 1.0
+ Al Al4 1 0.1348 0.5000 0.9401 1.0
+ Al Al5 1 0.3590 0.0000 0.4351 1.0
+ Al Al6 1 0.6385 0.5000 0.5619 1.0
+ Al Al7 1 0.6415 0.0000 0.4389 1.0
+ Al Al8 1 0.8602 0.0000 0.0615 1.0
+ Al Al9 1 0.8644 0.0000 0.4349 1.0
+ Ru Ru10 1 0.2358 0.0000 0.1197 1.0
+ Pt Pt11 1 0.7657 0.5000 0.8800 1.0
+

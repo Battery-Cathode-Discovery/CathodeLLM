@@ -1,0 +1,55 @@
+
+data_Cs24Rb10Na2Si4As16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Na 0.9300 1.8000 1.1600
+ Si 1.9000 1.1000 0.5400
+ As 2.1800 1.1500 0.6600
+
+_symmetry_space_group_name_H-M Amm2
+_cell_length_a 11.3521
+_cell_length_b 10.8071
+_cell_length_c 18.3821
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 38
+_chemical_formula_structural Cs12Rb5Na(SiAs4)2
+_chemical_formula_sum 'Cs24 Rb10 Na2 Si4 As16'
+_cell_volume 2259.7018
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 8 0.2066 0.1876 0.6033 1.0
+ Cs Cs1 8 0.2938 0.1858 0.3964 1.0
+ Cs Cs2 4 0.2057 0.0000 0.2061 1.0
+ Cs Cs3 4 0.2979 0.0000 0.7935 1.0
+ Rb Rb4 4 0.0000 0.1782 0.9295 1.0
+ Rb Rb5 4 0.5000 0.1793 0.0635 1.0
+ Rb Rb6 2 0.5000 0.0000 0.2254 1.0
+ Na Na7 2 0.0000 0.0000 0.7725 1.0
+ Si Si8 2 0.0000 0.0000 0.4640 1.0
+ Si Si9 2 0.5000 0.0000 0.5361 1.0
+ As As10 4 0.0000 0.1651 0.3028 1.0
+ As As11 4 0.2474 0.0000 0.0023 1.0
+ As As12 4 0.5000 0.1650 0.6966 1.0
+ As As13 2 0.0000 0.0000 0.4156 1.0
+ As As14 2 0.5000 0.0000 0.4387 1.0
+

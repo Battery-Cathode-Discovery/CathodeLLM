@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_K6AlGaBr12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.22852304
+_cell_length_b   7.65286853
+_cell_length_c   9.21392812
+_cell_angle_alpha   89.99999257
+_cell_angle_beta   89.91640308
+_cell_angle_gamma   89.99998325
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K6AlGaBr12
+_chemical_formula_sum   'K6 Al1 Ga1 Br12'
+_cell_volume   650.72997368
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.23766668  -0.00000000  0.41491274  1.0
+  K  K1  1  0.76233333  -0.00000000  0.58508727  1.0
+  K  K2  1  0.41694428  0.50000001  0.76629813  1.0
+  K  K3  1  0.58305570  0.50000001  0.23370186  1.0
+  K  K4  1  0.00000002  0.00000002  -0.00000001  1.0
+  K  K5  1  0.00000002  0.49999999  0.00000001  1.0
+  Al  Al6  1  0.49999999  -0.00000000  -0.00000001  1.0
+  Ga  Ga7  1  0.00000001  0.49999999  0.50000000  1.0
+  Br  Br8  1  0.04985008  0.74062140  0.69457588  1.0
+  Br  Br9  1  0.95014991  0.25937858  0.30542411  1.0
+  Br  Br10  1  0.95014993  0.74062144  0.30542412  1.0
+  Br  Br11  1  0.04985009  0.25937857  0.69457590  1.0
+  Br  Br12  1  0.31109732  0.76446991  0.05068750  1.0
+  Br  Br13  1  0.68890267  0.23553007  0.94931250  1.0
+  Br  Br14  1  0.68890270  0.76446990  0.94931251  1.0
+  Br  Br15  1  0.31109729  0.23553011  0.05068748  1.0
+  Br  Br16  1  0.27046155  0.49999998  0.43532876  1.0
+  Br  Br17  1  0.72953843  0.50000000  0.56467125  1.0
+  Br  Br18  1  0.43462248  0.00000001  0.73454875  1.0
+  Br  Br19  1  0.56537753  -0.00000001  0.26545125  1.0

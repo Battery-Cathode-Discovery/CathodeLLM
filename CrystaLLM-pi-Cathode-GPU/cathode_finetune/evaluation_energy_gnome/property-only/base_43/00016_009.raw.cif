@@ -1,0 +1,42 @@
+
+data_Ac12Nd4Tm8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ac 1.1000 1.9500 1.2600
+ Nd 1.1400 1.8500 1.2765
+ Tm 1.2500 1.7500 1.0950
+
+_symmetry_space_group_name_H-M C2/c
+_cell_length_a 12.7980
+_cell_length_b 7.4841
+_cell_length_c 11.9432
+_cell_angle_alpha 90.0000
+_cell_angle_beta 120.2722
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 15
+_chemical_formula_structural Ac3NdTm2
+_chemical_formula_sum 'Ac12 Nd4 Tm8'
+_cell_volume 990.4186
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ac Ac0 8 0.1694 0.5067 0.5842 1
+ Ac Ac1 4 0.0000 0.2458 0.2500 1
+ Nd Nd2 4 0.0000 0.2577 0.7500 1
+ Tm Tm3 8 0.1570 0.0031 0.5777 1
+

@@ -1,0 +1,26 @@
+{
+  "api_version": "0.88.3",
+  "database_version_from_builder": "2026.09.28",
+  "insertion_electrode_total": 6847,
+  "counts_by_working_ion": {
+    "Li": 2774,
+    "Na": 416,
+    "K": 164,
+    "Mg": 1968,
+    "Ca": 625,
+    "Zn": 434,
+    "Al": 143,
+    "Rb": 83,
+    "Cs": 81,
+    "Y": 159
+  },
+  "sample_records_returned": 80,
+  "unique_sample_reaction_endpoints": 54,
+  "complete_finite_three_property_samples": 54,
+  "missing_thermo_type_in_unique_sample": 54,
+  "discharged_structures_parsed_and_formula_matched": 10,
+  "discharged_structures_checked": 10,
+  "reference_comparison_endpoint_ids": 10,
+  "discharge_hull_matches_GGA_GGA_U": 10,
+  "scope": "Small nonrandom sample; total counts are all insertion electrodes, not verified cathodes or final training examples."
+}

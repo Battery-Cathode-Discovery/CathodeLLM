@@ -1,0 +1,45 @@
+
+data_Na3Li6Pu3I18
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Na 0.9300 1.8000 1.1600
+ Li 0.9800 1.4500 0.9000
+ Pu 1.2800 1.7500 0.9675
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M R3
+_cell_length_a 7.7414
+_cell_length_b 7.7414
+_cell_length_c 21.3911
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 146
+_chemical_formula_structural NaLi2PuI6
+_chemical_formula_sum 'Na3 Li6 Pu3 I18'
+_cell_volume 1100.4840
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Na Na0 3 0.0000 0.0000 0.1844 1
+ Li Li1 3 0.0000 0.0000 0.4910 1
+ Li Li2 3 0.0000 0.0000 0.9931 1
+ Pu Pu3 3 0.0000 0.0000 0.6768 1
+ I I4 9 0.0039 0.3599 0.7474 1
+ I I5 9 0.0070 0.6370 0.2499 1
+

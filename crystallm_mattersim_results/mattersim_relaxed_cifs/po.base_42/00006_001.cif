@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_MnH
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.55586280
+_cell_length_b   9.29677443
+_cell_length_c   7.72988156
+_cell_angle_alpha   90.00000810
+_cell_angle_beta   89.99999622
+_cell_angle_gamma   89.99999703
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnH
+_chemical_formula_sum   'Mn12 H12'
+_cell_volume   183.67187983
+_cell_formula_units_Z   12
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.49999998  0.37352119  0.48609294  1.0
+  Mn  Mn1  1  0.50000001  0.62647880  0.98609294  1.0
+  Mn  Mn2  1  0.00000000  0.12647880  0.98609295  1.0
+  Mn  Mn3  1  0.00000002  0.87352119  0.48609293  1.0
+  Mn  Mn4  1  0.00000000  0.87352119  0.01390705  1.0
+  Mn  Mn5  1  -0.00000001  0.12647881  0.51390706  1.0
+  Mn  Mn6  1  0.50000001  0.62647881  0.51390706  1.0
+  Mn  Mn7  1  0.50000001  0.37352120  0.01390705  1.0
+  Mn  Mn8  1  0.50000000  0.02344130  0.25000000  1.0
+  Mn  Mn9  1  0.50000000  0.97655869  0.75000001  1.0
+  Mn  Mn10  1  0.00000000  0.47655869  0.75000001  1.0
+  Mn  Mn11  1  0.00000000  0.52344130  0.25000000  1.0
+  H  H12  1  0.49999999  0.19209400  0.37607125  1.0
+  H  H13  1  0.49999998  0.80790601  0.87607125  1.0
+  H  H14  1  -0.00000001  0.30790601  0.87607125  1.0
+  H  H15  1  0.00000000  0.69209399  0.37607125  1.0
+  H  H16  1  0.00000001  0.69209400  0.12392875  1.0
+  H  H17  1  -0.00000001  0.30790601  0.62392874  1.0
+  H  H18  1  0.50000001  0.80790600  0.62392875  1.0
+  H  H19  1  0.50000001  0.19209399  0.12392875  1.0
+  H  H20  1  0.49999999  0.39038439  0.25000001  1.0
+  H  H21  1  0.50000000  0.60961561  0.75000000  1.0
+  H  H22  1  -0.00000000  0.10961562  0.74999999  1.0
+  H  H23  1  0.00000000  0.89038439  0.25000000  1.0

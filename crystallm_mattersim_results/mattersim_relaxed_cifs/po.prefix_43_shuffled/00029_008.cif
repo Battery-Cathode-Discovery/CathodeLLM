@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Tb2YHo5AlBi4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.56640596
+_cell_length_b   15.56822921
+_cell_length_c   8.96556911
+_cell_angle_alpha   90.00000817
+_cell_angle_beta   90.00000048
+_cell_angle_gamma   89.99999532
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb2YHo5AlBi4
+_chemical_formula_sum   'Tb4 Y2 Ho10 Al2 Bi8'
+_cell_volume   916.52603994
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.00000005  0.87736229  0.82036256  1.0
+  Tb  Tb1  1  -0.00000008  0.62263770  0.32036253  1.0
+  Tb  Tb2  1  0.00000013  0.12263770  0.82036254  1.0
+  Tb  Tb3  1  -0.00000010  0.37736229  0.32036256  1.0
+  Y  Y4  1  0.50000000  0.00000001  0.62461171  1.0
+  Y  Y5  1  0.49999998  0.50000000  1.12461170  1.0
+  Ho  Ho6  1  0.24732922  0.82752619  0.46458215  1.0
+  Ho  Ho7  1  0.24732923  0.67247387  0.96458235  1.0
+  Ho  Ho8  1  0.75267076  0.82752612  0.46458234  1.0
+  Ho  Ho9  1  0.75267077  0.17247389  0.46458242  1.0
+  Ho  Ho10  1  0.24732923  0.17247378  0.46458209  1.0
+  Ho  Ho11  1  0.75267077  0.32752622  0.96458211  1.0
+  Ho  Ho12  1  0.75267075  0.67247381  0.96458215  1.0
+  Ho  Ho13  1  0.24732925  0.32752610  0.96458241  1.0
+  Ho  Ho14  1  0.00000004  0.00000001  0.24388602  1.0
+  Ho  Ho15  1  0.00000000  0.50000000  0.74388601  1.0
+  Al  Al16  1  0.00000001  0.00000002  0.56198377  1.0
+  Al  Al17  1  0.00000001  0.50000001  0.06198378  1.0
+  Bi  Bi18  1  -0.00000025  0.80943814  0.15584514  1.0
+  Bi  Bi19  1  0.00000022  0.69056186  0.65584513  1.0
+  Bi  Bi20  1  -0.00000040  0.19056186  0.15584514  1.0
+  Bi  Bi21  1  0.00000041  0.30943814  0.65584514  1.0
+  Bi  Bi22  1  0.49999999  0.82518094  0.79613707  1.0
+  Bi  Bi23  1  0.49999999  0.67481906  0.29613706  1.0
+  Bi  Bi24  1  0.50000001  0.17481905  0.79613706  1.0
+  Bi  Bi25  1  0.50000000  0.32518095  0.29613706  1.0

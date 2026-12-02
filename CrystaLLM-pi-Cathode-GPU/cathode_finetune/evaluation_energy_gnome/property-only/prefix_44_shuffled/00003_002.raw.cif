@@ -1,0 +1,48 @@
+
+data_Cs6Rb18Al4Au12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Al 1.6100 1.2500 0.6750
+ Au 2.5400 1.3500 1.0700
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 15.0462
+_cell_length_b 11.2924
+_cell_length_c 12.5313
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.6479
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Cs3Rb9(AlAu3)2
+_chemical_formula_sum 'Cs6 Rb18 Al4 Au12'
+_cell_volume 2128.5282
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0000 0.3116 0.0000 1.0
+ Cs Cs1 2 0.0000 0.0000 0.5000 1.0
+ Rb Rb2 8 0.2499 0.2065 0.7518 1.0
+ Rb Rb3 4 0.0000 0.3112 0.5000 1.0
+ Rb Rb4 4 0.1866 0.0000 0.0519 1.0
+ Rb Rb5 2 0.0000 0.0000 0.0000 1.0
+ Al Al6 4 0.1618 0.5000 0.7483 1.0
+ Au Au7 8 0.0661 0.1802 0.2517 1.0
+ Au Au8 4 0.2500 0.0000 0.4353 1.0
+

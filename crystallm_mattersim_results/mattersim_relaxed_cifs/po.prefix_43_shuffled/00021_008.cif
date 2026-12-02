@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_CaCr2CoO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.58220506
+_cell_length_b   5.63550006
+_cell_length_c   6.98429008
+_cell_angle_alpha   89.99999960
+_cell_angle_beta   91.38173209
+_cell_angle_gamma   89.99999271
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaCr2CoO8
+_chemical_formula_sum   'Ca2 Cr4 Co2 O16'
+_cell_volume   337.69708763
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  -0.00000001  -0.00000000  -0.00000000  1.0
+  Ca  Ca1  1  0.49999999  0.50000001  0.00000000  1.0
+  Cr  Cr2  1  0.13866936  0.50000000  0.26993596  1.0
+  Cr  Cr3  1  0.63866937  0.00000001  0.26993597  1.0
+  Cr  Cr4  1  0.86133064  0.49999999  0.73006402  1.0
+  Cr  Cr5  1  0.36133063  0.00000001  0.73006404  1.0
+  Co  Co6  1  0.00000000  0.00000000  0.50000000  1.0
+  Co  Co7  1  0.50000000  0.50000000  0.49999999  1.0
+  O  O8  1  0.02799997  0.74877964  0.27833677  1.0
+  O  O9  1  0.52799995  0.75122033  0.27833677  1.0
+  O  O10  1  0.97200003  0.25122036  0.72166323  1.0
+  O  O11  1  0.97200004  0.74877965  0.72166323  1.0
+  O  O12  1  0.02799997  0.25122036  0.27833677  1.0
+  O  O13  1  0.47200004  0.75122034  0.72166323  1.0
+  O  O14  1  0.47200003  0.24877965  0.72166323  1.0
+  O  O15  1  0.52799995  0.24877966  0.27833678  1.0
+  O  O16  1  0.22982264  0.49999999  0.06572607  1.0
+  O  O17  1  0.72982263  -0.00000001  0.06572606  1.0
+  O  O18  1  0.77017737  0.50000000  0.93427394  1.0
+  O  O19  1  0.27017737  -0.00000000  0.93427393  1.0
+  O  O20  1  0.23244954  -0.00000000  0.55217721  1.0
+  O  O21  1  0.73244954  0.50000000  0.55217721  1.0
+  O  O22  1  0.76755046  0.00000001  0.44782279  1.0
+  O  O23  1  0.26755046  0.50000001  0.44782279  1.0

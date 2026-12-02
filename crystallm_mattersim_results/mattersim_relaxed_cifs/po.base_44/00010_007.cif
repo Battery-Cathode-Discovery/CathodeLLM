@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CsTlBr
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.00780977
+_cell_length_b   5.01113127
+_cell_length_c   11.62010787
+_cell_angle_alpha   90.00000923
+_cell_angle_beta   89.22788803
+_cell_angle_gamma   89.99999432
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsTlBr
+_chemical_formula_sum   'Cs2 Tl2 Br2'
+_cell_volume   291.57771404
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.25476844  0.24999992  0.85182321  1.0
+  Cs  Cs1  1  0.74523156  0.75000007  0.14817681  1.0
+  Tl  Tl2  1  0.25068853  0.25000000  0.46642550  1.0
+  Tl  Tl3  1  0.74931146  0.75000001  0.53357450  1.0
+  Br  Br4  1  0.24478165  0.25000000  0.16287694  1.0
+  Br  Br5  1  0.75521835  0.75000000  0.83712305  1.0

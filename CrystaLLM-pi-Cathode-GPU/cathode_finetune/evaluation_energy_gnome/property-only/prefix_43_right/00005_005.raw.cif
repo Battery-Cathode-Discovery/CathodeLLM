@@ -1,0 +1,49 @@
+
+data_Y48Al12Ni3Ru9
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Al 1.6100 1.2500 0.6750
+ Ni 1.9100 1.3500 0.7400
+ Ru 2.2000 1.3000 0.6610
+
+_symmetry_space_group_name_H-M R3m
+_cell_length_a 9.5295
+_cell_length_b 9.5295
+_cell_length_c 23.5992
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 160
+_chemical_formula_structural Y16Al4NiRu3
+_chemical_formula_sum 'Y48 Al12 Ni3 Ru9'
+_cell_volume 1857.9136
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 9 0.0580 0.5290 0.8834 1.0
+ Y Y1 9 0.0682 0.5341 0.7307 1.0
+ Y Y2 9 0.0754 0.5377 0.4806 1.0
+ Y Y3 9 0.2053 0.4105 0.6028 1.0
+ Y Y4 9 0.2085 0.4170 0.3543 1.0
+ Y Y5 3 0.0000 0.0000 0.3513 1.0
+ Al Al6 9 0.1030 0.2059 0.4732 1.0
+ Al Al7 3 0.0000 0.0000 0.5780 1.0
+ Ni Ni8 3 0.0000 0.0000 0.1442 1.0
+ Ru Ru9 9 0.1899 0.3798 0.9504 1.0
+

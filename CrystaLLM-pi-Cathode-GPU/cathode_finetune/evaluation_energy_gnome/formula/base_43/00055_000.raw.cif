@@ -1,0 +1,59 @@
+
+data_La1Y6Mn1I12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ La 1.1000 1.9500 1.1720
+ Y 1.2200 1.8000 1.0400
+ Mn 1.5500 1.4000 0.6483
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 9.6216
+_cell_length_b 9.6386
+_cell_length_c 9.6328
+_cell_angle_alpha 119.9866
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0001
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural LaY6MnI12
+_chemical_formula_sum 'La1 Y6 Mn1 I12'
+_cell_volume 769.9984
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ La La0 1 0.4999 0.4937 0.5001 1
+ Y Y1 1 0.0018 0.0039 0.9998 1
+ Y Y2 1 0.2100 0.6623 0.4312 1
+ Y Y3 1 0.2129 0.3362 0.0679 1
+ Y Y4 1 0.2131 0.6643 0.9325 1
+ Y Y5 1 0.7116 0.3337 0.5691 1
+ Y Y6 1 0.7901 0.3325 0.0694 1
+ Mn Mn7 1 0.0008 0.0003 0.0000 1
+ I I8 1 0.0004 0.9989 0.4980 1
+ I I9 1 0.0007 0.3328 0.4013 1
+ I I10 1 0.2075 0.3334 0.7490 1
+ I I11 1 0.2076 0.6679 0.2442 1
+ I I12 1 0.4991 0.1659 0.5990 1
+ I I13 1 0.4991 0.8326 0.8856 1
+ I I14 1 0.5001 0.1686 0.1153 1
+ I I15 1 0.5001 0.8340 0.3869 1
+ I I16 1 0.7884 0.6628 0.2501 1
+ I I17 1 0.7899 0.6659 0.7509 1
+ I I18 1 0.9988 0.0012 0.9988 1
+ I I19 1 0.9997 0.6660 0.6150 1
+

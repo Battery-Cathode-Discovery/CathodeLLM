@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_La2Pr4In3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.78361004
+_cell_length_b   8.77739622
+_cell_length_c   8.20746825
+_cell_angle_alpha   90.00000619
+_cell_angle_beta   104.95356189
+_cell_angle_gamma   89.99999796
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2Pr4In3
+_chemical_formula_sum   'La4 Pr8 In6'
+_cell_volume   611.34435029
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.16428328  0.30131262  0.54407842  1.0
+  La  La1  1  0.83571673  0.69868739  0.45592159  1.0
+  La  La2  1  0.83571673  0.80131259  0.95592157  1.0
+  La  La3  1  0.16428327  0.19868739  0.04407844  1.0
+  Pr  Pr4  1  0.13529953  0.91628170  0.36600869  1.0
+  Pr  Pr5  1  0.86470044  0.08371830  0.63399130  1.0
+  Pr  Pr6  1  0.86470047  0.41628173  0.13399133  1.0
+  Pr  Pr7  1  0.13529954  0.58371828  0.86600867  1.0
+  Pr  Pr8  1  0.45570927  0.83493633  0.14046173  1.0
+  Pr  Pr9  1  0.54429072  0.16506367  0.85953826  1.0
+  Pr  Pr10  1  0.54429071  0.33493634  0.35953825  1.0
+  Pr  Pr11  1  0.45570928  0.66506368  0.64046172  1.0
+  In  In12  1  0.20826620  0.93115369  0.77794928  1.0
+  In  In13  1  0.79173380  0.06884628  0.22205073  1.0
+  In  In14  1  0.79173381  0.43115376  0.72205073  1.0
+  In  In15  1  0.20826619  0.56884624  0.27794928  1.0
+  In  In16  1  0.50000003  0.50000001  0.00000001  1.0
+  In  In17  1  0.50000000  -0.00000001  0.50000000  1.0

@@ -1,0 +1,48 @@
+
+data_Y6Sc3Be3Rh18O42
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Sc 1.3600 1.6000 0.8850
+ Be 1.5700 1.0500 0.5900
+ Rh 2.2800 1.3500 0.7450
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M R-3m
+_cell_length_a 7.1867
+_cell_length_b 7.1867
+_cell_length_c 17.1506
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 166
+_chemical_formula_structural Y2ScBe(Rh3O7)2
+_chemical_formula_sum 'Y6 Sc3 Be3 Rh18 O42'
+_cell_volume 764.1899
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 6 0.0000 0.0000 0.2377 1.0
+ Sc Sc1 3 0.0000 0.0000 0.5000 1.0
+ Be Be2 3 0.0000 0.0000 0.0000 1.0
+ Rh Rh3 9 0.0000 0.5000 0.0000 1.0
+ Rh Rh4 9 0.0000 0.5000 0.5000 1.0
+ O O5 18 0.0726 0.5363 0.8639 1.0
+ O O6 18 0.0750 0.5375 0.6081 1.0
+ O O7 6 0.0000 0.0000 0.3713 1.0
+

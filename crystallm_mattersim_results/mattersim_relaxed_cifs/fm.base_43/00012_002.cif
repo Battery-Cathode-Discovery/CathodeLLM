@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   13.89915913
+_cell_length_b   13.00099574
+_cell_length_c   7.77882269
+_cell_angle_alpha   90.00000578
+_cell_angle_beta   100.52817636
+_cell_angle_gamma   89.99999856
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1381.99190943
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.42182674  0.12715773  0.21447124  1.0
+  Cs  Cs1  1  0.92182675  0.62715773  0.21447127  1.0
+  Cs  Cs2  1  0.57817324  0.12715773  0.78552870  1.0
+  Cs  Cs3  1  0.07817325  0.62715772  0.78552872  1.0
+  Cs  Cs4  1  0.36917908  0.67679645  0.59011313  1.0
+  Cs  Cs5  1  0.86917908  0.17679645  0.59011314  1.0
+  Cs  Cs6  1  0.63082093  0.67679645  0.40988688  1.0
+  Cs  Cs7  1  0.13082094  0.17679645  0.40988689  1.0
+  Cs  Cs8  1  0.32213173  0.40710216  0.94740905  1.0
+  Cs  Cs9  1  0.82213173  0.90710215  0.94740905  1.0
+  Cs  Cs10  1  0.67786827  0.40710215  0.05259095  1.0
+  Cs  Cs11  1  0.17786826  0.90710215  0.05259095  1.0
+  Al  Al12  1  0.50000000  0.82014108  0.00000000  1.0
+  Al  Al13  1  0.00000000  0.32014107  0.00000001  1.0
+  Te  Te14  1  0.38152942  0.94308204  0.78473078  1.0
+  Te  Te15  1  0.88152943  0.44308204  0.78473079  1.0
+  Te  Te16  1  0.61847057  0.94308204  0.21526922  1.0
+  Te  Te17  1  0.11847058  0.44308205  0.21526924  1.0
+  Te  Te18  1  0.36783623  0.69099179  0.11218014  1.0
+  Te  Te19  1  0.86783624  0.19099178  0.11218014  1.0
+  Te  Te20  1  0.63216377  0.69099179  0.88781989  1.0
+  Te  Te21  1  0.13216377  0.19099179  0.88781987  1.0
+  Br  Br22  1  0.50000000  0.35809860  0.49999999  1.0
+  Br  Br23  1  -0.00000001  0.85809860  0.49999998  1.0

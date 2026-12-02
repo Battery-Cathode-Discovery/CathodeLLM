@@ -1,0 +1,41 @@
+
+data_Zr4Ni4Mo8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Zr 1.3300 1.5500 0.8600
+ Ni 1.9100 1.3500 0.7400
+ Mo 2.1600 1.4500 0.7750
+
+_symmetry_space_group_name_H-M I-42d
+_cell_length_a 7.4476
+_cell_length_b 7.4476
+_cell_length_c 5.0163
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 122
+_chemical_formula_structural ZrNiMo2
+_chemical_formula_sum 'Zr4 Ni4 Mo8'
+_cell_volume 277.6860
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Zr Zr0 4 0.0000 0.0000 0.0000 1
+ Ni Ni1 4 0.0000 0.0000 0.5000 1
+ Mo Mo2 8 0.2077 0.7500 0.6250 1
+

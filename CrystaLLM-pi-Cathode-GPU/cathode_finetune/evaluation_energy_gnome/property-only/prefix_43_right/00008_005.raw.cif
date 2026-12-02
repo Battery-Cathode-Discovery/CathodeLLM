@@ -1,0 +1,55 @@
+
+data_Y48Al12Ru3O108
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Al 1.6100 1.2500 0.6750
+ Ru 2.2000 1.3000 0.6610
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M R3m
+_cell_length_a 13.2210
+_cell_length_b 13.2210
+_cell_length_c 12.6531
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 160
+_chemical_formula_structural Y16Al4RuO36
+_chemical_formula_sum 'Y48 Al12 Ru3 O108'
+_cell_volume 1911.9860
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 18 0.0002 0.2507 0.4999 1.0
+ Y Y1 9 0.0285 0.5143 0.4998 1.0
+ Y Y2 9 0.1006 0.8994 0.2004 1.0
+ Y Y3 9 0.1985 0.3970 0.9013 1.0
+ Y Y4 3 0.0000 0.0000 0.3575 1.0
+ Al Al5 9 0.1674 0.0837 0.6673 1.0
+ Al Al6 3 0.0000 0.0000 0.0003 1.0
+ Ru Ru7 3 0.0000 0.0000 0.6412 1.0
+ O O8 18 0.0006 0.2511 0.7499 1.0
+ O O9 18 0.0012 0.2491 0.2499 1.0
+ O O10 18 0.0809 0.4160 0.3538 1.0
+ O O11 9 0.0795 0.1590 0.5818 1.0
+ O O12 9 0.0867 0.1735 0.9180 1.0
+ O O13 9 0.1779 0.0889 0.4174 1.0
+ O O14 9 0.1808 0.0904 0.0811 1.0
+ O O15 9 0.1907 0.3814 0.0800 1.0
+

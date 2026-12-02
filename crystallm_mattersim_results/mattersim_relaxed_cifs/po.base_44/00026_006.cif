@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_Ho2InPd4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.72515780
+_cell_length_b   4.72515941
+_cell_length_c   23.20471371
+_cell_angle_alpha   89.99999681
+_cell_angle_beta   90.00002023
+_cell_angle_gamma   120.00000991
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho2InPd4
+_chemical_formula_sum   'Ho6 In3 Pd12'
+_cell_volume   448.68296858
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.33333330  0.66666666  0.91221510  1.0
+  Ho  Ho1  1  -0.00000003  -0.00000000  0.24554843  1.0
+  Ho  Ho2  1  0.66666663  0.33333331  0.57888177  1.0
+  Ho  Ho3  1  0.00000003  0.00000001  0.75445157  1.0
+  Ho  Ho4  1  0.33333336  0.66666668  0.42111824  1.0
+  Ho  Ho5  1  0.66666669  0.33333335  0.08778490  1.0
+  In  In6  1  0.33333334  0.66666667  0.66666667  1.0
+  In  In7  1  0.00000001  -0.00000000  -0.00000000  1.0
+  In  In8  1  0.66666668  0.33333334  0.33333334  1.0
+  Pd  Pd9  1  0.33333334  0.66666668  0.79012378  1.0
+  Pd  Pd10  1  0.00000001  -0.00000001  0.12345711  1.0
+  Pd  Pd11  1  0.66666668  0.33333334  0.45679044  1.0
+  Pd  Pd12  1  -0.00000000  -0.00000001  0.87654289  1.0
+  Pd  Pd13  1  0.33333332  0.66666666  0.54320955  1.0
+  Pd  Pd14  1  0.66666666  0.33333333  0.20987622  1.0
+  Pd  Pd15  1  0.33333333  0.66666667  0.03875361  1.0
+  Pd  Pd16  1  0.00000000  0.00000001  0.37208694  1.0
+  Pd  Pd17  1  0.66666667  0.33333333  0.70542027  1.0
+  Pd  Pd18  1  -0.00000000  0.00000001  0.62791306  1.0
+  Pd  Pd19  1  0.33333333  0.66666666  0.29457973  1.0
+  Pd  Pd20  1  0.66666665  0.33333333  0.96124640  1.0

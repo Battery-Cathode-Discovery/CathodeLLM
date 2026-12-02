@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_NaTiTe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.62908817
+_cell_length_b   7.62908987
+_cell_length_c   9.45286042
+_cell_angle_alpha   90.00003871
+_cell_angle_beta   89.99998392
+_cell_angle_gamma   119.99998870
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaTiTe3
+_chemical_formula_sum   'Na3 Ti3 Te9'
+_cell_volume   476.47409214
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.66666667  0.33333338  0.58119953  1.0
+  Na  Na1  1  0.33333341  0.66666669  0.91453286  1.0
+  Na  Na2  1  -0.00000007  -0.00000002  0.24786621  1.0
+  Ti  Ti3  1  0.66666679  0.33333347  0.13078942  1.0
+  Ti  Ti4  1  0.33333339  0.66666682  0.46412275  1.0
+  Ti  Ti5  1  0.00000009  0.00000016  0.79745607  1.0
+  Te  Te6  1  0.83310182  0.16689817  0.96265925  1.0
+  Te  Te7  1  0.83310182  0.66620359  0.96265929  1.0
+  Te  Te8  1  0.49976852  -0.00046305  0.29599260  1.0
+  Te  Te9  1  0.66712961  0.83356480  0.62932587  1.0
+  Te  Te10  1  0.16643515  0.83356475  0.62932590  1.0
+  Te  Te11  1  0.16643523  0.33287029  0.62932596  1.0
+  Te  Te12  1  0.33379617  0.16689802  0.96265917  1.0
+  Te  Te13  1  1.00046289  0.50023140  0.29599253  1.0
+  Te  Te14  1  0.49976850  0.50023153  0.29599260  1.0

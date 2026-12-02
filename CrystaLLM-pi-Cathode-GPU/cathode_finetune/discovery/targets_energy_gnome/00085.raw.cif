@@ -1,0 +1,46 @@
+
+data_Na2Ho6Tm4Te12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Na 0.9300 1.8000 1.1600
+ Ho 1.2300 1.7500 1.0410
+ Tm 1.2500 1.7500 1.0950
+ Te 2.1000 1.4000 1.2933
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 18.9078
+_cell_length_b 4.3228
+_cell_length_c 8.7318
+_cell_angle_alpha 90.0000
+_cell_angle_beta 103.6070
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural NaHo3(TmTe3)2
+_chemical_formula_sum 'Na2 Ho6 Tm4 Te12'
+_cell_volume 695.4530
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Na Na0 2 0.0000 0.5000 0.0000 1.0
+ Ho Ho1 4 0.1629 0.0000 0.8235 1.0
+ Ho Ho2 2 0.0000 0.5000 0.5000 1.0
+ Tm Tm3 4 0.1675 0.0000 0.3411 1.0
+ Te Te4 4 0.0037 0.0000 0.2563 1.0
+ Te Te5 4 0.1668 0.5000 0.5817 1.0
+ Te Te6 4 0.1698 0.5000 0.0878 1.0
+

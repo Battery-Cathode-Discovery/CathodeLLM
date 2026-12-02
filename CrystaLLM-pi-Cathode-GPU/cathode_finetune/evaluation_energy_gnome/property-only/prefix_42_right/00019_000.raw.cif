@@ -1,0 +1,47 @@
+
+data_Cs2Mn2P4Se12O2
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Mn 1.5500 1.4000 0.8775
+ P 2.1900 1.0000 0.5500
+ Se 2.5500 1.1500 1.0133
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 9.3627
+_cell_length_b 11.4766
+_cell_length_c 6.3164
+_cell_angle_alpha 90.0000
+_cell_angle_beta 101.4751
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural CsMnP2Se6O
+_chemical_formula_sum 'Cs2 Mn2 P4 Se12 O2'
+_cell_volume 664.1704
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.0000 0.8309 0.5000 1.0
+ Mn Mn1 2 0.0000 0.4997 0.0000 1.0
+ P P2 4 0.1826 0.1615 0.0687 1.0
+ Se Se3 4 0.1405 0.3283 0.2203 1.0
+ Se Se4 4 0.1571 0.6221 0.2080 1.0
+ Se Se5 4 0.2234 0.4675 0.7875 1.0
+ O O6 2 0.0000 0.0870 0.0000 1.0
+

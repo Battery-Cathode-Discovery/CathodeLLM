@@ -1,0 +1,59 @@
+
+data_Li4Mn2Fe2P6O24
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Li 0.9800 1.4500 0.9000
+ Mn 1.5500 1.4000 0.8775
+ Fe 1.8300 1.4000 0.8525
+ P 2.1900 1.0000 0.5500
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 8.3724
+_cell_length_b 8.3814
+_cell_length_c 8.4565
+_cell_angle_alpha 119.5242
+_cell_angle_beta 90.0164
+_cell_angle_gamma 119.8351
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Li2MnFe(PO4)3
+_chemical_formula_sum 'Li4 Mn2 Fe2 P6 O24'
+_cell_volume 426.9615
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Li Li0 2 0.1370 0.2128 0.8509 1.0
+ Li Li1 2 0.2498 0.2288 0.3521 1.0
+ Mn Mn2 2 0.3545 0.6948 0.3506 1.0
+ Fe Fe3 2 0.1460 0.7891 0.6463 1.0
+ P P4 2 0.0410 0.3321 0.1448 1.0
+ P P5 2 0.2496 0.0076 0.4661 1.0
+ P P6 2 0.4586 0.3997 0.7518 1.0
+ O O7 2 0.0230 0.7172 0.8362 1.0
+ O O8 2 0.0900 0.3805 0.7666 1.0
+ O O9 2 0.1062 0.0307 0.6455 1.0
+ O O10 2 0.1390 0.0558 0.3303 1.0
+ O O11 2 0.1716 0.7348 0.4299 1.0
+ O O12 2 0.2037 0.3365 0.5187 1.0
+ O O13 2 0.2772 0.9156 0.8385 1.0
+ O O14 2 0.3197 0.5790 0.7439 1.0
+ O O15 2 0.3768 0.2867 0.8162 1.0
+ O O16 2 0.4131 0.0189 0.3587 1.0
+ O O17 2 0.4279 0.6049 0.1553 1.0
+ O O18 2 0.4659 0.3125 0.1730 1.0
+

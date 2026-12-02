@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Pr6AlGa2PdRh3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.40533095
+_cell_length_b   11.87491759
+_cell_length_c   7.47138061
+_cell_angle_alpha   89.99998600
+_cell_angle_beta   116.87513492
+_cell_angle_gamma   89.99961191
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pr6AlGa2PdRh3
+_chemical_formula_sum   'Pr12 Al2 Ga4 Pd2 Rh6'
+_cell_volume   665.19368081
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.56969591  0.33902184  0.76397484  1.0
+  Pr  Pr1  1  0.06969595  0.83902185  0.76397487  1.0
+  Pr  Pr2  1  0.56969105  0.66097939  0.76397466  1.0
+  Pr  Pr3  1  0.06969100  0.16097938  0.76397466  1.0
+  Pr  Pr4  1  0.91106881  0.22946820  0.22772415  1.0
+  Pr  Pr5  1  0.41106889  0.72946820  0.22772416  1.0
+  Pr  Pr6  1  0.91106868  0.77053146  0.22772572  1.0
+  Pr  Pr7  1  0.41106861  0.27053147  0.22772571  1.0
+  Pr  Pr8  1  0.68915432  -0.00000018  0.41289021  1.0
+  Pr  Pr9  1  0.18915431  0.49999982  0.41289019  1.0
+  Pr  Pr10  1  0.86379053  0.49999978  0.54086329  1.0
+  Pr  Pr11  1  0.36379051  -0.00000021  0.54086328  1.0
+  Al  Al12  1  0.47440939  0.49999917  0.05542556  1.0
+  Al  Al13  1  -0.02559060  -0.00000081  0.05542559  1.0
+  Ga  Ga14  1  0.51989149  0.11655604  0.96485809  1.0
+  Ga  Ga15  1  0.01989156  0.61655602  0.96485808  1.0
+  Ga  Ga16  1  0.51989593  0.88344693  0.96486118  1.0
+  Ga  Ga17  1  0.01989583  0.38344691  0.96486115  1.0
+  Pd  Pd18  1  0.80954820  0.50000058  0.08843834  1.0
+  Pd  Pd19  1  0.30954822  0.00000057  0.08843835  1.0
+  Rh  Rh20  1  0.73072421  0.12511949  0.79237083  1.0
+  Rh  Rh21  1  0.23072419  0.62511946  0.79237075  1.0
+  Rh  Rh22  1  0.73072886  0.87487719  0.79237322  1.0
+  Rh  Rh23  1  0.23072881  0.37487718  0.79237322  1.0
+  Rh  Rh24  1  1.00953267  0.00000014  0.41811995  1.0
+  Rh  Rh25  1  0.50953267  0.50000016  0.41811994  1.0

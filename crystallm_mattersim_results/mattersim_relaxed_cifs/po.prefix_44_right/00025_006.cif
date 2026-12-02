@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_AlRe3PbO12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.87417736
+_cell_length_b   7.79650928
+_cell_length_c   10.31373664
+_cell_angle_alpha   97.76310241
+_cell_angle_beta   102.46424309
+_cell_angle_gamma   115.90891197
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AlRe3PbO12
+_chemical_formula_sum   'Al1 Re3 Pb1 O12'
+_cell_volume   400.46093252
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.61023600  0.77752266  0.65267974  1.0
+  Re  Re1  1  -0.03589835  0.57460981  0.50097765  1.0
+  Re  Re2  1  0.46288911  1.07728531  0.48644195  1.0
+  Re  Re3  1  1.00065193  -0.05934283  1.01160881  1.0
+  Pb  Pb4  1  -0.20652182  0.36615934  1.10253202  1.0
+  O  O5  1  0.27401684  0.60387564  0.61936966  1.0
+  O  O6  1  0.17307781  0.81193832  0.46118409  1.0
+  O  O7  1  -0.03603578  0.74226101  0.08241289  1.0
+  O  O8  1  0.25093891  0.17296704  0.50449670  1.0
+  O  O9  1  0.33021514  0.08316029  0.01061879  1.0
+  O  O10  1  0.64921905  0.00070404  0.62062949  1.0
+  O  O11  1  0.45755468  1.02440187  0.31567640  1.0
+  O  O12  1  0.77326749  0.67525247  0.57194923  1.0
+  O  O13  1  0.78082371  0.84230016  0.83786968  1.0
+  O  O14  1  0.91418808  0.09576659  1.10673395  1.0
+  O  O15  1  0.76839516  0.32503350  0.54282617  1.0
+  O  O16  1  0.83588210  0.44230453  0.31929287  1.0

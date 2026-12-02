@@ -1,0 +1,44 @@
+
+data_Ho16Er4Tm6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ho 1.2300 1.7500 1.0410
+ Er 1.2400 1.7500 1.0300
+ Tm 1.2500 1.7500 1.0950
+
+_symmetry_space_group_name_H-M Cmmm
+_cell_length_a 7.5284
+_cell_length_b 20.0365
+_cell_length_c 5.5480
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 65
+_chemical_formula_structural Ho8Er2Tm3
+_chemical_formula_sum 'Ho16 Er4 Tm6'
+_cell_volume 836.4103
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ho Ho0 8 0.2115 0.3925 0.5000 1
+ Ho Ho1 4 0.0000 0.1325 0.0000 1
+ Ho Ho2 4 0.0000 0.3336 0.0000 1
+ Er Er3 4 0.0000 0.2414 0.5000 1
+ Tm Tm4 4 0.2159 0.5000 0.0000 1
+ Tm Tm5 2 0.0000 0.0000 0.5000 1
+

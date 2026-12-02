@@ -1,0 +1,53 @@
+
+data_Ho16Ta4Cl42
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ho 1.2300 1.7500 1.0410
+ Ta 1.5000 1.4500 0.8200
+ Cl 3.1600 1.0000 0.7800
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 19.8440
+_cell_length_b 10.7532
+_cell_length_c 11.0244
+_cell_angle_alpha 90.0000
+_cell_angle_beta 126.2534
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural Ho8Ta2Cl21
+_chemical_formula_sum 'Ho16 Ta4 Cl42'
+_cell_volume 1898.6179
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ho Ho0 4 0.0643 0.2121 0.3159 1.0
+ Ho Ho1 4 0.1150 0.7902 0.8090 1.0
+ Ho Ho2 4 0.1217 0.0656 0.6882 1.0
+ Ho Ho3 4 0.1211 0.9339 0.1164 1.0
+ Ta Ta4 4 0.0240 0.0000 0.8115 1.0
+ Cl Cl5 4 0.0284 0.7933 0.2278 1.0
+ Cl Cl6 4 0.0554 0.2075 0.7131 1.0
+ Cl Cl7 4 0.0688 0.4999 0.2248 1.0
+ Cl Cl8 4 0.1020 0.0003 0.4361 1.0
+ Cl Cl9 4 0.1034 0.0012 0.9375 1.0
+ Cl Cl10 4 0.1298 0.7916 0.6188 1.0
+ Cl Cl11 4 0.1437 0.2106 0.1428 1.0
+ Cl Cl12 4 0.1815 0.6807 0.0337 1.0
+ Cl Cl13 4 0.2499 0.5010 0.7792 1.0
+ Cl Cl14 2 0.0000 0.3774 0.5000 1.0
+

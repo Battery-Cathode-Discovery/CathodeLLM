@@ -1,0 +1,59 @@
+
+data_Y2Ho4Fe4Co10
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Ho 1.2300 1.7500 1.0410
+ Fe 1.8300 1.4000 0.8525
+ Co 1.8800 1.3500 0.7683
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 6.9347
+_cell_length_b 7.0757
+_cell_length_c 7.0940
+_cell_angle_alpha 106.2670
+_cell_angle_beta 107.3581
+_cell_angle_gamma 107.4104
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural YHo2Fe2Co5
+_chemical_formula_sum 'Y2 Ho4 Fe4 Co10'
+_cell_volume 289.4021
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 1 0.2499 0.4996 0.7497 1.0
+ Y Y1 1 0.7500 0.4999 0.2497 1.0
+ Ho Ho2 1 0.0004 0.0003 0.9999 1.0
+ Ho Ho3 1 0.2499 0.7499 0.2500 1.0
+ Ho Ho4 1 0.4999 0.2501 0.4999 1.0
+ Ho Ho5 1 0.7500 0.0001 0.7500 1.0
+ Fe Fe6 1 0.1247 0.8757 0.6254 1.0
+ Fe Fe7 1 0.3749 0.1247 0.8749 1.0
+ Fe Fe8 1 0.6248 0.8746 0.1250 1.0
+ Fe Fe9 1 0.8749 0.6251 0.8751 1.0
+ Co Co10 1 0.0004 0.4999 0.5001 1.0
+ Co Co11 1 0.0007 0.2509 0.2507 1.0
+ Co Co12 1 0.1256 0.1253 0.6251 1.0
+ Co Co13 1 0.2496 0.2502 0.0001 1.0
+ Co Co14 1 0.3749 0.8752 0.8754 1.0
+ Co Co15 1 0.4995 0.5001 0.2493 1.0
+ Co Co16 1 0.5004 0.9999 0.2501 1.0
+ Co Co17 1 0.6249 0.6248 0.6251 1.0
+ Co Co18 1 0.7502 0.2501 0.0001 1.0
+ Co Co19 1 0.8748 0.8750 0.3748 1.0
+

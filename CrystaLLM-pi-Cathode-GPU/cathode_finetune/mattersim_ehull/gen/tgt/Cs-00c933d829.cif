@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_Cs2Tb5DyTe10
+_symmetry_space_group_name_H-M   P2_1/m
+_cell_length_a   13.39395010
+_cell_length_b   4.43235800
+_cell_length_c   23.89396917
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.01371526
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   11
+_chemical_formula_structural   Cs2Tb5DyTe10
+_chemical_formula_sum   'Cs4 Tb10 Dy2 Te20'
+_cell_volume   1418.50801526
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, -z'
+  3  '-x, y+1/2, -z'
+  4  'x, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  2  0.14604400  0.25000000  0.41033900  1.0
+  Cs  Cs1  2  0.35393200  0.25000000  0.91035000  1.0
+  Tb  Tb2  2  0.04565100  0.25000000  0.80232800  1.0
+  Tb  Tb3  2  0.20332000  0.75000000  0.67462800  1.0
+  Tb  Tb4  2  0.29665300  0.75000000  0.17461300  1.0
+  Tb  Tb5  2  0.39217000  0.25000000  0.55556500  1.0
+  Tb  Tb6  2  0.45435700  0.25000000  0.30229600  1.0
+  Dy  Dy7  2  0.10777800  0.25000000  0.05557600  1.0
+  Te  Te8  2  0.04644100  0.25000000  0.67358900  1.0
+  Te  Te9  2  0.05521500  0.25000000  0.93135600  1.0
+  Te  Te10  2  0.12497600  0.25000000  0.18628800  1.0
+  Te  Te11  2  0.20098700  0.75000000  0.80318700  1.0
+  Te  Te12  2  0.23162600  0.75000000  0.54657400  1.0
+  Te  Te13  2  0.26774200  0.75000000  0.04656900  1.0
+  Te  Te14  2  0.29900500  0.75000000  0.30319000  1.0
+  Te  Te15  2  0.37500300  0.25000000  0.68652400  1.0
+  Te  Te16  2  0.44429900  0.25000000  0.43110100  1.0
+  Te  Te17  2  0.45355700  0.25000000  0.17357900  1.0

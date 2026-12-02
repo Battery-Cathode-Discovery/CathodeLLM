@@ -1,0 +1,60 @@
+
+data_Ca1Y1Re4Tc1N12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Y 1.2200 1.8000 1.0400
+ Re 1.9000 1.3500 0.7125
+ Tc 1.9000 1.3500 0.7417
+ N 3.0400 0.6500 0.6300
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 6.2035
+_cell_length_b 6.2073
+_cell_length_c 6.8689
+_cell_angle_alpha 96.0108
+_cell_angle_beta 95.7940
+_cell_angle_gamma 117.9047
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural CaYRe4TcN12
+_chemical_formula_sum 'Ca1 Y1 Re4 Tc1 N12'
+_cell_volume 227.5508
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 1 0.6698 0.4938 0.5105 1.0
+ Y Y1 1 0.3265 0.5059 0.0062 1.0
+ Re Re2 1 0.1559 0.4902 0.5038 1.0
+ Re Re3 1 0.3390 0.0027 0.5024 1.0
+ Re Re4 1 0.8440 0.0078 0.4974 1.0
+ Re Re5 1 0.8526 0.9955 0.9983 1.0
+ Tc Tc6 1 0.6587 0.5050 0.9977 1.0
+ N N7 1 0.0025 0.2083 0.3186 1.0
+ N N8 1 0.0028 0.7107 0.3163 1.0
+ N N9 1 0.1776 0.2101 0.6827 1.0
+ N N10 1 0.1820 0.7034 0.6870 1.0
+ N N11 1 0.4935 0.7953 0.3190 1.0
+ N N12 1 0.4947 0.2976 0.3189 1.0
+ N N13 1 0.4960 0.2955 0.0013 1.0
+ N N14 1 0.5028 0.7059 0.6820 1.0
+ N N15 1 0.5087 0.2001 0.6782 1.0
+ N N16 1 0.5094 0.7958 0.9972 1.0
+ N N17 1 0.8173 0.7941 0.3163 1.0
+ N N18 1 0.8193 0.2930 0.1815 1.0
+ N N19 1 0.9944 0.2945 0.6816 1.0
+

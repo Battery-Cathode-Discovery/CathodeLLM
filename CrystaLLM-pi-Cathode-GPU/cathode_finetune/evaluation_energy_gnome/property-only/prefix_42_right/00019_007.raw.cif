@@ -1,0 +1,51 @@
+
+data_Ca2Y2Os4O16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Y 1.2200 1.8000 1.0400
+ Os 2.2000 1.3000 0.6730
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 5.3086
+_cell_length_b 7.5670
+_cell_length_c 7.7686
+_cell_angle_alpha 89.2321
+_cell_angle_beta 89.8439
+_cell_angle_gamma 89.8366
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural CaY(OsO4)2
+_chemical_formula_sum 'Ca2 Y2 Os4 O16'
+_cell_volume 311.1325
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 2 0.0324 0.0832 0.7443 1.0
+ Y Y1 2 0.4785 0.5842 0.7438 1.0
+ Os Os2 2 0.0137 0.7016 0.9996 1.0
+ Os Os3 2 0.4853 0.7998 0.4950 1.0
+ O O4 2 0.1021 0.4218 0.1491 1.0
+ O O5 2 0.1919 0.7482 0.4980 1.0
+ O O6 2 0.1975 0.2301 0.9362 1.0
+ O O7 2 0.2279 0.0750 0.4433 1.0
+ O O8 2 0.2852 0.5706 0.0466 1.0
+ O O9 2 0.3050 0.9206 0.0421 1.0
+ O O10 2 0.3101 0.4299 0.5457 1.0
+ O O11 2 0.4048 0.7604 0.8419 1.0
+

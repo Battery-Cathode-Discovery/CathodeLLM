@@ -1,0 +1,46 @@
+
+data_Lu24Al4Zn4Ir4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Lu 1.2700 1.7500 1.0010
+ Al 1.6100 1.2500 0.6750
+ Zn 1.6500 1.3500 0.8800
+ Ir 2.2000 1.3500 0.7650
+
+_symmetry_space_group_name_H-M Immm
+_cell_length_a 9.2323
+_cell_length_b 9.3193
+_cell_length_c 10.2482
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 71
+_chemical_formula_structural Lu6AlZnIr
+_chemical_formula_sum 'Lu24 Al4 Zn4 Ir4'
+_cell_volume 879.2205
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Lu Lu0 8 0.0000 0.1931 0.2430 1.0
+ Lu Lu1 8 0.1871 0.5000 0.1675 1.0
+ Lu Lu2 8 0.2223 0.6822 0.5000 1.0
+ Al Al3 2 0.0000 0.0000 0.0000 1.0
+ Al Al4 2 0.0000 0.0000 0.5000 1.0
+ Zn Zn5 4 0.0000 0.5000 0.3793 1.0
+ Ir Ir6 4 0.0000 0.3281 0.0000 1.0
+

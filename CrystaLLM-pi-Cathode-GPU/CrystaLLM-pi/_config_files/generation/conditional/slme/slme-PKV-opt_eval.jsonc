@@ -1,0 +1,14 @@
+{
+  "activate_conditionality": "Prefix",
+  "gen_max_length": 1024,
+  "do_sample": true,
+  "top_k": 50,
+  "top_p": 0.95,
+  "temperature": 1.0,
+  "model_ckpt_dir": "model_ckpts/mpdb_slme/prefix-opt",
+  "num_return_sequences": 5,
+  "max_return_attempts": 20000,
+  "target_valid_cifs": 0,
+  "input_parquet": "_artifacts/slme/slme-PKV-opt_prompt.parquet",
+  "output_parquet": "_artifacts/slme/slme-PKV-opt_gen.parquet"
+}

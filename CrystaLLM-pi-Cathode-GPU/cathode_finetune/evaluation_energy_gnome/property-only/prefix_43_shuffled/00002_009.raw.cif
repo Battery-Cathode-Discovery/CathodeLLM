@@ -1,0 +1,49 @@
+
+data_Pr2Y2Ho4Er12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Pr 1.1300 1.8500 1.0600
+ Y 1.2200 1.8000 1.0400
+ Ho 1.2300 1.7500 1.0410
+ Er 1.2400 1.7500 1.0300
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 8.5067
+_cell_length_b 8.5994
+_cell_length_c 9.3776
+_cell_angle_alpha 79.0891
+_cell_angle_beta 89.9960
+_cell_angle_gamma 89.9243
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural PrY(HoEr3)2
+_chemical_formula_sum 'Pr2 Y2 Ho4 Er12'
+_cell_volume 672.2992
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Pr Pr0 2 0.3182 0.1403 0.2823 1.0
+ Y Y1 2 0.0733 0.0221 0.8328 1.0
+ Ho Ho2 2 0.0731 0.5218 0.3331 1.0
+ Ho Ho3 2 0.4270 0.4771 0.8320 1.0
+ Er Er4 2 0.0727 0.1413 0.5209 1.0
+ Er Er5 2 0.1960 0.7960 0.1405 1.0
+ Er Er6 2 0.2064 0.7960 0.5721 1.0
+ Er Er7 2 0.2936 0.2985 0.0222 1.0
+ Er Er8 2 0.3498 0.6402 0.4276 1.0
+ Er Er9 2 0.4272 0.9775 0.8323 1.0
+

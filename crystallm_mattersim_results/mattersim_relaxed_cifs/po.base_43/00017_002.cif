@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_CaFeNiSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.82576972
+_cell_length_b   12.92467731
+_cell_length_c   9.48224126
+_cell_angle_alpha   89.99999358
+_cell_angle_beta   90.00003093
+_cell_angle_gamma   90.00002199
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaFeNiSe3
+_chemical_formula_sum   'Ca4 Fe4 Ni4 Se12'
+_cell_volume   468.86685845
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.49999998  0.24178014  0.25000001  1.0
+  Ca  Ca1  1  0.49999999  0.75821986  0.74999999  1.0
+  Ca  Ca2  1  0.00000000  0.25821986  0.74999998  1.0
+  Ca  Ca3  1  0.00000001  0.74178014  0.25000001  1.0
+  Fe  Fe4  1  0.49999999  0.00000001  0.00000000  1.0
+  Fe  Fe5  1  0.50000001  0.00000000  0.49999999  1.0
+  Fe  Fe6  1  0.00000001  0.49999999  0.50000002  1.0
+  Fe  Fe7  1  0.00000002  0.50000000  0.00000002  1.0
+  Ni  Ni8  1  0.49999998  0.47368819  0.74999996  1.0
+  Ni  Ni9  1  0.49999999  0.52631182  0.25000000  1.0
+  Ni  Ni10  1  0.00000003  0.02631181  0.25000002  1.0
+  Ni  Ni11  1  -0.00000002  0.97368819  0.74999998  1.0
+  Se  Se12  1  0.49999999  0.36430183  0.94620998  1.0
+  Se  Se13  1  0.49999999  0.63569819  0.44620999  1.0
+  Se  Se14  1  -0.00000001  0.13569819  0.44620999  1.0
+  Se  Se15  1  0.00000001  0.86430182  0.94620998  1.0
+  Se  Se16  1  0.00000002  0.86430182  0.55379002  1.0
+  Se  Se17  1  0.00000000  0.13569817  0.05379001  1.0
+  Se  Se18  1  0.50000000  0.63569819  0.05379000  1.0
+  Se  Se19  1  0.50000002  0.36430180  0.55379001  1.0
+  Se  Se20  1  0.49999999  0.07925863  0.75000001  1.0
+  Se  Se21  1  0.50000000  0.92074137  0.24999999  1.0
+  Se  Se22  1  -0.00000002  0.42074137  0.25000001  1.0
+  Se  Se23  1  0.00000001  0.57925863  0.75000002  1.0

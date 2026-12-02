@@ -1,0 +1,58 @@
+
+data_Ca1Y3Rh2O12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Y 1.2200 1.8000 1.0400
+ Rh 2.2800 1.3500 0.7450
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 5.4870
+_cell_length_b 5.7925
+_cell_length_c 7.8380
+_cell_angle_alpha 89.7980
+_cell_angle_beta 89.5297
+_cell_angle_gamma 89.8855
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural CaY3(RhO6)2
+_chemical_formula_sum 'Ca1 Y3 Rh2 O12'
+_cell_volume 251.2578
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 1 0.4777 0.5692 0.2440 1.0
+ Y Y1 1 0.0200 0.9252 0.7579 1.0
+ Y Y2 1 0.5247 0.4236 0.7528 1.0
+ Y Y3 1 0.9807 0.0753 0.2418 1.0
+ Rh Rh4 1 0.5005 0.0010 0.5007 1.0
+ Rh Rh5 1 0.9988 0.5013 0.9992 1.0
+ O O6 1 0.0958 0.5461 0.7569 1.0
+ O O7 1 0.1941 0.7926 0.0550 1.0
+ O O8 1 0.2041 0.8145 0.4504 1.0
+ O O9 1 0.2880 0.3083 0.0553 1.0
+ O O10 1 0.3109 0.2886 0.4468 1.0
+ O O11 1 0.4143 0.0348 0.7432 1.0
+ O O12 1 0.5816 0.9625 0.2553 1.0
+ O O13 1 0.6883 0.7091 0.5576 1.0
+ O O14 1 0.7132 0.6914 0.9467 1.0
+ O O15 1 0.7907 0.1839 0.5539 1.0
+ O O16 1 0.8000 0.1945 0.9455 1.0
+ O O17 1 0.9050 0.4575 0.2415 1.0
+ O O18 1 0.9052 0.9545 0.2425 1.0
+

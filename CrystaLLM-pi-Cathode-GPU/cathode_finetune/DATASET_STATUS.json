@@ -1,0 +1,25 @@
+{
+  "protocol": "cathode-v5-energy-gnome",
+  "source_selected": "Energy-GNoME public cathode candidate release",
+  "source_revision": "19a73444729cf142aa46669a77fca675673b59c0",
+  "conditioning_columns": [
+    "average_voltage_V",
+    "capacity_mAh_g",
+    "ehull_discharge_eV_atom"
+  ],
+  "condition_input_width": 3,
+  "working_ion_role": "metadata only",
+  "source_candidate_ion_rows": 21243,
+  "source_distinct_material_ids": 20454,
+  "source_ions": 9,
+  "source_rows_with_three_finite_labels_and_cif_filename": 21243,
+  "full_corpus_prepared": false,
+  "full_prepared_corpus_count": null,
+  "verified_lithium_subset": {
+    "raw": 413,
+    "accepted": 375,
+    "rejected_context_length": 38
+  },
+  "conditioned_generation_performance_verified": false,
+  "source_audit": "audit/ENERGY_GNOME_REVIEW.md"
+}

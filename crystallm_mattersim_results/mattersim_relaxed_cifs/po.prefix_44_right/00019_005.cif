@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_CaYAgWO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.52917034
+_cell_length_b   5.71915942
+_cell_length_c   8.93526708
+_cell_angle_alpha   89.99999579
+_cell_angle_beta   88.45929058
+_cell_angle_gamma   90.00000209
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaYAgWO6
+_chemical_formula_sum   'Ca2 Y2 Ag2 W2 O12'
+_cell_volume   282.45071193
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.74303964  0.02088666  0.47010316  1.0
+  Ca  Ca1  1  0.25696035  0.52088668  0.52989683  1.0
+  Y  Y2  1  0.78071081  0.94295517  1.02427615  1.0
+  Y  Y3  1  0.21928918  0.44295515  -0.02427614  1.0
+  Ag  Ag4  1  0.74572184  0.48267038  0.25341166  1.0
+  Ag  Ag5  1  0.25427813  -0.01732962  0.74658832  1.0
+  W  W6  1  0.72958562  0.49735055  0.75224477  1.0
+  W  W7  1  0.27041442  0.99735054  0.24775524  1.0
+  O  O8  1  0.99126903  0.19172216  0.19358772  1.0
+  O  O9  1  0.00873093  0.69172220  0.80641230  1.0
+  O  O10  1  0.88287752  0.25261560  0.87917365  1.0
+  O  O11  1  0.11712247  0.75261560  0.12082635  1.0
+  O  O12  1  0.88370804  0.35654561  0.58130992  1.0
+  O  O13  1  0.11629198  0.85654556  0.41869010  1.0
+  O  O14  1  0.57448053  0.63468133  0.93695567  1.0
+  O  O15  1  0.42551949  1.13468131  0.06304429  1.0
+  O  O16  1  0.59364471  0.73638726  0.62772277  1.0
+  O  O17  1  0.40635528  0.23638724  0.37227724  1.0
+  O  O18  1  0.57623361  0.82798529  0.25948282  1.0
+  O  O19  1  0.42376641  0.32798531  0.74051719  1.0

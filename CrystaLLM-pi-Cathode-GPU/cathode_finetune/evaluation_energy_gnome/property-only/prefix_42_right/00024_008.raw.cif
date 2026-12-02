@@ -1,0 +1,47 @@
+
+data_Y6Ag3Ge3P18N36
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Ag 1.9300 1.6000 1.0867
+ Ge 2.0100 1.2500 0.7700
+ P 2.1900 1.0000 0.5500
+ N 3.0400 0.6500 0.6300
+
+_symmetry_space_group_name_H-M R3m
+_cell_length_a 11.8418
+_cell_length_b 11.8418
+_cell_length_c 7.1501
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 160
+_chemical_formula_structural Y2AgGe(PN2)6
+_chemical_formula_sum 'Y6 Ag3 Ge3 P18 N36'
+_cell_volume 871.3665
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 6 0.0000 0.0000 0.7873 1.0
+ Ag Ag1 3 0.0000 0.0000 0.2112 1.0
+ Ge Ge2 3 0.0000 0.0000 0.5035 1.0
+ P P3 18 0.0006 0.2518 0.4994 1.0
+ N N4 18 0.0018 0.2932 0.2862 1.0
+ N N5 9 0.0887 0.9113 0.5359 1.0
+ N N6 9 0.1875 0.3750 0.0499 1.0
+

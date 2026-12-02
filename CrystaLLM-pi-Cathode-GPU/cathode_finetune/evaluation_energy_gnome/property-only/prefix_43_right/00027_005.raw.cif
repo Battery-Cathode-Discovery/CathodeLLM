@@ -1,0 +1,59 @@
+
+data_Al4Si4Ir6Ru10
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Al 1.6100 1.2500 0.6750
+ Si 1.9000 1.1000 0.5400
+ Ir 2.2000 1.3500 0.7650
+ Ru 2.2000 1.3000 0.6610
+
+_symmetry_space_group_name_H-M Pm
+_cell_length_a 8.3549
+_cell_length_b 4.0926
+_cell_length_c 8.5157
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.1011
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 6
+_chemical_formula_structural Al2Si2Ir3Ru5
+_chemical_formula_sum 'Al4 Si4 Ir6 Ru10'
+_cell_volume 290.8107
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Al Al0 1 0.0006 0.5000 0.5007 1.0
+ Al Al1 1 0.0008 0.5000 0.9995 1.0
+ Al Al2 1 0.3787 0.5000 0.2515 1.0
+ Al Al3 1 0.6221 0.5000 0.7506 1.0
+ Si Si4 1 0.1256 0.0000 0.2500 1.0
+ Si Si5 1 0.2496 0.0000 0.6230 1.0
+ Si Si6 1 0.2497 0.0000 0.0000 1.0
+ Si Si7 1 0.7497 0.0000 0.3751 1.0
+ Ru Ru8 1 0.0848 0.0000 0.8235 1.0
+ Ir Ir9 1 0.1178 0.0000 0.4853 1.0
+ Ru Ru10 1 0.2479 0.5000 0.9900 1.0
+ Ru Ru11 1 0.2550 0.5000 0.6353 1.0
+ Ru Ru12 1 0.3846 0.0000 0.2484 1.0
+ Ir Ir13 1 0.4995 0.0000 0.5002 1.0
+ Ru Ru14 1 0.5993 0.0000 0.9995 1.0
+ Ru Ru15 1 0.7454 0.5000 0.3631 1.0
+ Ru Ru16 1 0.7507 0.5000 0.1342 1.0
+ Ir Ir17 1 0.7540 0.5000 0.6133 1.0
+ Ru Ru18 1 0.8831 0.0000 0.7476 1.0
+ Ir Ir19 1 0.9997 0.0000 0.0998 1.0
+

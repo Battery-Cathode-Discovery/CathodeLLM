@@ -1,0 +1,50 @@
+
+data_Tb8Y8Pt12O48
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Tb 1.1000 1.7500 0.9815
+ Y 1.2200 1.8000 1.0400
+ Pt 2.2800 1.3500 0.8050
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M C2/c
+_cell_length_a 7.4425
+_cell_length_b 11.2031
+_cell_length_c 12.2326
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0366
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 15
+_chemical_formula_structural Tb2Y2(PtO4)3
+_chemical_formula_sum 'Tb8 Y8 Pt12 O48'
+_cell_volume 1015.7560
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Tb Tb0 4 0.0000 0.0000 0.0000 1.0
+ Tb Tb1 4 0.0000 0.3337 0.2500 1.0
+ Y Y2 8 0.0660 0.2509 0.6251 1.0
+ Pt Pt3 8 0.1663 0.3750 0.8753 1.0
+ Pt Pt4 4 0.0000 0.0000 0.2500 1.0
+ O O5 8 0.0051 0.2156 0.4645 1.0
+ O O6 8 0.0418 0.2857 0.9642 1.0
+ O O7 8 0.1646 0.4994 0.1771 1.0
+ O O8 8 0.1653 0.0001 0.1772 1.0
+ O O9 8 0.1660 0.1092 0.3429 1.0
+ O O10 8 0.1675 0.3893 0.3530 1.0
+

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Cs2MnCrO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.44109370
+_cell_length_b   5.98469683
+_cell_length_c   5.56956331
+_cell_angle_alpha   89.99999067
+_cell_angle_beta   104.95628825
+_cell_angle_gamma   89.99999634
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2MnCrO4
+_chemical_formula_sum   'Cs4 Mn2 Cr2 O8'
+_cell_volume   400.63997790
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.31146990  0.97641699  0.24644306  1.0
+  Cs  Cs1  1  0.81146987  0.47641700  0.24644304  1.0
+  Cs  Cs2  1  0.68853009  0.97641699  0.75355729  1.0
+  Cs  Cs3  1  0.18853009  0.47641701  0.75355728  1.0
+  Mn  Mn4  1  0.50000000  0.54959273  -0.00000004  1.0
+  Mn  Mn5  1  -0.00000002  1.04959272  -0.00000004  1.0
+  Cr  Cr6  1  0.50000000  0.51481931  0.49999994  1.0
+  Cr  Cr7  1  0.00000003  0.01481929  0.49999997  1.0
+  O  O8  1  0.40723062  0.64544030  0.68494508  1.0
+  O  O9  1  0.90723056  0.14544030  0.68494501  1.0
+  O  O10  1  0.59276940  0.64544045  0.31505475  1.0
+  O  O11  1  0.09276945  0.14544043  0.31505480  1.0
+  O  O12  1  0.39610877  0.45193655  0.17904445  1.0
+  O  O13  1  0.89610875  0.95193655  0.17904443  1.0
+  O  O14  1  0.60389124  0.45193668  0.82095549  1.0
+  O  O15  1  0.10389127  0.95193669  0.82095548  1.0

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_KCrCoS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.26466724
+_cell_length_b   3.58784709
+_cell_length_c   9.05414393
+_cell_angle_alpha   89.99999950
+_cell_angle_beta   114.40572732
+_cell_angle_gamma   89.99999543
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KCrCoS3
+_chemical_formula_sum   'K2 Cr2 Co2 S6'
+_cell_volume   244.48630735
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.22758631  0.75000001  0.24471729  1.0
+  K  K1  1  0.77241369  0.25000000  0.75528272  1.0
+  Cr  Cr2  1  0.32198030  0.25000001  0.84798208  1.0
+  Cr  Cr3  1  0.67801969  0.75000001  0.15201790  1.0
+  Co  Co4  1  0.08450876  0.75000000  0.60167403  1.0
+  Co  Co5  1  0.91549124  0.24999998  0.39832596  1.0
+  S  S6  1  0.13000497  0.75000000  0.85703504  1.0
+  S  S7  1  0.86999505  0.25000000  0.14296498  1.0
+  S  S8  1  0.20380363  0.24999997  0.55295696  1.0
+  S  S9  1  0.79619637  0.75000001  0.44704302  1.0
+  S  S10  1  0.47585378  0.24999999  0.13699055  1.0
+  S  S11  1  0.52414622  0.75000001  0.86300947  1.0

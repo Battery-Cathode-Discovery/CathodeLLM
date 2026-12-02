@@ -1,0 +1,51 @@
+
+data_Y10Tm24Al4O8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Tm 1.2500 1.7500 1.0950
+ Al 1.6100 1.2500 0.6750
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M Imm2
+_cell_length_a 9.4663
+_cell_length_b 9.4958
+_cell_length_c 13.3914
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 44
+_chemical_formula_structural Y5Tm12Al2O4
+_chemical_formula_sum 'Y10 Tm24 Al4 O8'
+_cell_volume 1202.1851
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 8 0.1868 0.1857 0.9999 1.0
+ Y Y1 2 0.0000 0.0000 0.1856 1.0
+ Tm Tm2 8 0.1852 0.1850 0.6014 1.0
+ Tm Tm3 4 0.0000 0.2088 0.3998 1.0
+ Tm Tm4 4 0.0000 0.3086 0.7992 1.0
+ Tm Tm5 4 0.2080 0.0000 0.7996 1.0
+ Tm Tm6 2 0.0000 0.0000 0.8131 1.0
+ Tm Tm7 2 0.0000 0.5000 0.0614 1.0
+ Al Al8 2 0.0000 0.5000 0.2996 1.0
+ Al Al9 2 0.0000 0.5000 0.5397 1.0
+ O O10 4 0.0000 0.1676 0.6990 1.0
+ O O11 4 0.1644 0.0000 0.3995 1.0
+

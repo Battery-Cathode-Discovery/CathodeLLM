@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Y4TaAlIr4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.48262653
+_cell_length_b   4.44910840
+_cell_length_c   11.03342041
+_cell_angle_alpha   89.99999103
+_cell_angle_beta   91.98532719
+_cell_angle_gamma   90.00000048
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y4TaAlIr4
+_chemical_formula_sum   'Y4 Ta1 Al1 Ir4'
+_cell_volume   219.91504395
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.23061318  0.50000003  -0.00311333  1.0
+  Y  Y1  1  0.25234607  -0.00000001  0.71875224  1.0
+  Y  Y2  1  0.74976614  0.50000002  0.27879545  1.0
+  Y  Y3  1  0.73513727  -0.00000001  0.99924870  1.0
+  Ta  Ta4  1  0.25985573  0.00000003  0.38781069  1.0
+  Al  Al5  1  0.73313089  0.50000000  0.61682507  1.0
+  Ir  Ir6  1  0.22297783  0.49999996  0.50519624  1.0
+  Ir  Ir7  1  0.25128920  -0.00000001  0.15967280  1.0
+  Ir  Ir8  1  0.70918361  0.49999999  0.84197213  1.0
+  Ir  Ir9  1  0.76480008  0.00000001  0.50334002  1.0

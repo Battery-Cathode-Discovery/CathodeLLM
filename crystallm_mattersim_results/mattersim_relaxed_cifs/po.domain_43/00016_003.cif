@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_CsRbMn2CuSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.06054921
+_cell_length_b   8.14931874
+_cell_length_c   9.20885427
+_cell_angle_alpha   90.00023186
+_cell_angle_beta   89.99928510
+_cell_angle_gamma   89.99998287
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsRbMn2CuSe4
+_chemical_formula_sum   'Cs2 Rb2 Mn4 Cu2 Se8'
+_cell_volume   604.91107872
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.00000111  0.49999962  0.49999998  1.0
+  Cs  Cs1  1  0.49999688  -0.00000023  -0.00000001  1.0
+  Rb  Rb2  1  0.00000036  0.50000222  -0.00000003  1.0
+  Rb  Rb3  1  0.49999989  0.00000272  0.50000000  1.0
+  Mn  Mn4  1  -0.00000061  -0.00000173  0.79362632  1.0
+  Mn  Mn5  1  0.49999544  0.50000605  0.70637363  1.0
+  Mn  Mn6  1  -0.00001452  0.00001058  0.20637370  1.0
+  Mn  Mn7  1  0.50001186  0.50000728  0.29362639  1.0
+  Cu  Cu8  1  0.00000186  0.00000010  0.50000003  1.0
+  Cu  Cu9  1  0.49999857  0.49999964  0.00000000  1.0
+  Se  Se10  1  0.81534606  0.17082970  0.67388671  1.0
+  Se  Se11  1  0.68465678  0.67083075  0.82611310  1.0
+  Se  Se12  1  0.81534240  0.82916334  0.32611302  1.0
+  Se  Se13  1  0.18465773  0.82916609  0.67388715  1.0
+  Se  Se14  1  0.18465406  0.17082692  0.32611308  1.0
+  Se  Se15  1  0.31534534  0.32916732  0.82611307  1.0
+  Se  Se16  1  0.68465922  0.32916304  0.17388701  1.0
+  Se  Se17  1  0.31534757  0.67082655  0.17388685  1.0

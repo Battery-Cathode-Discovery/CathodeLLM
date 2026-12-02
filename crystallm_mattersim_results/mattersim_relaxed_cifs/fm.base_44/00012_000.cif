@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.10146667
+_cell_length_b   12.10146750
+_cell_length_c   9.34672727
+_cell_angle_alpha   90.00000087
+_cell_angle_beta   89.99999978
+_cell_angle_gamma   120.00000303
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1185.40358569
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53028868  0.46971132  0.36349081  1.0
+  Cs  Cs1  1  0.06057735  0.53028868  0.86349082  1.0
+  Cs  Cs2  1  0.93942265  0.46971133  0.36349083  1.0
+  Cs  Cs3  1  0.46971132  0.93942264  0.86349082  1.0
+  Cs  Cs4  1  0.53028867  0.06057735  0.36349084  1.0
+  Cs  Cs5  1  0.46971133  0.53028868  0.86349083  1.0
+  Cs  Cs6  1  0.86724767  0.73449535  0.03544220  1.0
+  Cs  Cs7  1  0.13275232  0.86724767  0.53544220  1.0
+  Cs  Cs8  1  0.86724768  0.13275232  0.03544220  1.0
+  Cs  Cs9  1  0.73449535  0.86724768  0.53544220  1.0
+  Cs  Cs10  1  0.13275232  0.26550465  0.53544220  1.0
+  Cs  Cs11  1  0.26550464  0.13275232  0.03544220  1.0
+  Al  Al12  1  0.66666666  0.33333332  0.75752271  1.0
+  Al  Al13  1  0.33333334  0.66666667  0.25752270  1.0
+  Te  Te14  1  0.78830142  0.57660282  0.65875459  1.0
+  Te  Te15  1  0.21169860  0.78830142  0.15875458  1.0
+  Te  Te16  1  0.78830140  0.21169859  0.65875459  1.0
+  Te  Te17  1  0.57660282  0.78830141  0.15875458  1.0
+  Te  Te18  1  0.21169859  0.42339718  0.15875458  1.0
+  Te  Te19  1  0.42339719  0.21169859  0.65875459  1.0
+  Te  Te20  1  0.66666667  0.33333333  0.05198690  1.0
+  Te  Te21  1  0.33333333  0.66666667  0.55198692  1.0
+  Br  Br22  1  -0.00000000  -0.00000001  0.79152755  1.0
+  Br  Br23  1  0.00000000  0.00000000  0.29152755  1.0

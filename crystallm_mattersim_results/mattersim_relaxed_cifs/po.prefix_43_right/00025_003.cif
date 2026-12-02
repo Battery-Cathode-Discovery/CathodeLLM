@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_YMgAlIr2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.64559700
+_cell_length_b   4.64559679
+_cell_length_c   10.56260233
+_cell_angle_alpha   89.99994928
+_cell_angle_beta   90.00002621
+_cell_angle_gamma   120.00000493
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YMgAlIr2
+_chemical_formula_sum   'Y2 Mg2 Al2 Ir4'
+_cell_volume   197.41701709
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  -0.00000005  0.00000040  0.24236496  1.0
+  Y  Y1  1  0.00000003  -0.00000041  0.75763505  1.0
+  Mg  Mg2  1  0.33333336  0.66666660  0.57953503  1.0
+  Mg  Mg3  1  0.66666667  0.33333339  0.42046498  1.0
+  Al  Al4  1  0.33333328  0.66666744  0.08105625  1.0
+  Al  Al5  1  0.66666673  0.33333259  0.91894375  1.0
+  Ir  Ir6  1  0.33333330  0.66666692  0.32216138  1.0
+  Ir  Ir7  1  0.66666668  0.33333307  0.67783860  1.0
+  Ir  Ir8  1  0.33333339  0.66666621  0.85016890  1.0
+  Ir  Ir9  1  0.66666660  0.33333379  0.14983110  1.0

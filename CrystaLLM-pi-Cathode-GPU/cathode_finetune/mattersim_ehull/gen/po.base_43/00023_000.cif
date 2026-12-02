@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Rb2GeSeSO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   13.40620000
+_cell_length_b   6.93110000
+_cell_length_c   9.71610000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   125.97870000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2GeSeSO
+_chemical_formula_sum   'Rb8 Ge4 Se4 S4 O4'
+_cell_volume   730.59170128
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.07430000  0.50000000  0.86270000  1.0
+  Rb  Rb0  1  0.57430000  0.00000000  0.86270000  1.0
+  Rb  Rb0  1  0.92570000  0.50000000  0.13730000  1.0
+  Rb  Rb0  1  0.42570000  0.00000000  0.13730000  1.0
+  Rb  Rb1  1  0.19920000  0.00000000  0.32610000  1.0
+  Rb  Rb1  1  0.69920000  0.50000000  0.32610000  1.0
+  Rb  Rb1  1  0.80080000  0.00000000  0.67390000  1.0
+  Rb  Rb1  1  0.30080000  0.50000000  0.67390000  1.0
+  Ge  Ge2  1  0.11340000  0.00000000  0.68260000  1.0
+  Ge  Ge2  1  0.61340000  0.50000000  0.68260000  1.0
+  Ge  Ge2  1  0.88660000  0.00000000  0.31740000  1.0
+  Ge  Ge2  1  0.38660000  0.50000000  0.31740000  1.0
+  Se  Se3  1  0.00000000  0.75540000  0.50000000  1.0
+  Se  Se3  1  0.50000000  0.74460000  0.50000000  1.0
+  Se  Se3  1  0.00000000  0.24460000  0.50000000  1.0
+  Se  Se3  1  0.50000000  0.25540000  0.50000000  1.0
+  S  S4  1  0.11300000  0.00000000  0.91030000  1.0
+  S  S4  1  0.61300000  0.50000000  0.91030000  1.0
+  S  S4  1  0.88700000  0.00000000  0.08970000  1.0
+  S  S4  1  0.38700000  0.50000000  0.08970000  1.0
+  O  O5  1  0.21650000  0.50000000  0.27970000  1.0
+  O  O5  1  0.71650000  0.00000000  0.27970000  1.0
+  O  O5  1  0.78350000  0.50000000  0.72030000  1.0
+  O  O5  1  0.28350000  0.00000000  0.72030000  1.0

@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_K3RbNi2F9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.87401291
+_cell_length_b   5.87401359
+_cell_length_c   8.59366834
+_cell_angle_alpha   89.99999639
+_cell_angle_beta   90.00000255
+_cell_angle_gamma   119.99999644
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3RbNi2F9
+_chemical_formula_sum   'K3 Rb1 Ni2 F9'
+_cell_volume   256.79057483
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.33333333  0.66666666  0.74670256  1.0
+  K  K1  1  0.66666667  0.33333334  0.25329747  1.0
+  K  K2  1  0.00000000  0.00000000  0.00000005  1.0
+  Rb  Rb3  1  -0.00000000  -0.00000001  0.49999997  1.0
+  Ni  Ni4  1  0.33333334  0.66666666  0.14221273  1.0
+  Ni  Ni5  1  0.66666668  0.33333333  0.85778734  1.0
+  F  F6  1  0.17417712  0.82582288  0.26284767  1.0
+  F  F7  1  0.17417714  0.34835425  0.26284767  1.0
+  F  F8  1  0.34835433  0.17417716  0.73715234  1.0
+  F  F9  1  0.82582284  0.17417716  0.73715234  1.0
+  F  F10  1  0.65164576  0.82582288  0.26284767  1.0
+  F  F11  1  0.82582284  0.65164568  0.73715235  1.0
+  F  F12  1  -0.00000009  0.49999995  -0.00000007  1.0
+  F  F13  1  0.50000002  0.49999996  -0.00000004  1.0
+  F  F14  1  0.50000003  0.00000007  -0.00000005  1.0

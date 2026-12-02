@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs4Na2YInSb4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.37666033
+_cell_length_b   7.64874630
+_cell_length_c   17.58225860
+_cell_angle_alpha   89.99999923
+_cell_angle_beta   89.99999988
+_cell_angle_gamma   89.99999159
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4Na2YInSb4
+_chemical_formula_sum   'Cs8 Na4 Y2 In2 Sb8'
+_cell_volume   992.02977077
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.75457240  0.22295618  0.82315330  1.0
+  Cs  Cs1  1  0.74542759  0.72295616  0.67684669  1.0
+  Cs  Cs2  1  0.75457240  0.77704382  0.17684669  1.0
+  Cs  Cs3  1  0.24542760  0.77704382  0.82315329  1.0
+  Cs  Cs4  1  0.24542759  0.22295617  0.17684670  1.0
+  Cs  Cs5  1  0.25457241  0.27704383  0.67684669  1.0
+  Cs  Cs6  1  0.74542759  0.27704383  0.32315331  1.0
+  Cs  Cs7  1  0.25457241  0.72295617  0.32315330  1.0
+  Na  Na8  1  0.00000001  -0.00000000  -0.00000000  1.0
+  Na  Na9  1  0.49999999  0.49999999  0.50000000  1.0
+  Na  Na10  1  0.00000000  0.50000000  0.50000000  1.0
+  Na  Na11  1  0.50000000  0.00000000  0.00000000  1.0
+  Y  Y12  1  0.00000003  0.00000002  0.50000000  1.0
+  Y  Y13  1  0.49999998  0.49999999  0.00000000  1.0
+  In  In14  1  0.00000001  0.50000000  -0.00000000  1.0
+  In  In15  1  0.49999999  -0.00000001  0.49999999  1.0
+  Sb  Sb16  1  0.75326653  0.27375622  0.09081888  1.0
+  Sb  Sb17  1  0.74673344  0.77375621  0.40918111  1.0
+  Sb  Sb18  1  0.75326654  0.72624378  0.90918112  1.0
+  Sb  Sb19  1  0.24673348  0.72624380  0.09081889  1.0
+  Sb  Sb20  1  0.24673347  0.27375622  0.90918112  1.0
+  Sb  Sb21  1  0.25326653  0.22624380  0.40918111  1.0
+  Sb  Sb22  1  0.74673346  0.22624380  0.59081889  1.0
+  Sb  Sb23  1  0.25326653  0.77375620  0.59081889  1.0

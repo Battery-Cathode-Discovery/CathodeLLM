@@ -1,0 +1,45 @@
+
+data_Rb2Zr2Cd2P6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Zr 1.3300 1.5500 0.8600
+ Cd 1.6900 1.5500 1.0900
+ P 2.1900 1.0000 0.5500
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 8.7883
+_cell_length_b 4.0267
+_cell_length_c 10.1600
+_cell_angle_alpha 90.0000
+_cell_angle_beta 112.4013
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural RbZrCdP3
+_chemical_formula_sum 'Rb2 Zr2 Cd2 P6'
+_cell_volume 331.2652
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 2 0.2292 0.2500 0.2468 1.0
+ Zr Zr1 2 0.3294 0.7500 0.8649 1.0
+ Cd Cd2 2 0.0898 0.2500 0.6157 1.0
+ P P3 2 0.1237 0.2500 0.8742 1.0
+ P P4 2 0.2467 0.7500 0.5679 1.0
+ P P5 2 0.4777 0.7500 0.1391 1.0
+

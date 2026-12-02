@@ -1,0 +1,45 @@
+
+data_La4Tb4Al8Pt8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ La 1.1000 1.9500 1.1720
+ Tb 1.1000 1.7500 0.9815
+ Al 1.6100 1.2500 0.6750
+ Pt 2.2800 1.3500 0.8050
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 7.4443
+_cell_length_b 4.3943
+_cell_length_c 15.5825
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural LaTb(AlPt)2
+_chemical_formula_sum 'La4 Tb4 Al8 Pt8'
+_cell_volume 509.2803
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Tb Tb0 4 0.0163 0.2500 0.2857 1.0
+ La La1 4 0.1575 0.2500 0.9397 1.0
+ Al Al2 4 0.0093 0.2500 0.5645 1.0
+ Al Al3 4 0.1584 0.2500 0.1489 1.0
+ Pt Pt4 4 0.2108 0.7500 0.7138 1.0
+ Pt Pt5 4 0.2222 0.7500 0.1887 1.0
+

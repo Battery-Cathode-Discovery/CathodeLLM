@@ -1,0 +1,47 @@
+
+data_Tb18Y3Al3Bi24
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Tb 1.1000 1.7500 0.9815
+ Y 1.2200 1.8000 1.0400
+ Al 1.6100 1.2500 0.6750
+ Bi 2.0200 1.6000 1.0350
+
+_symmetry_space_group_name_H-M R3
+_cell_length_a 9.3079
+_cell_length_b 9.3079
+_cell_length_c 19.3176
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 146
+_chemical_formula_structural Tb6YAlBi8
+_chemical_formula_sum 'Tb18 Y3 Al3 Bi24'
+_cell_volume 1443.1742
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Tb Tb0 9 0.0064 0.3898 0.9182 1.0
+ Tb Tb1 9 0.0652 0.6940 0.0828 1.0
+ Y Y2 3 0.0000 0.0000 0.8454 1.0
+ Al Al3 3 0.0000 0.0000 0.3440 1.0
+ Bi Bi4 9 0.0036 0.2693 0.4134 1.0
+ Bi Bi5 9 0.0183 0.7238 0.7482 1.0
+ Bi Bi6 3 0.0000 0.0000 0.1854 1.0
+ Bi Bi7 3 0.0000 0.0000 0.6554 1.0
+

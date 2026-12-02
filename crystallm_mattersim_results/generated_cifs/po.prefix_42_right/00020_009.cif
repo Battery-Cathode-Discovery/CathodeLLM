@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_KAlPtSe5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.02390000
+_cell_length_b   7.95260000
+_cell_length_c   8.67130000
+_cell_angle_alpha   72.28960000
+_cell_angle_beta   80.39670000
+_cell_angle_gamma   71.23900000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KAlPtSe5
+_chemical_formula_sum   'K2 Al2 Pt2 Se10'
+_cell_volume   435.61296181
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.58830000  0.66150000  0.65480000  1.0
+  K  K0  1  0.41170000  0.33850000  0.34520000  1.0
+  Al  Al1  1  0.98780000  0.83790000  0.35020000  1.0
+  Al  Al1  1  0.01220000  0.16210000  0.64980000  1.0
+  Pt  Pt2  1  0.99280000  0.18850000  0.99620000  1.0
+  Pt  Pt2  1  0.00720000  0.81150000  0.00380000  1.0
+  Se  Se3  1  0.88820000  0.13930000  0.32050000  1.0
+  Se  Se3  1  0.11180000  0.86070000  0.67950000  1.0
+  Se  Se4  1  0.88160000  0.48620000  0.09180000  1.0
+  Se  Se4  1  0.11840000  0.51380000  0.90820000  1.0
+  Se  Se5  1  0.76280000  0.00780000  0.93180000  1.0
+  Se  Se5  1  0.23720000  0.99220000  0.06820000  1.0
+  Se  Se6  1  0.74770000  0.54500000  0.35270000  1.0
+  Se  Se6  1  0.25230000  0.45500000  0.64730000  1.0
+  Se  Se7  1  0.62570000  0.14790000  0.67630000  1.0
+  Se  Se7  1  0.37430000  0.85210000  0.32370000  1.0

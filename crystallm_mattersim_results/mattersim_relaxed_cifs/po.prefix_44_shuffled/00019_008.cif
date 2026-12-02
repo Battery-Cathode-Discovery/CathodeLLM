@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_CsNi(TeO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.10522447
+_cell_length_b   5.77082518
+_cell_length_c   8.92357856
+_cell_angle_alpha   89.99998642
+_cell_angle_beta   92.92933030
+_cell_angle_gamma   90.00000365
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsNi(TeO4)2
+_chemical_formula_sum   'Cs2 Ni2 Te4 O16'
+_cell_volume   468.27370807
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  -0.00000000  0.00000001  0.50000000  1.0
+  Cs  Cs1  1  0.50000000  0.50000000  0.50000000  1.0
+  Ni  Ni2  1  -0.00000001  0.00000000  0.00000001  1.0
+  Ni  Ni3  1  0.50000001  0.50000000  0.00000000  1.0
+  Te  Te4  1  0.13147315  0.50000002  0.82159235  1.0
+  Te  Te5  1  0.63147317  -0.00000002  0.82159237  1.0
+  Te  Te6  1  0.86852685  0.50000001  0.17840764  1.0
+  Te  Te7  1  0.36852685  0.00000001  0.17840765  1.0
+  O  O8  1  0.01178486  0.76010676  0.83326748  1.0
+  O  O9  1  0.51178488  0.73989323  0.83326747  1.0
+  O  O10  1  0.98821513  0.23989324  0.16673253  1.0
+  O  O11  1  0.98821514  0.76010674  0.16673252  1.0
+  O  O12  1  0.01178486  0.23989323  0.83326748  1.0
+  O  O13  1  0.48821512  0.73989326  0.16673250  1.0
+  O  O14  1  0.48821513  0.26010677  0.16673252  1.0
+  O  O15  1  0.51178486  0.26010676  0.83326748  1.0
+  O  O16  1  0.18971450  0.49999999  0.62818534  1.0
+  O  O17  1  0.68971451  -0.00000003  0.62818536  1.0
+  O  O18  1  0.81028548  0.50000003  0.37181463  1.0
+  O  O19  1  0.31028550  0.00000002  0.37181465  1.0
+  O  O20  1  0.22351640  -0.00000002  0.02613701  1.0
+  O  O21  1  0.72351640  0.50000000  0.02613701  1.0
+  O  O22  1  0.77648362  0.00000001  0.97386298  1.0
+  O  O23  1  0.27648361  0.49999999  0.97386299  1.0

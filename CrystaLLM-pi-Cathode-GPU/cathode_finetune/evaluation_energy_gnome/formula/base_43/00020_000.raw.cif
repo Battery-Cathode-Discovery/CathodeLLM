@@ -1,0 +1,60 @@
+
+data_Ca1Tb5Dy1Ir1Br12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Tb 1.1000 1.7500 0.9815
+ Dy 1.2200 1.7500 1.1310
+ Ir 2.2000 1.3500 0.7650
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 7.0370
+_cell_length_b 7.0732
+_cell_length_c 14.1184
+_cell_angle_alpha 90.0124
+_cell_angle_beta 90.0013
+_cell_angle_gamma 119.6296
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural CaTb5DyIrBr12
+_chemical_formula_sum 'Ca1 Tb5 Dy1 Ir1 Br12'
+_cell_volume 612.0915
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 1 0.6666 0.3345 0.7499 1
+ Tb Tb1 1 0.0012 0.9995 0.4997 1
+ Tb Tb2 1 0.0017 0.0007 0.9995 1
+ Tb Tb3 1 0.0028 0.6679 0.3342 1
+ Tb Tb4 1 0.3337 0.6670 0.8337 1
+ Tb Tb5 1 0.3340 0.6682 0.1668 1
+ Dy Dy6 1 0.3329 0.6657 0.5003 1
+ Ir Ir7 1 0.0004 0.0002 0.2497 1
+ Br Br8 1 0.0010 0.3329 0.1666 1
+ Br Br9 1 0.0012 0.3334 0.6667 1
+ Br Br10 1 0.3334 0.9988 0.3332 1
+ Br Br11 1 0.3333 0.9982 0.8331 1
+ Br Br12 1 0.3338 0.3336 0.3336 1
+ Br Br13 1 0.3334 0.3334 0.9986 1
+ Br Br14 1 0.6666 0.6665 0.9995 1
+ Br Br15 1 0.6667 0.9994 0.1670 1
+ Br Br16 1 0.6667 0.6663 0.6661 1
+ Br Br17 1 0.6671 0.0000 0.6667 1
+ Br Br18 1 0.9989 0.6666 0.8333 1
+ Br Br19 1 0.9989 0.3324 0.4999 1
+

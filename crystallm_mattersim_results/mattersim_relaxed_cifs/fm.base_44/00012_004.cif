@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.29705049
+_cell_length_b   9.29705078
+_cell_length_c   15.51779325
+_cell_angle_alpha   89.99997983
+_cell_angle_beta   90.00004167
+_cell_angle_gamma   90.00001570
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1341.28279502
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.24603239  0.24603245  0.16618636  1.0
+  Cs  Cs1  1  0.24603226  0.75396773  0.83381365  1.0
+  Cs  Cs2  1  0.75396762  0.24603240  0.83381360  1.0
+  Cs  Cs3  1  0.74603231  0.25396767  0.33381360  1.0
+  Cs  Cs4  1  0.25396768  0.74603242  0.33381358  1.0
+  Cs  Cs5  1  0.74603247  0.74603234  0.66618634  1.0
+  Cs  Cs6  1  0.25396750  0.25396753  0.66618635  1.0
+  Cs  Cs7  1  0.75396754  0.75396757  0.16618636  1.0
+  Cs  Cs8  1  0.50000002  -0.00000000  0.50000001  1.0
+  Cs  Cs9  1  0.00000001  0.49999999  0.50000000  1.0
+  Cs  Cs10  1  0.50000001  -0.00000000  0.00000000  1.0
+  Cs  Cs11  1  0.00000001  0.50000000  0.00000001  1.0
+  Al  Al12  1  0.50000001  0.50000001  0.50000001  1.0
+  Al  Al13  1  0.00000003  -0.00000001  0.00000004  1.0
+  Te  Te14  1  0.34011492  0.34011477  0.39566204  1.0
+  Te  Te15  1  0.34011483  0.65988512  0.60433795  1.0
+  Te  Te16  1  0.65988517  0.34011501  0.60433797  1.0
+  Te  Te17  1  0.84011492  0.15988514  0.10433797  1.0
+  Te  Te18  1  0.15988510  0.84011492  0.10433795  1.0
+  Te  Te19  1  0.84011496  0.84011480  0.89566202  1.0
+  Te  Te20  1  0.15988514  0.15988500  0.89566203  1.0
+  Te  Te21  1  0.65988507  0.65988510  0.39566203  1.0
+  Br  Br22  1  0.50000003  0.50000001  0.00000006  1.0
+  Br  Br23  1  0.00000002  0.00000002  0.50000009  1.0

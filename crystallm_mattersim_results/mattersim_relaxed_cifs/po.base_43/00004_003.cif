@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Ti6Al5Re
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.08020512
+_cell_length_b   12.14867048
+_cell_length_c   7.83828603
+_cell_angle_alpha   90.00000021
+_cell_angle_beta   89.99999849
+_cell_angle_gamma   90.00000092
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti6Al5Re
+_chemical_formula_sum   'Ti12 Al10 Re2'
+_cell_volume   388.53652914
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.50000000  0.33488401  0.75602566  1.0
+  Ti  Ti1  1  0.50000000  0.66511598  0.75602565  1.0
+  Ti  Ti2  1  0.00000000  0.16511599  0.75602565  1.0
+  Ti  Ti3  1  0.00000000  0.83488401  0.75602563  1.0
+  Ti  Ti4  1  0.00000001  0.83488401  0.24397436  1.0
+  Ti  Ti5  1  0.00000000  0.16511599  0.24397435  1.0
+  Ti  Ti6  1  0.50000000  0.66511599  0.24397435  1.0
+  Ti  Ti7  1  0.50000000  0.33488401  0.24397436  1.0
+  Ti  Ti8  1  0.50000001  -0.00000000  0.75639183  1.0
+  Ti  Ti9  1  -0.00000001  0.50000000  0.75639184  1.0
+  Ti  Ti10  1  0.00000000  0.50000000  0.24360816  1.0
+  Ti  Ti11  1  0.49999999  0.00000000  0.24360819  1.0
+  Al  Al12  1  0.50000000  0.16660497  0.50000000  1.0
+  Al  Al13  1  0.50000002  0.83339502  0.50000000  1.0
+  Al  Al14  1  0.00000000  0.33339503  0.50000000  1.0
+  Al  Al15  1  -0.00000000  0.66660498  0.50000000  1.0
+  Al  Al16  1  0.50000000  0.16105997  0.00000000  1.0
+  Al  Al17  1  0.49999999  0.83894003  -0.00000000  1.0
+  Al  Al18  1  -0.00000000  0.33894003  -0.00000001  1.0
+  Al  Al19  1  -0.00000001  0.66105996  -0.00000000  1.0
+  Al  Al20  1  0.50000000  0.50000000  0.50000001  1.0
+  Al  Al21  1  -0.00000000  0.00000001  0.49999998  1.0
+  Re  Re22  1  0.50000001  0.50000000  -0.00000002  1.0
+  Re  Re23  1  0.00000000  0.00000000  0.00000001  1.0

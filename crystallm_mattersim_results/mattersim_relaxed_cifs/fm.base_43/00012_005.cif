@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.29709932
+_cell_length_b   9.29709861
+_cell_length_c   15.51760297
+_cell_angle_alpha   90.00002875
+_cell_angle_beta   90.00003601
+_cell_angle_gamma   90.00002241
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1341.28029303
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.24603755  0.24603757  0.16618079  1.0
+  Cs  Cs1  1  0.24603766  0.75396239  0.83381927  1.0
+  Cs  Cs2  1  0.75396241  0.24603766  0.83381924  1.0
+  Cs  Cs3  1  0.74603774  0.25396235  0.33381923  1.0
+  Cs  Cs4  1  0.25396242  0.74603772  0.33381923  1.0
+  Cs  Cs5  1  0.74603768  0.74603760  0.66618077  1.0
+  Cs  Cs6  1  0.25396237  0.25396235  0.66618077  1.0
+  Cs  Cs7  1  0.75396241  0.75396235  0.16618076  1.0
+  Cs  Cs8  1  0.50000001  0.00000001  0.50000002  1.0
+  Cs  Cs9  1  -0.00000001  0.50000002  0.50000000  1.0
+  Cs  Cs10  1  0.49999999  0.00000004  0.00000001  1.0
+  Cs  Cs11  1  0.00000001  0.50000001  -0.00000001  1.0
+  Al  Al12  1  0.49999998  0.50000000  0.49999998  1.0
+  Al  Al13  1  0.00000001  -0.00000000  0.00000000  1.0
+  Te  Te14  1  0.34011419  0.34011422  0.39566165  1.0
+  Te  Te15  1  0.34011431  0.65988569  0.60433839  1.0
+  Te  Te16  1  0.65988576  0.34011432  0.60433837  1.0
+  Te  Te17  1  0.84011440  0.15988573  0.10433839  1.0
+  Te  Te18  1  0.15988569  0.84011433  0.10433838  1.0
+  Te  Te19  1  0.84011426  0.84011429  0.89566161  1.0
+  Te  Te20  1  0.15988561  0.15988565  0.89566161  1.0
+  Te  Te21  1  0.65988557  0.65988566  0.39566160  1.0
+  Br  Br22  1  0.49999999  0.50000004  -0.00000005  1.0
+  Br  Br23  1  -0.00000001  0.00000001  0.50000000  1.0

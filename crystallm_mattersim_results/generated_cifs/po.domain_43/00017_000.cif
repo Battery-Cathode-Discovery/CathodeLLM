@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_RbCeMnS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12630000
+_cell_length_b   14.93760000
+_cell_length_c   10.90930000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbCeMnS3
+_chemical_formula_sum   'Rb4 Ce4 Mn4 S12'
+_cell_volume   672.41673007
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.50000000  0.24090000  0.75000000  1.0
+  Rb  Rb0  1  0.50000000  0.75910000  0.25000000  1.0
+  Rb  Rb0  1  0.00000000  0.25910000  0.25000000  1.0
+  Rb  Rb0  1  0.00000000  0.74090000  0.75000000  1.0
+  Ce  Ce1  1  0.50000000  0.50000000  0.00000000  1.0
+  Ce  Ce1  1  0.50000000  0.50000000  0.50000000  1.0
+  Ce  Ce1  1  0.00000000  0.00000000  0.50000000  1.0
+  Ce  Ce1  1  0.00000000  0.00000000  0.00000000  1.0
+  Mn  Mn2  1  0.50000000  0.03510000  0.25000000  1.0
+  Mn  Mn2  1  0.50000000  0.96490000  0.75000000  1.0
+  Mn  Mn2  1  0.00000000  0.46490000  0.75000000  1.0
+  Mn  Mn2  1  0.00000000  0.53510000  0.25000000  1.0
+  S  S3  1  0.50000000  0.11910000  0.43110000  1.0
+  S  S3  1  0.50000000  0.88090000  0.93110000  1.0
+  S  S3  1  0.00000000  0.38090000  0.93110000  1.0
+  S  S3  1  0.00000000  0.61910000  0.43110000  1.0
+  S  S3  1  0.00000000  0.61910000  0.06890000  1.0
+  S  S3  1  0.00000000  0.38090000  0.56890000  1.0
+  S  S3  1  0.50000000  0.88090000  0.56890000  1.0
+  S  S3  1  0.50000000  0.11910000  0.06890000  1.0
+  S  S4  1  0.50000000  0.44630000  0.25000000  1.0
+  S  S4  1  0.50000000  0.55370000  0.75000000  1.0
+  S  S4  1  0.00000000  0.05370000  0.75000000  1.0
+  S  S4  1  0.00000000  0.94630000  0.25000000  1.0

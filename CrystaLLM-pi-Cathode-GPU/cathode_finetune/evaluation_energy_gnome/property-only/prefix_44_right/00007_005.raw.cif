@@ -1,0 +1,46 @@
+
+data_Y48Al102
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Al 1.6100 1.2500 0.6750
+
+_symmetry_space_group_name_H-M I4/mcm
+_cell_length_a 12.1180
+_cell_length_b 12.1180
+_cell_length_c 20.0571
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 140
+_chemical_formula_structural Y12Al23
+_chemical_formula_sum 'Y48 Al102'
+_cell_volume 2931.3124
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 32 0.0665 0.2081 0.3865 1.0
+ Y Y1 8 0.0000 0.5000 0.0941 1.0
+ Y Y2 4 0.0000 0.0000 0.0000 1.0
+ Y Y3 4 0.0000 0.5000 0.2500 1.0
+ Al Al4 32 0.1743 0.3257 0.2047 1.0
+ Al Al5 16 0.0787 0.2237 0.2220 1.0
+ Al Al6 16 0.1247 0.3753 0.0000 1.0
+ Al Al7 16 0.1756 0.3244 0.1216 1.0
+ Al Al8 4 0.0000 0.0000 0.2500 1.0
+

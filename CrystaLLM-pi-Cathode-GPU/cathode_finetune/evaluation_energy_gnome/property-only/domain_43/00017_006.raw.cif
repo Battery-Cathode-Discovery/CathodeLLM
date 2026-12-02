@@ -1,0 +1,53 @@
+
+data_Rb12Tm2Sc2Se12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Tm 1.2500 1.7500 1.0950
+ Sc 1.3600 1.6000 0.8850
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 8.6487
+_cell_length_b 8.6631
+_cell_length_c 14.0821
+_cell_angle_alpha 90.0036
+_cell_angle_beta 90.0262
+_cell_angle_gamma 90.0046
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Rb6TmScSe6
+_chemical_formula_sum 'Rb12 Tm2 Sc2 Se12'
+_cell_volume 1057.0322
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 2 0.1638 0.7502 0.4997 1.0
+ Rb Rb1 2 0.1645 0.7500 0.0001 1.0
+ Rb Rb2 2 0.1670 0.2499 0.7498 1.0
+ Rb Rb3 2 0.3325 0.2504 0.2498 1.0
+ Rb Rb4 2 0.3332 0.2501 0.5000 1.0
+ Rb Rb5 2 0.3338 0.2499 0.9998 1.0
+ Tm Tm6 2 0.4195 0.5000 0.7499 1.0
+ Sc Sc7 2 0.0820 0.9999 0.2499 1.0
+ Se Se8 2 0.0942 0.9999 0.6409 1.0
+ Se Se9 2 0.0951 0.4999 0.3595 1.0
+ Se Se10 2 0.1017 0.9997 0.8595 1.0
+ Se Se11 2 0.3940 0.5000 0.1400 1.0
+ Se Se12 2 0.4049 0.9997 0.1409 1.0
+ Se Se13 2 0.4061 0.5001 0.6394 1.0
+

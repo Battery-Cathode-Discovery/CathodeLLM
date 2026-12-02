@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiNd2AlPt2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.27642702
+_cell_length_b   4.23545405
+_cell_length_c   8.32309092
+_cell_angle_alpha   89.99999566
+_cell_angle_beta   90.75723720
+_cell_angle_gamma   90.00000029
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiNd2AlPt2
+_chemical_formula_sum   'Li2 Nd4 Al2 Pt4'
+_cell_volume   256.48670655
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.36392123  0.25000000  0.43919079  1.0
+  Li  Li1  1  0.63607876  0.75000000  0.56080920  1.0
+  Nd  Nd2  1  0.03049202  0.74999999  0.31499282  1.0
+  Nd  Nd3  1  0.96950798  0.25000000  0.68500717  1.0
+  Nd  Nd4  1  0.46676168  0.25000001  0.81516061  1.0
+  Nd  Nd5  1  0.53323830  0.74999999  0.18483939  1.0
+  Al  Al6  1  0.13640081  0.75000000  0.93734625  1.0
+  Al  Al7  1  0.86359920  0.25000000  0.06265375  1.0
+  Pt  Pt8  1  0.22573006  0.25000001  0.10357678  1.0
+  Pt  Pt9  1  0.77426995  0.74999999  0.89642324  1.0
+  Pt  Pt10  1  0.25735041  0.75000000  0.62952888  1.0
+  Pt  Pt11  1  0.74264959  0.25000000  0.37047112  1.0

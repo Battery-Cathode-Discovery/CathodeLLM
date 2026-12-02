@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_RbV2NiSe10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.43708314
+_cell_length_b   8.53241185
+_cell_length_c   9.76833230
+_cell_angle_alpha   63.29191550
+_cell_angle_beta   94.33838419
+_cell_angle_gamma   63.68291711
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbV2NiSe10
+_chemical_formula_sum   'Rb1 V2 Ni1 Se10'
+_cell_volume   466.16802997
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  -0.00000009  0.00000002  -0.00000002  1.0
+  V  V1  1  0.90013800  0.40223096  0.30154654  1.0
+  V  V2  1  0.09986200  0.59776910  0.69845343  1.0
+  Ni  Ni3  1  0.00000010  -0.00000004  0.50000001  1.0
+  Se  Se4  1  0.95765568  0.24340131  0.57657401  1.0
+  Se  Se5  1  0.04234481  0.75659856  0.42342609  1.0
+  Se  Se6  1  0.79434329  0.64052041  0.77903939  1.0
+  Se  Se7  1  0.20565681  0.35947951  0.22096066  1.0
+  Se  Se8  1  0.72890035  0.27311934  0.22520781  1.0
+  Se  Se9  1  0.27109934  0.72688068  0.77479226  1.0
+  Se  Se10  1  0.67848265  0.74521921  0.18784933  1.0
+  Se  Se11  1  0.32151717  0.25478098  0.81215078  1.0
+  Se  Se12  1  0.71655145  -0.02216261  0.60513002  1.0
+  Se  Se13  1  0.28344842  1.02216258  0.39486971  1.0

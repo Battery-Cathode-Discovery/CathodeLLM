@@ -1,0 +1,50 @@
+
+data_Y10Tm24Al4Cd2Ir8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Tm 1.2500 1.7500 1.0950
+ Al 1.6100 1.2500 0.6750
+ Cd 1.6900 1.5500 1.0900
+ Ir 2.2000 1.3500 0.7650
+
+_symmetry_space_group_name_H-M Immm
+_cell_length_a 9.4208
+_cell_length_b 9.4456
+_cell_length_c 10.3445
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 71
+_chemical_formula_structural Y5Tm12Al2CdIr4
+_chemical_formula_sum 'Y10 Tm24 Al4 Cd2 Ir8'
+_cell_volume 920.4570
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 8 0.0000 0.2976 0.2618 1.0
+ Y Y1 2 0.0000 0.0000 0.5000 1.0
+ Tm Tm2 8 0.1928 0.0000 0.2421 1.0
+ Tm Tm3 8 0.2128 0.1876 0.5000 1.0
+ Tm Tm4 8 0.2182 0.3127 0.0000 1.0
+ Al Al5 2 0.0000 0.0000 0.0000 1.0
+ Al Al6 2 0.0000 0.5000 0.5000 1.0
+ Cd Cd7 2 0.0000 0.5000 0.0000 1.0
+ Ir Ir8 4 0.0000 0.0000 0.3362 1.0
+ Ir Ir9 4 0.0000 0.2451 0.0000 1.0
+

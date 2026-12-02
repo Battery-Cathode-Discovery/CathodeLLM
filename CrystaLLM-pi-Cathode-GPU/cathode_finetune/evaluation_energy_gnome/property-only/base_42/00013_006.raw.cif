@@ -1,0 +1,43 @@
+
+data_Cs12Hg4Au4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Hg 2.0000 1.5000 1.2450
+ Au 2.5400 1.3500 1.0700
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 20.9777
+_cell_length_b 5.1155
+_cell_length_c 11.0113
+_cell_angle_alpha 90.0000
+_cell_angle_beta 92.2119
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Cs3HgAu
+_chemical_formula_sum 'Cs12 Hg4 Au4'
+_cell_volume 1182.7874
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0533 0.0000 0.1867 1
+ Cs Cs1 4 0.1042 0.5000 0.5594 1
+ Cs Cs2 4 0.2382 0.0000 0.8188 1
+ Hg Hg3 4 0.2092 0.0000 0.4475 1
+ Au Au4 4 0.0994 0.5000 0.9260 1
+

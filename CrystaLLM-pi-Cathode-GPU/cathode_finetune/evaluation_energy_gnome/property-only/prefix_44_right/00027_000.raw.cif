@@ -1,0 +1,46 @@
+
+data_Y6Al6Ru4Cl6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Al 1.6100 1.2500 0.6750
+ Ru 2.2000 1.3000 0.6610
+ Cl 3.1600 1.0000 0.7800
+
+_symmetry_space_group_name_H-M Amm2
+_cell_length_a 4.1797
+_cell_length_b 12.4463
+_cell_length_c 9.8473
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 38
+_chemical_formula_structural Y3Al3Ru2Cl3
+_chemical_formula_sum 'Y6 Al6 Ru4 Cl6'
+_cell_volume 512.7769
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 4 0.5000 0.2185 0.7974 1.0
+ Y Y1 2 0.0000 0.0000 0.5755 1.0
+ Al Al2 4 0.0000 0.1241 0.1200 1.0
+ Al Al3 2 0.5000 0.0000 0.3124 1.0
+ Ru Ru4 4 0.0000 0.1694 0.4934 1.0
+ Cl Cl5 4 0.5000 0.1237 0.5152 1.0
+ Cl Cl6 2 0.0000 0.0000 0.8578 1.0
+

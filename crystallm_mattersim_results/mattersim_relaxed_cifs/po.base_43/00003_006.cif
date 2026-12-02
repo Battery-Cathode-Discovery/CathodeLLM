@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_TlAgOsSeS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.62864770
+_cell_length_b   14.61687373
+_cell_length_c   10.57868924
+_cell_angle_alpha   90.00000483
+_cell_angle_beta   90.00000079
+_cell_angle_gamma   90.00000460
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlAgOsSeS2
+_chemical_formula_sum   'Tl4 Ag4 Os4 Se4 S8'
+_cell_volume   561.08823205
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  1  0.50000000  0.19889166  0.75000000  1.0
+  Tl  Tl1  1  0.50000001  0.80110835  0.25000001  1.0
+  Tl  Tl2  1  0.00000001  0.30110833  0.25000000  1.0
+  Tl  Tl3  1  0.00000001  0.69889164  0.75000001  1.0
+  Ag  Ag4  1  0.49999998  0.11702045  0.25000001  1.0
+  Ag  Ag5  1  0.50000004  0.88297957  0.75000001  1.0
+  Ag  Ag6  1  0.00000000  0.38297956  0.75000001  1.0
+  Ag  Ag7  1  -0.00000001  0.61702043  0.25000001  1.0
+  Os  Os8  1  0.49999999  0.50000001  0.00000001  1.0
+  Os  Os9  1  0.49999998  0.50000001  0.50000001  1.0
+  Os  Os10  1  -0.00000002  -0.00000002  0.50000000  1.0
+  Os  Os11  1  -0.00000007  -0.00000001  0.00000002  1.0
+  Se  Se12  1  0.50000000  0.46798030  0.25000000  1.0
+  Se  Se13  1  0.49999995  0.53201969  0.75000000  1.0
+  Se  Se14  1  -0.00000001  0.03201971  0.75000000  1.0
+  Se  Se15  1  -0.00000000  0.96798030  0.24999999  1.0
+  S  S16  1  0.50000000  0.10496552  0.48320331  1.0
+  S  S17  1  0.50000002  0.89503447  0.98320330  1.0
+  S  S18  1  0.00000001  0.39503447  0.98320329  1.0
+  S  S19  1  -0.00000000  0.60496552  0.48320330  1.0
+  S  S20  1  0.00000003  0.60496554  0.01679668  1.0
+  S  S21  1  0.00000004  0.39503448  0.51679667  1.0
+  S  S22  1  0.49999999  0.89503447  0.51679668  1.0
+  S  S23  1  0.50000006  0.10496554  0.01679668  1.0

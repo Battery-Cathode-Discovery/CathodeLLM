@@ -1,0 +1,50 @@
+
+data_Cs4Mg2Ti2Zn4As8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Mg 1.3100 1.5000 0.8600
+ Ti 1.5400 1.4000 0.8517
+ Zn 1.6500 1.3500 0.8800
+ As 2.1800 1.1500 0.6600
+
+_symmetry_space_group_name_H-M Cm
+_cell_length_a 12.7741
+_cell_length_b 4.0707
+_cell_length_c 11.1277
+_cell_angle_alpha 90.0000
+_cell_angle_beta 93.1176
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 8
+_chemical_formula_structural Cs2MgTi(ZnAs2)2
+_chemical_formula_sum 'Cs4 Mg2 Ti2 Zn4 As8'
+_cell_volume 578.0721
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.1098 0.0000 0.4146 1
+ Cs Cs1 2 0.4073 0.5000 0.7389 1
+ Mg Mg2 2 0.0733 0.5000 0.9792 1
+ Ti Ti3 2 0.2942 0.0000 0.0412 1
+ Zn Zn4 2 0.2026 0.0000 0.8433 1
+ Zn Zn5 2 0.3694 0.5000 0.2555 1
+ As As6 2 0.1172 0.5000 0.7257 1
+ As As7 2 0.1421 0.5000 0.1887 1
+ As As8 2 0.3584 0.5000 0.4546 1
+ As As9 2 0.3787 0.0000 0.2179 1
+

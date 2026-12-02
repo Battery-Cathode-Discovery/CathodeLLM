@@ -1,0 +1,53 @@
+
+data_Cs2V4As4O18
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ V 1.6300 1.3500 0.7775
+ As 2.1800 1.1500 0.6600
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 7.4931
+_cell_length_b 7.8072
+_cell_length_c 9.5582
+_cell_angle_alpha 111.5391
+_cell_angle_beta 105.5925
+_cell_angle_gamma 106.1327
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural CsV2As2O9
+_chemical_formula_sum 'Cs2 V4 As4 O18'
+_cell_volume 459.3385
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.2337 0.2677 0.0000 1.0
+ V V1 2 0.2218 0.7666 0.2506 1.0
+ V V2 2 0.3684 0.1338 0.6158 1.0
+ As As3 2 0.1871 0.4357 0.6232 1.0
+ As As4 2 0.2696 0.8009 0.7518 1.0
+ O O5 2 0.0129 0.1586 0.6262 1.0
+ O O6 2 0.0755 0.6945 0.1133 1.0
+ O O7 2 0.1493 0.6674 0.8130 1.0
+ O O8 2 0.2183 0.0038 0.3804 1.0
+ O O9 2 0.2673 0.6153 0.4736 1.0
+ O O10 2 0.2811 0.2410 0.4639 1.0
+ O O11 2 0.3573 0.9119 0.1112 1.0
+ O O12 2 0.4151 0.4743 0.7541 1.0
+ O O13 2 0.4213 0.9246 0.7502 1.0
+

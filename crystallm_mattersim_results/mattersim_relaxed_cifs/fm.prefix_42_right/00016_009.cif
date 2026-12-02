@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Tb2AlIrRu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.95607060
+_cell_length_b   8.69506811
+_cell_length_c   5.95248645
+_cell_angle_alpha   89.99999939
+_cell_angle_beta   89.99999805
+_cell_angle_gamma   89.99999954
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb2AlIrRu
+_chemical_formula_sum   'Tb4 Al2 Ir2 Ru2'
+_cell_volume   204.75543445
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.00000001  0.79659473  0.50125569  1.0
+  Tb  Tb1  1  0.50000000  0.70340527  0.00125568  1.0
+  Tb  Tb2  1  0.00000001  0.20340526  0.50125569  1.0
+  Tb  Tb3  1  0.50000000  0.29659474  0.00125568  1.0
+  Al  Al4  1  0.00000001  -0.00000000  1.00206760  1.0
+  Al  Al5  1  0.50000000  0.50000000  0.50206757  1.0
+  Ir  Ir6  1  0.00000000  0.50000000  0.23312362  1.0
+  Ir  Ir7  1  0.49999997  0.00000000  0.73312360  1.0
+  Ru  Ru8  1  -0.00000000  0.50000000  0.76309744  1.0
+  Ru  Ru9  1  0.50000000  0.00000000  0.26309743  1.0

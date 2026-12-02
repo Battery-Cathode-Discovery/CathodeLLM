@@ -1,0 +1,48 @@
+
+data_Cs16Dy12Bi4Sb16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Dy 1.2200 1.7500 1.1310
+ Bi 2.0200 1.6000 1.0350
+ Sb 2.0500 1.4500 0.8300
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 17.7615
+_cell_length_b 12.2955
+_cell_length_c 9.7187
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural Cs4Dy3BiSb4
+_chemical_formula_sum 'Cs16 Dy12 Bi4 Sb16'
+_cell_volume 2127.7347
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 8 0.2246 0.5577 0.1359 1.0
+ Cs Cs1 4 0.0000 0.0000 0.0000 1.0
+ Cs Cs2 4 0.0751 0.7500 0.6486 1.0
+ Dy Dy3 8 0.1689 0.0002 0.6387 1.0
+ Dy Dy4 4 0.1644 0.2500 0.3747 1.0
+ Bi Bi5 4 0.0700 0.2500 0.6540 1.0
+ Sb Sb6 8 0.0937 0.0461 0.3785 1.0
+ Sb Sb7 4 0.1746 0.7500 0.9455 1.0
+ Sb Sb8 4 0.1852 0.2500 0.0589 1.0
+

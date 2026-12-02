@@ -1,0 +1,47 @@
+
+data_Cs4Y12S20
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Y 1.2200 1.8000 1.0400
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 21.3392
+_cell_length_b 4.0297
+_cell_length_c 11.9118
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural CsY3S5
+_chemical_formula_sum 'Cs4 Y12 S20'
+_cell_volume 1022.0300
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0925 0.2500 0.8512 1.0
+ Y Y1 4 0.0543 0.7500 0.3928 1.0
+ Y Y2 4 0.1731 0.2500 0.2004 1.0
+ Y Y3 4 0.1970 0.2500 0.5414 1.0
+ S S4 4 0.0478 0.2500 0.2377 1.0
+ S S5 4 0.0689 0.2500 0.5527 1.0
+ S S6 4 0.1748 0.7500 0.0490 1.0
+ S S7 4 0.1850 0.7500 0.3727 1.0
+ S S8 4 0.1978 0.7500 0.6894 1.0
+

@@ -1,0 +1,43 @@
+
+data_Ta4Be4Ni4Sb4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ta 1.5000 1.4500 0.8200
+ Be 1.5700 1.0500 0.5900
+ Ni 1.9100 1.3500 0.7400
+ Sb 2.0500 1.4500 0.8300
+
+_symmetry_space_group_name_H-M F-43m
+_cell_length_a 6.2535
+_cell_length_b 6.2535
+_cell_length_c 6.2535
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 216
+_chemical_formula_structural TaBeNiSb
+_chemical_formula_sum 'Ta4 Be4 Ni4 Sb4'
+_cell_volume 244.5768
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ta Ta0 4 0.0000 0.0000 0.5000 1
+ Be Be1 4 0.2500 0.2500 0.7500 1
+ Ni Ni2 4 0.2500 0.2500 0.2500 1
+ Sb Sb3 4 0.0000 0.0000 0.0000 1
+

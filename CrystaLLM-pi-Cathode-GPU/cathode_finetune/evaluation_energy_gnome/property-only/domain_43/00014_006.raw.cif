@@ -1,0 +1,49 @@
+
+data_Dy4Y4Pt1I10
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Dy 1.2200 1.7500 1.1310
+ Y 1.2200 1.8000 1.0400
+ Pt 2.2800 1.3500 0.8050
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 7.7307
+_cell_length_b 9.7241
+_cell_length_c 9.7645
+_cell_angle_alpha 106.9568
+_cell_angle_beta 96.6965
+_cell_angle_gamma 104.5393
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Dy4Y4PtI10
+_chemical_formula_sum 'Dy4 Y4 Pt1 I10'
+_cell_volume 664.7048
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 2 0.0288 0.7163 0.9132 1.0
+ Dy Dy1 2 0.1053 0.0417 0.7589 1.0
+ Y Y2 2 0.3472 0.1240 0.1686 1.0
+ Dy Dy3 2 0.4014 0.2422 0.5406 1.0
+ Pt Pt4 1 0.0000 0.0000 0.0000 1.0
+ I I5 2 0.0832 0.3731 0.8224 1.0
+ I I6 2 0.2244 0.7471 0.6556 1.0
+ I I7 2 0.2589 0.0877 0.4500 1.0
+ I I8 2 0.3534 0.4524 0.2732 1.0
+ I I9 2 0.4545 0.8186 0.0913 1.0
+

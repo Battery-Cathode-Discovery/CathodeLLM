@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Cs6TmLuBr12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.03510579
+_cell_length_b   8.31055078
+_cell_length_c   10.03433853
+_cell_angle_alpha   89.99999429
+_cell_angle_beta   89.94133941
+_cell_angle_gamma   89.99999624
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6TmLuBr12
+_chemical_formula_sum   'Cs6 Tm1 Lu1 Br12'
+_cell_volume   836.83586330
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.23620318  0.00000000  0.42010773  1.0
+  Cs  Cs1  1  0.76379683  0.00000002  0.57989226  1.0
+  Cs  Cs2  1  0.41926803  0.49999999  0.76184824  1.0
+  Cs  Cs3  1  0.58073197  0.50000001  0.23815177  1.0
+  Cs  Cs4  1  0.00000001  0.00000000  0.00000000  1.0
+  Cs  Cs5  1  0.00000000  0.49999999  -0.00000002  1.0
+  Tm  Tm6  1  0.49999999  -0.00000000  0.00000001  1.0
+  Lu  Lu7  1  -0.00000000  0.50000000  0.50000000  1.0
+  Br  Br8  1  0.05395254  0.73568533  0.69072872  1.0
+  Br  Br9  1  0.94604746  0.26431471  0.30927132  1.0
+  Br  Br10  1  0.94604747  0.73568530  0.30927127  1.0
+  Br  Br11  1  0.05395254  0.26431469  0.69072869  1.0
+  Br  Br12  1  0.30876545  0.76365431  0.05424517  1.0
+  Br  Br13  1  0.69123458  0.23634570  0.94575481  1.0
+  Br  Br14  1  0.69123453  0.76365432  0.94575484  1.0
+  Br  Br15  1  0.30876544  0.23634569  0.05424518  1.0
+  Br  Br16  1  0.26617125  0.50000000  0.43229594  1.0
+  Br  Br17  1  0.73382875  0.49999997  0.56770407  1.0
+  Br  Br18  1  0.43234804  0.00000001  0.73304695  1.0
+  Br  Br19  1  0.56765195  -0.00000003  0.26695305  1.0

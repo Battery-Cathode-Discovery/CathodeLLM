@@ -1,0 +1,45 @@
+
+data_Rb16Ti4As16Pd8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Ti 1.5400 1.4000 0.8517
+ As 2.1800 1.1500 0.6600
+ Pd 2.2000 1.4000 0.8462
+
+_symmetry_space_group_name_H-M Ibam
+_cell_length_a 6.0563
+_cell_length_b 19.5282
+_cell_length_c 10.4588
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 72
+_chemical_formula_structural Rb4Ti(As2Pd)2
+_chemical_formula_sum 'Rb16 Ti4 As16 Pd8'
+_cell_volume 1231.3794
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 8 0.0000 0.3167 0.2500 1.0
+ Rb Rb1 8 0.2355 0.8193 0.0000 1.0
+ Ti Ti2 4 0.0000 0.5000 0.2500 1.0
+ As As3 8 0.2261 0.5613 0.0000 1.0
+ As As4 8 0.2413 0.4366 0.0000 1.0
+ Pd Pd5 8 0.0000 0.0000 0.2500 1.0
+

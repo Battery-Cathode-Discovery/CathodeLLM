@@ -1,0 +1,14 @@
+{
+  "average_voltage_V": {
+    "min": 0.0061362565,
+    "max": 8.6990396996
+  },
+  "capacity_mAh_g": {
+    "min": 4.7546710551,
+    "max": 2513.7636608739
+  },
+  "ehull_discharge_eV_atom": {
+    "min": 0.0,
+    "max": 2.9090384965
+  }
+}

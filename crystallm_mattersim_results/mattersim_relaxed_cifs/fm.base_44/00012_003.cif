@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.10772777
+_cell_length_b   12.10771532
+_cell_length_c   9.33224122
+_cell_angle_alpha   89.99997510
+_cell_angle_beta   89.99999742
+_cell_angle_gamma   119.99990589
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1184.79127767
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53090894  0.46912015  0.36454630  1.0
+  Cs  Cs1  1  0.06179074  0.53090989  0.86454767  1.0
+  Cs  Cs2  1  0.93821609  0.46912371  0.36454826  1.0
+  Cs  Cs3  1  0.46909282  0.93821705  0.86454762  1.0
+  Cs  Cs4  1  0.53091399  0.06179655  0.36454640  1.0
+  Cs  Cs5  1  0.46911788  0.53091354  0.86454572  1.0
+  Cs  Cs6  1  0.86756289  0.73512737  0.04690554  1.0
+  Cs  Cs7  1  0.13244200  0.86756707  0.54690211  1.0
+  Cs  Cs8  1  0.86756575  0.13244925  0.04690687  1.0
+  Cs  Cs9  1  0.73512113  0.86756780  0.54691392  1.0
+  Cs  Cs10  1  0.13244566  0.26488970  0.54691515  1.0
+  Cs  Cs11  1  0.26488743  0.13244856  0.04691867  1.0
+  Al  Al12  1  0.66666874  0.33333749  0.75904287  1.0
+  Al  Al13  1  0.33333531  0.66667063  0.25904293  1.0
+  Te  Te14  1  0.78877250  0.57754632  0.66211642  1.0
+  Te  Te15  1  0.21123083  0.78877562  0.16211708  1.0
+  Te  Te16  1  0.78877726  0.21123810  0.66211148  1.0
+  Te  Te17  1  0.57754222  0.78877870  0.16211031  1.0
+  Te  Te18  1  0.21123308  0.42246484  0.16210531  1.0
+  Te  Te19  1  0.42246342  0.21123501  0.66210472  1.0
+  Te  Te20  1  0.66666855  0.33333926  0.05366064  1.0
+  Te  Te21  1  0.33333731  0.66667246  0.55366071  1.0
+  Br  Br22  1  0.00000686  0.00000552  0.80499167  1.0
+  Br  Br23  1  -0.00000138  0.00000542  0.30499165  1.0

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_RbNaNbO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.13013531
+_cell_length_b   11.54536493
+_cell_length_c   5.52296310
+_cell_angle_alpha   89.99921619
+_cell_angle_beta   100.16646752
+_cell_angle_gamma   90.00029998
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbNaNbO3
+_chemical_formula_sum   'Rb4 Na4 Nb4 O12'
+_cell_volume   384.74850930
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  -0.00000018  0.72789300  0.74999969  1.0
+  Rb  Rb1  1  0.50000019  0.77210703  0.25000036  1.0
+  Rb  Rb2  1  0.00000021  0.27210699  0.25000025  1.0
+  Rb  Rb3  1  0.49999982  0.22789298  0.74999969  1.0
+  Na  Na4  1  0.00000030  0.58055238  0.25000053  1.0
+  Na  Na5  1  0.49999972  0.91944763  0.74999951  1.0
+  Na  Na6  1  -0.00000030  0.41944763  0.74999943  1.0
+  Na  Na7  1  0.50000030  0.08055236  0.25000054  1.0
+  Nb  Nb8  1  0.00000074  0.95444034  0.24999655  1.0
+  Nb  Nb9  1  0.49999927  0.54555965  0.75000358  1.0
+  Nb  Nb10  1  -0.00000076  0.04555965  0.75000344  1.0
+  Nb  Nb11  1  0.50000076  0.45444035  0.24999644  1.0
+  O  O12  1  0.23359382  0.96269337  -0.00823020  1.0
+  O  O13  1  0.73358805  0.53730607  0.49176838  1.0
+  O  O14  1  0.76640617  0.03730664  1.00823020  1.0
+  O  O15  1  0.76641184  0.96269392  0.50823162  1.0
+  O  O16  1  0.23358819  0.03730607  0.49176842  1.0
+  O  O17  1  0.26640608  0.53730663  1.00823015  1.0
+  O  O18  1  0.26641193  0.46269396  0.50823158  1.0
+  O  O19  1  0.73359392  0.46269335  -0.00823019  1.0
+  O  O20  1  -0.00000048  0.79105213  0.24999901  1.0
+  O  O21  1  0.50000048  0.70894790  0.75000107  1.0
+  O  O22  1  0.00000045  0.20894788  0.75000095  1.0
+  O  O23  1  0.49999952  0.29105212  0.24999897  1.0

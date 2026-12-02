@@ -1,0 +1,46 @@
+
+data_Y40Al8Si30
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Al 1.6100 1.2500 0.6750
+ Si 1.9000 1.1000 0.5400
+
+_symmetry_space_group_name_H-M I4/mmm
+_cell_length_a 10.4028
+_cell_length_b 10.4028
+_cell_length_c 16.0274
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 139
+_chemical_formula_structural Y20Al4Si15
+_chemical_formula_sum 'Y40 Al8 Si30'
+_cell_volume 1748.0132
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 16 0.0000 0.2473 0.1872 1.0
+ Y Y1 10.0000 0.2469 0.5000 1.0
+ Y Y2 8 0.2051 0.2051 0.0000 1.0
+ Al Al3 8 0.0000 0.3466 0.0000 1.0
+ Si Si4 10.0000 0.0000 0.0758 1.0
+ Si Si5 8 0.2129 0.2129 0.5000 1.0
+ Si Si6 4 0.0000 0.5000 0.2500 1.0
+ Si Si7 2 0.0000 0.0000 0.5000 1.0
+

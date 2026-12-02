@@ -1,0 +1,52 @@
+{
+  "dataset": "LeMaterial/LeMat-BulkUnique",
+  "config": "unique_pbe",
+  "sample_rows": 93,
+  "columns": [
+    "elements",
+    "nsites",
+    "chemical_formula_anonymous",
+    "chemical_formula_reduced",
+    "chemical_formula_descriptive",
+    "nelements",
+    "dimension_types",
+    "nperiodic_dimensions",
+    "lattice_vectors",
+    "immutable_id",
+    "cartesian_site_positions",
+    "species",
+    "species_at_sites",
+    "last_modified",
+    "elements_ratios",
+    "stress_tensor",
+    "energy",
+    "magnetic_moments",
+    "forces",
+    "total_magnetization",
+    "dos_ef",
+    "functional",
+    "cross_compatibility",
+    "entalpic_fingerprint"
+  ],
+  "hull_dataset": {
+    "dataset": "LeMaterial/LeMat-Bulk-DFT-Hull-All",
+    "sample_rows": 100,
+    "columns": [
+      "immutable_id",
+      "nsites",
+      "species_at_sites",
+      "dft_hull",
+      "mace_mp_hull",
+      "mace_omat_hull",
+      "orb_conserv_inf_hull",
+      "orb_direct_20_hull",
+      "uma_hull",
+      "true_energy",
+      "orb_direct_20_energy",
+      "orb_conserv_inf_energy",
+      "uma_energy",
+      "mace_mp_energy",
+      "mace_omat_energy"
+    ]
+  }
+}

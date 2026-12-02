@@ -1,0 +1,53 @@
+
+data_Rb16Tb2Tm10B2I40
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Tb 1.1000 1.7500 0.9815
+ Tm 1.2500 1.7500 1.0950
+ B 2.0400 0.8500 0.4100
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M I4mm
+_cell_length_a 12.7002
+_cell_length_b 12.7002
+_cell_length_c 18.6691
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 107
+_chemical_formula_structural Rb8TbTm5BI20
+_chemical_formula_sum 'Rb16 Tb2 Tm10 B2 I40'
+_cell_volume 3021.1595
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 8 0.0000 0.2804 0.3599 1.0
+ Rb Rb1 8 0.0000 0.2808 0.6402 1.0
+ Tb Tb2 2 0.0000 0.0000 0.1501 1.0
+ Tm Tm3 8 0.1424 0.1424 0.9998 1.0
+ Tm Tm4 2 0.0000 0.0000 0.8491 1.0
+ B B5 2 0.0000 0.0000 0.9999 1.0
+ I I6 8 0.0000 0.3263 0.0000 1.0
+ I I7 8 0.1650 0.1650 0.8350 1.0
+ I I8 8 0.1719 0.1719 0.1647 1.0
+ I I9 8 0.1776 0.1776 0.5000 1.0
+ I I10 4 0.0000 0.5000 0.2500 1.0
+ I I11 2 0.0000 0.0000 0.3226 1.0
+ I I12 2 0.0000 0.0000 0.6771 1.0
+

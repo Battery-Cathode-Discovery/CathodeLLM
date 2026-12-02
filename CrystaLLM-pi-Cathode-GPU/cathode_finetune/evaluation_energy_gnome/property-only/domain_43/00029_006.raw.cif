@@ -1,0 +1,60 @@
+
+data_Cs24Na2Nb2V8Se32
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Na 0.9300 1.8000 1.1600
+ Nb 1.6000 1.4500 0.8200
+ V 1.6300 1.3500 0.7775
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 19.2508
+_cell_length_b 13.4632
+_cell_length_c 12.1625
+_cell_angle_alpha 90.0000
+_cell_angle_beta 118.8211
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural Cs12NaNb(VSe4)4
+_chemical_formula_sum 'Cs24 Na2 Nb2 V8 Se32'
+_cell_volume 2766.4877
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.1251 0.5016 0.7169 1.0
+ Cs Cs1 4 0.1255 0.9994 0.2184 1.0
+ Cs Cs2 4 0.1255 0.2496 0.4641 1.0
+ Cs Cs3 4 0.1268 0.7501 0.9641 1.0
+ Cs Cs4 4 0.2499 0.9999 0.7790 1.0
+ Cs Cs5 2 0.0000 0.2491 0.0000 1.0
+ Cs Cs6 2 0.0000 0.9998 0.5000 1.0
+ Na Na7 2 0.0000 0.5024 0.0000 1.0
+ Nb Nb8 2 0.0000 0.7498 0.5000 1.0
+ V V9 4 0.2499 0.7500 0.5408 1.0
+ V V10 4 0.2499 0.2502 0.7904 1.0
+ Se Se11 4 0.0575 0.6272 0.2938 1.0
+ Se Se12 4 0.0575 0.1282 0.7914 1.0
+ Se Se13 4 0.0576 0.3727 0.7852 1.0
+ Se Se14 4 0.1229 0.7500 0.6226 1.0
+ Se Se15 4 0.1230 0.7500 0.1918 1.0
+ Se Se16 4 0.2499 0.3767 0.9342 1.0
+ Se Se17 4 0.2499 0.6231 0.5643 1.0
+ Se Se18 2 0.0000 0.2501 0.5000 1.0
+ Se Se19 2 0.0000 0.4998 0.5000 1.0
+ Se Se20 2

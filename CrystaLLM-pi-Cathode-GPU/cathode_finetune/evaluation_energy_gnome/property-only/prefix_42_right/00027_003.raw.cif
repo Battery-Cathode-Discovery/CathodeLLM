@@ -1,0 +1,51 @@
+
+data_Y10C2Cl14
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ C 2.5500 0.7000 0.3000
+ Cl 3.1600 1.0000 0.7800
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 8.8490
+_cell_length_b 3.7994
+_cell_length_c 17.6016
+_cell_angle_alpha 90.0000
+_cell_angle_beta 95.4833
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural Y5CCl7
+_chemical_formula_sum 'Y10 C2 Cl14'
+_cell_volume 591.3241
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 2 0.1140 0.2500 0.5659 1.0
+ Y Y1 2 0.1273 0.2500 0.2516 1.0
+ Y Y2 2 0.2196 0.2500 0.8826 1.0
+ Y Y3 2 0.4044 0.7500 0.0620 1.0
+ Y Y4 2 0.4666 0.7500 0.3388 1.0
+ C C5 2 0.3873 0.7500 0.1680 1.0
+ Cl Cl6 2 0.0889 0.7500 0.3518 1.0
+ Cl Cl7 2 0.1187 0.7500 0.1431 1.0
+ Cl Cl8 2 0.1566 0.7500 0.9755 1.0
+ Cl Cl9 2 0.1825 0.7500 0.5188 1.0
+ Cl Cl10 2 0.2704 0.2500 0.7260 1.0
+ Cl Cl11 2 0.3863 0.2500 0.3960 1.0
+ Cl Cl12 2 0.4151 0.2500 0.2745 1.0
+

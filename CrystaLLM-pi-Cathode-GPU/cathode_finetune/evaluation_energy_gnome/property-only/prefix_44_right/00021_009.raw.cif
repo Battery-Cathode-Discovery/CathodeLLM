@@ -1,0 +1,60 @@
+
+data_Na12Sc12Ti12P12S24O144
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Na 0.9300 1.8000 1.1600
+ Sc 1.3600 1.6000 0.8850
+ Ti 1.5400 1.4000 0.8517
+ P 2.1900 1.0000 0.5500
+ S 2.5800 1.0000 0.8800
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M Cc
+_cell_length_a 15.2092
+_cell_length_b 8.7211
+_cell_length_c 22.7153
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.1376
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 9
+_chemical_formula_structural NaScTiP(SO6)2
+_chemical_formula_sum 'Na12 Sc12 Ti12 P12 S24 O144'
+_cell_volume 3015.0048
+_cell_formula_units_Z 12
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Na Na0 4 0.0024 0.0126 0.5012 1.0
+ Na Na1 4 0.1628 0.4983 0.8298 1.0
+ Na Na2 4 0.4951 0.4995 0.9978 1.0
+ Sc Sc3 4 0.1670 0.4963 0.6852 1.0
+ Sc Sc4 4 0.3325 0.0012 0.0213 1.0
+ Sc Sc5 4 0.4984 0.4988 0.3533 1.0
+ Ti Ti6 4 0.0041 0.0149 0.1453 1.0
+ Ti Ti7 4 0.1646 0.4974 0.0199 1.0
+ Ti Ti8 4 0.3291 0.0055 0.8129 1.0
+ P P9 4 0.1461 0.1381 0.2495 1.0
+ P P10 4 0.3138 0.2861 0.9169 1.0
+ P P11 4 0.4791 0.1476 0.4175 1.0
+ S S12 4 0.0201 0.3497 0.4165 1.0
+ S S13 4 0.1471 0.2107 0.5838 1.0
+ S S14 4 0.1695 0.2131 0.9160 1.0
+ S S15 4 0.3103 0.3600 0.4152 1.0
+ S S16 4 0.3339 0.2906 0.5839 1.0
+ S S17 4 0.4798 0.1428 0.7497 1.0
+ O O18 4 0.0105 0.1880 0.4080 1.0
+ O O1

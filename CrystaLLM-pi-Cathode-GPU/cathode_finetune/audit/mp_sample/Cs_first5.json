@@ -1,0 +1,80 @@
+{
+  "data": [
+    {
+      "thermo_type": null,
+      "working_ion": "Cs",
+      "num_steps": 1,
+      "formula_charge": "LiSbF6",
+      "formula_discharge": "Cs2LiSbF6",
+      "average_voltage": 2.920482027931036,
+      "capacity_grav": 105.41340691324194,
+      "stability_charge": 0.0,
+      "stability_discharge": 0.089258366999999,
+      "id_charge": "mp-aaaaafxc",
+      "id_discharge": "mp-aaaclflr"
+    },
+    {
+      "thermo_type": null,
+      "working_ion": "Cs",
+      "num_steps": 1,
+      "formula_charge": "MnH4(OF2)2",
+      "formula_discharge": "CsMnH4(OF2)2",
+      "average_voltage": 4.877225255431035,
+      "capacity_grav": 89.37769507522168,
+      "stability_charge": 0.015704899166663,
+      "stability_discharge": 0.0,
+      "id_charge": "mp-aaabryzz",
+      "id_discharge": "mp-aaabrelr"
+    },
+    {
+      "thermo_type": null,
+      "working_ion": "Cs",
+      "num_steps": 1,
+      "formula_charge": "InF3",
+      "formula_discharge": "CsInF3",
+      "average_voltage": 2.455083497931034,
+      "capacity_grav": 87.95484009227276,
+      "stability_charge": 0.0,
+      "stability_discharge": 0.0,
+      "id_charge": "mp-aaaaakhh",
+      "id_discharge": "mp-aaaclike"
+    },
+    {
+      "thermo_type": null,
+      "working_ion": "Cs",
+      "num_steps": 1,
+      "formula_charge": "LiTaF6",
+      "formula_discharge": "Cs2LiTaF6",
+      "average_voltage": 0.315612187931033,
+      "capacity_grav": 94.42291236920956,
+      "stability_charge": 0.0,
+      "stability_discharge": 0.181347939000001,
+      "id_charge": "mp-aaacqrlq",
+      "id_discharge": "mp-aaaclflq"
+    },
+    {
+      "thermo_type": null,
+      "working_ion": "Cs",
+      "num_steps": 1,
+      "formula_charge": "TlGaF6",
+      "formula_discharge": "Cs2TlGaF6",
+      "average_voltage": 4.173467377931035,
+      "capacity_grav": 81.9732947060747,
+      "stability_charge": 0.0,
+      "stability_discharge": 0.0,
+      "id_charge": "mp-aaacrfrv",
+      "id_discharge": "mp-aaacehvy"
+    }
+  ],
+  "meta": {
+    "api_version": "0.88.3",
+    "time_stamp": "2026-11-19T05:06:07.989105+00:00",
+    "total_doc": 81,
+    "facet": null,
+    "max_limit": 1000,
+    "default_fields": [
+      "battery_id",
+      "last_updated"
+    ]
+  }
+}

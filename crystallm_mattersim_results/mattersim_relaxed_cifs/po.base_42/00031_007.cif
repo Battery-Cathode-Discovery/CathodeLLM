@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Ho8Er2Tm3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.51394231
+_cell_length_b   20.59501002
+_cell_length_c   5.54931230
+_cell_angle_alpha   90.00000109
+_cell_angle_beta   89.99999906
+_cell_angle_gamma   90.00000400
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho8Er2Tm3
+_chemical_formula_sum   'Ho16 Er4 Tm6'
+_cell_volume   858.75450940
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.72252161  0.11243214  0.50000001  1.0
+  Ho  Ho1  1  0.27747839  0.88756787  0.50000000  1.0
+  Ho  Ho2  1  0.27747840  0.11243214  0.50000000  1.0
+  Ho  Ho3  1  0.77747838  0.38756786  0.49999999  1.0
+  Ho  Ho4  1  0.77747839  0.61243215  0.50000000  1.0
+  Ho  Ho5  1  0.22252160  0.61243214  0.50000001  1.0
+  Ho  Ho6  1  0.22252163  0.38756786  0.50000001  1.0
+  Ho  Ho7  1  0.72252161  0.88756786  0.50000000  1.0
+  Ho  Ho8  1  0.49999999  0.36224470  0.00000001  1.0
+  Ho  Ho9  1  0.50000000  0.63775529  0.00000001  1.0
+  Ho  Ho10  1  0.00000002  0.13775530  0.00000001  1.0
+  Ho  Ho11  1  0.00000000  0.86224470  0.00000001  1.0
+  Ho  Ho12  1  0.50000000  0.15810520  -0.00000001  1.0
+  Ho  Ho13  1  0.50000001  0.84189480  0.00000000  1.0
+  Ho  Ho14  1  0.00000000  0.34189480  -0.00000001  1.0
+  Ho  Ho15  1  0.00000000  0.65810519  0.00000000  1.0
+  Er  Er16  1  0.50000001  0.25607752  0.50000000  1.0
+  Er  Er17  1  0.49999999  0.74392247  0.50000001  1.0
+  Er  Er18  1  -0.00000001  0.24392248  0.50000001  1.0
+  Er  Er19  1  -0.00000000  0.75607752  0.50000000  1.0
+  Tm  Tm20  1  0.72920626  0.00000000  -0.00000000  1.0
+  Tm  Tm21  1  0.27079372  0.00000000  -0.00000001  1.0
+  Tm  Tm22  1  0.77079373  0.50000000  0.00000001  1.0
+  Tm  Tm23  1  0.22920627  0.50000001  -0.00000000  1.0
+  Tm  Tm24  1  0.49999999  0.50000001  0.49999998  1.0
+  Tm  Tm25  1  0.00000001  -0.00000000  0.49999997  1.0

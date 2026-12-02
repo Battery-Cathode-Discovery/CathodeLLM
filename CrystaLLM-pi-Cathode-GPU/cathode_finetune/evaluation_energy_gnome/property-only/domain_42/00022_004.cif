@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_RbMnCuS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   15.80020000
+_cell_length_b   3.62030000
+_cell_length_c   8.68220000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   92.68570000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbMnCuS3
+_chemical_formula_sum   'Rb4 Mn4 Cu4 S12'
+_cell_volume   496.08904826
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.15060000  0.00000000  0.09310000  1.0
+  Rb  Rb0  1  0.65060000  0.50000000  0.09310000  1.0
+  Rb  Rb0  1  0.84940000  0.00000000  0.90690000  1.0
+  Rb  Rb0  1  0.34940000  0.50000000  0.90690000  1.0
+  Mn  Mn1  1  0.06750000  0.50000000  0.64520000  1.0
+  Mn  Mn1  1  0.56750000  0.00000000  0.64520000  1.0
+  Mn  Mn1  1  0.93250000  0.50000000  0.35480000  1.0
+  Mn  Mn1  1  0.43250000  0.00000000  0.35480000  1.0
+  Cu  Cu2  1  0.02240000  0.00000000  0.29430000  1.0
+  Cu  Cu2  1  0.52240000  0.50000000  0.29430000  1.0
+  Cu  Cu2  1  0.97760000  0.00000000  0.70570000  1.0
+  Cu  Cu2  1  0.47760000  0.50000000  0.70570000  1.0
+  S  S3  1  0.03440000  0.50000000  0.84070000  1.0
+  S  S3  1  0.53440000  0.00000000  0.84070000  1.0
+  S  S3  1  0.96560000  0.50000000  0.15930000  1.0
+  S  S3  1  0.46560000  0.00000000  0.15930000  1.0
+  S  S4  1  0.13780000  0.00000000  0.53150000  1.0
+  S  S4  1  0.63780000  0.50000000  0.53150000  1.0
+  S  S4  1  0.86220000  0.00000000  0.46850000  1.0
+  S  S4  1  0.36220000  0.50000000  0.46850000  1.0
+  S  S5  1  0.17740000  0.50000000  0.77490000  1.0
+  S  S5  1  0.67740000  0.00000000  0.77490000  1.0
+  S  S5  1  0.82260000  0.50000000  0.22510000  1.0
+  S  S5  1  0.32260000  0.00000000  0.22510000  1.0

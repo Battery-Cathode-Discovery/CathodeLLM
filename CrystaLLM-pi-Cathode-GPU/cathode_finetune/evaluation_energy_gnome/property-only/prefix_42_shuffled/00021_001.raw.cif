@@ -1,0 +1,45 @@
+
+data_Y4Hf4Be4O20
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Hf 1.3000 1.5500 0.8500
+ Be 1.5700 1.0500 0.5900
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M C2/c
+_cell_length_a 6.4225
+_cell_length_b 8.7160
+_cell_length_c 7.2522
+_cell_angle_alpha 90.0000
+_cell_angle_beta 112.6672
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 15
+_chemical_formula_structural YHfBeO5
+_chemical_formula_sum 'Y4 Hf4 Be4 O20'
+_cell_volume 372.9456
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 4 0.0000 0.3389 0.7500 1.0
+ Hf Hf1 4 0.0000 0.0000 0.0000 1.0
+ Be Be2 4 0.0000 0.3172 0.2500 1.0
+ O O3 8 0.1084 0.2121 0.1246 1.0
+ O O4 8 0.1736 0.4424 0.4076 1.0
+ O O5 4 0.0000 0.0900 0.7500 1.0
+

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.29710789
+_cell_length_b   9.29710695
+_cell_length_c   15.51755271
+_cell_angle_alpha   89.99999378
+_cell_angle_beta   90.00000573
+_cell_angle_gamma   90.00002690
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1341.27838914
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.24603885  0.24603874  0.16617955  1.0
+  Cs  Cs1  1  0.24603859  0.75396134  0.83382040  1.0
+  Cs  Cs2  1  0.75396143  0.24603859  0.83382039  1.0
+  Cs  Cs3  1  0.74603859  0.25396143  0.33382038  1.0
+  Cs  Cs4  1  0.25396137  0.74603858  0.33382039  1.0
+  Cs  Cs5  1  0.74603876  0.74603873  0.66617953  1.0
+  Cs  Cs6  1  0.25396121  0.25396115  0.66617957  1.0
+  Cs  Cs7  1  0.75396127  0.75396131  0.16617953  1.0
+  Cs  Cs8  1  0.50000001  0.00000001  0.49999999  1.0
+  Cs  Cs9  1  0.00000000  0.50000000  0.50000000  1.0
+  Cs  Cs10  1  0.49999999  -0.00000001  -0.00000001  1.0
+  Cs  Cs11  1  -0.00000002  0.50000000  0.00000001  1.0
+  Al  Al12  1  0.50000003  0.50000002  0.50000001  1.0
+  Al  Al13  1  0.00000000  0.00000000  -0.00000001  1.0
+  Te  Te14  1  0.34011420  0.34011424  0.39566150  1.0
+  Te  Te15  1  0.34011426  0.65988585  0.60433848  1.0
+  Te  Te16  1  0.65988577  0.34011426  0.60433849  1.0
+  Te  Te17  1  0.84011414  0.15988570  0.10433849  1.0
+  Te  Te18  1  0.15988575  0.84011425  0.10433850  1.0
+  Te  Te19  1  0.84011422  0.84011420  0.89566150  1.0
+  Te  Te20  1  0.15988576  0.15988588  0.89566151  1.0
+  Te  Te21  1  0.65988583  0.65988577  0.39566151  1.0
+  Br  Br22  1  0.49999999  0.50000001  0.00000015  1.0
+  Br  Br23  1  -0.00000000  -0.00000002  0.50000015  1.0

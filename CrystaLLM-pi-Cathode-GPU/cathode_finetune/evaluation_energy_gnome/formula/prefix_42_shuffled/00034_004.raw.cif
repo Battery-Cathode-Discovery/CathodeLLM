@@ -1,0 +1,48 @@
+
+data_K8Ca2V6F28
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ K 0.8200 2.2000 1.5200
+ Ca 1.0000 1.8000 1.1400
+ V 1.6300 1.3500 0.7775
+ F 3.9800 0.5000 0.7050
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 12.1495
+_cell_length_b 7.9291
+_cell_length_c 8.1704
+_cell_angle_alpha 90.0000
+_cell_angle_beta 127.2787
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural K4CaV3F14
+_chemical_formula_sum 'K8 Ca2 V6 F28'
+_cell_volume 624.5538
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ K K0 8 0.2335 0.2380 0.2360 1.0
+ Ca Ca1 2 0.0000 0.5000 0.5000 1.0
+ V V2 4 0.0000 0.2481 0.5000 1.0
+ V V3 2 0.0000 0.0000 0.0000 1.0
+ F F4 8 0.0225 0.2332 0.3187 1.0
+ F F5 8 0.1680 0.2072 0.7189 1.0
+ F F6 4 0.0653 0.0000 0.3328 1.0
+ F F7 4 0.1058 0.5000 0.3444 1.0
+ F F8 4 0.1223 0.5000 0.9469 1.0
+

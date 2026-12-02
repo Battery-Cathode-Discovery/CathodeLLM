@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LiZr6CI12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.41800000
+_cell_length_b   9.42620000
+_cell_length_c   9.45960000
+_cell_angle_alpha   107.17460000
+_cell_angle_beta   107.14380000
+_cell_angle_gamma   106.60910000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiZr6CI12
+_chemical_formula_sum   'Li1 Zr6 C1 I12'
+_cell_volume   699.82486936
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.50000000  0.50000000  1.0
+  Zr  Zr1  1  0.97630000  0.29080000  0.08660000  1.0
+  Zr  Zr1  1  0.02370000  0.70920000  0.91340000  1.0
+  Zr  Zr2  1  0.89300000  0.97820000  0.28090000  1.0
+  Zr  Zr2  1  0.10700000  0.02180000  0.71910000  1.0
+  Zr  Zr3  1  0.72620000  0.91310000  0.95620000  1.0
+  Zr  Zr3  1  0.27380000  0.08690000  0.04380000  1.0
+  C  C4  1  0.00000000  0.00000000  0.00000000  1.0
+  I  I5  1  0.92970000  0.37110000  0.76150000  1.0
+  I  I5  1  0.07030000  0.62890000  0.23850000  1.0
+  I  I6  1  0.84160000  0.72700000  0.54460000  1.0
+  I  I6  1  0.15840000  0.27300000  0.45540000  1.0
+  I  I7  1  0.77840000  0.07780000  0.62180000  1.0
+  I  I7  1  0.22160000  0.92220000  0.37820000  1.0
+  I  I8  1  0.68040000  0.54710000  0.15730000  1.0
+  I  I8  1  0.31960000  0.45290000  0.84270000  1.0
+  I  I9  1  0.62360000  0.84560000  0.18180000  1.0
+  I  I9  1  0.37640000  0.15440000  0.81820000  1.0
+  I  I10  1  0.54180000  0.29580000  0.32070000  1.0
+  I  I10  1  0.45820000  0.70420000  0.67930000  1.0

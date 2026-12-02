@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_DyLu3Zr3AlIr4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.26041353
+_cell_length_b   4.14909995
+_cell_length_c   8.47018794
+_cell_angle_alpha   90.00000108
+_cell_angle_beta   89.24596611
+_cell_angle_gamma   89.99999772
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyLu3Zr3AlIr4
+_chemical_formula_sum   'Dy1 Lu3 Zr3 Al1 Ir4'
+_cell_volume   255.13538214
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.04623322  0.50000001  0.66593164  1.0
+  Lu  Lu1  1  0.46701415  0.00000000  0.17185266  1.0
+  Lu  Lu2  1  0.51421139  0.50000001  0.81847117  1.0
+  Lu  Lu3  1  0.98495483  -0.00000000  0.33893841  1.0
+  Zr  Zr4  1  0.13997421  0.50000001  0.06669185  1.0
+  Zr  Zr5  1  0.63469085  0.49999999  0.44100183  1.0
+  Zr  Zr6  1  0.84984126  -0.00000001  0.93646237  1.0
+  Al  Al7  1  0.36040250  -0.00000001  0.55957830  1.0
+  Ir  Ir8  1  0.23766132  0.00000000  0.87295520  1.0
+  Ir  Ir9  1  0.26665423  0.50000001  0.37456637  1.0
+  Ir  Ir10  1  0.73524568  -0.00000001  0.62806432  1.0
+  Ir  Ir11  1  0.75531637  0.50000001  0.12868587  1.0

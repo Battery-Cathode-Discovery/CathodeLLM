@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.14128037
+_cell_length_b   26.34403594
+_cell_length_c   8.25932850
+_cell_angle_alpha   89.99999461
+_cell_angle_beta   89.99788399
+_cell_angle_gamma   89.99999720
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1553.82868078
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  -0.00000839  0.88158730  0.46937695  1.0
+  Cs  Cs1  1  0.49999157  0.61841270  0.96937695  1.0
+  Cs  Cs2  1  -0.00000838  0.11841269  0.46937695  1.0
+  Cs  Cs3  1  0.49999156  0.38158730  0.96937696  1.0
+  Cs  Cs4  1  -0.00000063  0.74882940  0.98175320  1.0
+  Cs  Cs5  1  0.49999939  0.75117060  0.48175319  1.0
+  Cs  Cs6  1  -0.00000061  0.25117060  0.98175320  1.0
+  Cs  Cs7  1  0.49999939  0.24882940  0.48175318  1.0
+  Cs  Cs8  1  -0.00000215  0.60461113  0.56493805  1.0
+  Cs  Cs9  1  0.49999782  0.89538888  0.06493804  1.0
+  Cs  Cs10  1  -0.00000216  0.39538887  0.56493804  1.0
+  Cs  Cs11  1  0.49999781  0.10461113  0.06493803  1.0
+  Al  Al12  1  0.00001493  0.50000000  -0.04195462  1.0
+  Al  Al13  1  0.50001572  0.00000000  0.45804535  1.0
+  Te  Te14  1  -0.00000021  0.74161060  0.48405154  1.0
+  Te  Te15  1  0.49999980  0.75838939  0.98405155  1.0
+  Te  Te16  1  -0.00000021  0.25838940  0.48405154  1.0
+  Te  Te17  1  0.49999978  0.24161060  0.98405156  1.0
+  Te  Te18  1  -0.00000976  0.00000000  0.17924490  1.0
+  Te  Te19  1  0.49999032  0.50000000  0.67924488  1.0
+  Te  Te20  1  0.00000443  0.50000000  0.26921779  1.0
+  Te  Te21  1  0.50000418  0.00000000  0.76921783  1.0
+  Br  Br22  1  0.00001264  0.00000000  0.61065249  1.0
+  Br  Br23  1  0.50001315  0.50000000  0.11065247  1.0

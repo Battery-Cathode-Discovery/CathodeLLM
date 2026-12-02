@@ -1,0 +1,50 @@
+
+data_Y4Ta2P2O14
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Ta 1.5000 1.4500 0.8200
+ P 2.1900 1.0000 0.5500
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P2_1
+_cell_length_a 5.8030
+_cell_length_b 7.1045
+_cell_length_c 6.8707
+_cell_angle_alpha 90.0000
+_cell_angle_beta 108.8462
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 4
+_chemical_formula_structural Y2TaPO7
+_chemical_formula_sum 'Y4 Ta2 P2 O14'
+_cell_volume 267.5177
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 2 0.0097 0.4969 0.4863 1.0
+ Y Y1 2 0.4724 0.2433 0.8858 1.0
+ Ta Ta2 2 0.0038 0.4998 0.0010 1.0
+ P P3 2 0.4996 0.6114 0.6968 1.0
+ O O4 2 0.0352 0.7149 0.8326 1.0
+ O O5 2 0.0439 0.9462 0.0452 1.0
+ O O6 2 0.1936 0.5465 0.2471 1.0
+ O O7 2 0.2575 0.0261 0.6372 1.0
+ O O8 2 0.3189 0.2435 0.0916 1.0
+ O O9 2 0.3622 0.5455 0.6662 1.0
+ O O10 2 0.4558 0.8405 0.4471 1.0
+

@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Cs2Rb4Zn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.17461433
+_cell_length_b   7.17461423
+_cell_length_c   24.37085734
+_cell_angle_alpha   89.99999997
+_cell_angle_beta   89.99999998
+_cell_angle_gamma   89.99999999
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2Rb4Zn
+_chemical_formula_sum   'Cs4 Rb8 Zn2'
+_cell_volume   1254.49207626
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  -0.00000000  -0.00000000  0.65469869  1.0
+  Cs  Cs1  1  0.00000000  0.00000000  0.34530131  1.0
+  Cs  Cs2  1  0.50000000  0.50000000  0.84530131  1.0
+  Cs  Cs3  1  0.50000000  0.50000000  0.15469869  1.0
+  Rb  Rb4  1  0.00000000  0.00000000  0.85633982  1.0
+  Rb  Rb5  1  -0.00000000  -0.00000000  0.14366018  1.0
+  Rb  Rb6  1  0.50000000  0.50000000  0.64366018  1.0
+  Rb  Rb7  1  0.50000000  0.50000000  0.35633982  1.0
+  Rb  Rb8  1  0.00000000  0.50000000  -0.00000000  1.0
+  Rb  Rb9  1  0.50000000  0.00000000  -0.00000000  1.0
+  Rb  Rb10  1  0.50000000  0.00000000  0.50000000  1.0
+  Rb  Rb11  1  0.00000000  0.50000000  0.50000000  1.0
+  Zn  Zn12  1  -0.00000000  -0.00000000  0.00000000  1.0
+  Zn  Zn13  1  0.50000000  0.50000000  0.50000000  1.0

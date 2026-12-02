@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_ScAlRu2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.95574210
+_cell_length_b   6.90705613
+_cell_length_c   5.38937215
+_cell_angle_alpha   89.99999258
+_cell_angle_beta   90.00001174
+_cell_angle_gamma   89.99999910
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ScAlRu2
+_chemical_formula_sum   'Sc4 Al4 Ru8'
+_cell_volume   258.92538464
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc  Sc0  1  0.97026361  0.25000000  0.36662840  1.0
+  Sc  Sc1  1  0.47026363  0.25000002  0.13337158  1.0
+  Sc  Sc2  1  0.52973637  0.75000000  0.86662840  1.0
+  Sc  Sc3  1  0.02973637  0.75000000  0.63337159  1.0
+  Al  Al4  1  0.90299047  0.75000001  0.13129934  1.0
+  Al  Al5  1  0.40299045  0.74999998  0.36870064  1.0
+  Al  Al6  1  0.59700953  0.25000002  0.63129938  1.0
+  Al  Al7  1  0.09700954  0.25000000  0.86870061  1.0
+  Ru  Ru8  1  0.80823834  0.03985727  0.88302085  1.0
+  Ru  Ru9  1  0.80823836  0.46014276  0.88302085  1.0
+  Ru  Ru10  1  0.30823836  0.46014274  0.61697920  1.0
+  Ru  Ru11  1  0.69176164  0.96014277  0.38302084  1.0
+  Ru  Ru12  1  0.19176166  0.53985724  0.11697917  1.0
+  Ru  Ru13  1  0.69176165  0.53985721  0.38302082  1.0
+  Ru  Ru14  1  0.30823835  0.03985725  0.61697917  1.0
+  Ru  Ru15  1  0.19176167  0.96014275  0.11697916  1.0

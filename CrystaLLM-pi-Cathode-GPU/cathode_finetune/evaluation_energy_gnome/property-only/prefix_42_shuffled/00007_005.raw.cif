@@ -1,0 +1,46 @@
+
+data_Cs4Rb4Ti8Te16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Ti 1.5400 1.4000 0.8517
+ Te 2.1000 1.4000 1.2933
+
+_symmetry_space_group_name_H-M Ama2
+_cell_length_a 8.5274
+_cell_length_b 23.3470
+_cell_length_c 6.9279
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 40
+_chemical_formula_structural CsRb(TiTe2)2
+_chemical_formula_sum 'Cs4 Rb4 Ti8 Te16'
+_cell_volume 1380.7552
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.2500 0.1895 0.3404 1.0
+ Rb Rb1 4 0.2500 0.3838 0.3470 1.0
+ Ti Ti2 4 0.0000 0.0000 0.3829 1.0
+ Ti Ti3 4 0.2500 0.0950 0.8550 1.0
+ Te Te4 8 0.0075 0.3962 0.8243 1.0
+ Te Te5 4 0.2500 0.0044 0.6379 1.0
+ Te Te6 4 0.2500 0.2027 0.8373 1.0
+

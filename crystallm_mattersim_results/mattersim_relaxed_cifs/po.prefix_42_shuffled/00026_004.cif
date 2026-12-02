@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Zr5AlBi5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.83195055
+_cell_length_b   5.85264201
+_cell_length_c   8.47604260
+_cell_angle_alpha   90.00000166
+_cell_angle_beta   109.59972566
+_cell_angle_gamma   89.99999621
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr5AlBi5
+_chemical_formula_sum   'Zr10 Al2 Bi10'
+_cell_volume   599.67493803
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.17055501  0.00000001  0.86544441  1.0
+  Zr  Zr1  1  0.67055501  0.50000001  0.86544444  1.0
+  Zr  Zr2  1  0.82944498  -0.00000003  0.13455556  1.0
+  Zr  Zr3  1  0.32944501  0.50000002  0.13455559  1.0
+  Zr  Zr4  1  0.15577170  -0.00000000  0.30947833  1.0
+  Zr  Zr5  1  0.65577165  0.50000001  0.30947827  1.0
+  Zr  Zr6  1  0.84422833  -0.00000001  0.69052174  1.0
+  Zr  Zr7  1  0.34422837  0.50000004  0.69052183  1.0
+  Zr  Zr8  1  -0.00000003  0.49999998  -0.00000007  1.0
+  Zr  Zr9  1  0.49999998  -0.00000004  -0.00000008  1.0
+  Al  Al10  1  -0.00000003  -0.00000001  -0.00000003  1.0
+  Al  Al11  1  0.49999999  0.49999990  0.00000002  1.0
+  Bi  Bi12  1  0.14627830  0.50000004  0.79364526  1.0
+  Bi  Bi13  1  0.64627829  0.00000002  0.79364524  1.0
+  Bi  Bi14  1  0.85372171  0.50000001  0.20635472  1.0
+  Bi  Bi15  1  0.35372172  0.00000003  0.20635477  1.0
+  Bi  Bi16  1  0.17319029  0.49999999  0.34270295  1.0
+  Bi  Bi17  1  0.67319027  0.00000007  0.34270295  1.0
+  Bi  Bi18  1  0.82680971  0.50000002  0.65729707  1.0
+  Bi  Bi19  1  0.32680972  0.00000005  0.65729706  1.0
+  Bi  Bi20  1  0.00000001  -0.00000004  0.49999999  1.0
+  Bi  Bi21  1  0.50000001  0.49999995  0.49999998  1.0

@@ -1,0 +1,45 @@
+
+data_Li2Nd4Al2Pt4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Li 0.9800 1.4500 0.9000
+ Nd 1.1400 1.8500 1.2765
+ Al 1.6100 1.2500 0.6750
+ Pt 2.2800 1.3500 0.8050
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 7.1837
+_cell_length_b 4.3593
+_cell_length_c 8.1498
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0141
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural LiNd2AlPt2
+_chemical_formula_sum 'Li2 Nd4 Al2 Pt4'
+_cell_volume 255.8752
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Li Li0 2 0.3601 0.2500 0.4380 1.0
+ Nd Nd1 2 0.0392 0.7500 0.3189 1.0
+ Nd Nd2 2 0.4604 0.2500 0.8166 1.0
+ Al Al3 2 0.1379 0.7500 0.9376 1.0
+ Pt Pt4 2 0.2260 0.2500 0.1040 1.0
+ Pt Pt5 2 0.2646 0.7500 0.6216 1.0
+

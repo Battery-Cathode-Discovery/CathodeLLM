@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Rb4Na2DyHoAs4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.20497032
+_cell_length_b   7.11872536
+_cell_length_c   16.25346958
+_cell_angle_alpha   89.99999752
+_cell_angle_beta   90.00000146
+_cell_angle_gamma   90.00000128
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb4Na2DyHoAs4
+_chemical_formula_sum   'Rb8 Na4 Dy2 Ho2 As8'
+_cell_volume   833.64378564
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.75015010  0.28139997  0.68239476  1.0
+  Rb  Rb1  1  0.74984990  0.78139996  0.81760524  1.0
+  Rb  Rb2  1  0.75015010  0.71860004  0.31760524  1.0
+  Rb  Rb3  1  0.24984990  0.71860004  0.68239476  1.0
+  Rb  Rb4  1  0.24984990  0.28139997  0.31760525  1.0
+  Rb  Rb5  1  0.25015011  0.21860004  0.81760524  1.0
+  Rb  Rb6  1  0.74984989  0.21860004  0.18239476  1.0
+  Rb  Rb7  1  0.25015010  0.78139996  0.18239475  1.0
+  Na  Na8  1  -0.00000000  0.00000000  -0.00000000  1.0
+  Na  Na9  1  0.50000000  0.50000001  0.50000000  1.0
+  Na  Na10  1  0.00000000  0.50000000  0.50000000  1.0
+  Na  Na11  1  0.50000000  -0.00000001  -0.00000000  1.0
+  Dy  Dy12  1  -0.00000002  0.50000000  -0.00000001  1.0
+  Dy  Dy13  1  0.50000000  -0.00000000  0.50000001  1.0
+  Ho  Ho14  1  -0.00000000  -0.00000000  0.49999998  1.0
+  Ho  Ho15  1  0.50000001  0.49999999  0.00000000  1.0
+  As  As16  1  0.75076703  0.22303548  0.40655472  1.0
+  As  As17  1  0.74923300  0.72303549  0.09344529  1.0
+  As  As18  1  0.75076701  0.77696452  0.59344529  1.0
+  As  As19  1  0.24923297  0.77696451  0.40655471  1.0
+  As  As20  1  0.24923299  0.22303549  0.59344529  1.0
+  As  As21  1  0.25076702  0.27696451  0.09344529  1.0
+  As  As22  1  0.74923298  0.27696454  0.90655473  1.0
+  As  As23  1  0.25076701  0.72303549  0.90655472  1.0

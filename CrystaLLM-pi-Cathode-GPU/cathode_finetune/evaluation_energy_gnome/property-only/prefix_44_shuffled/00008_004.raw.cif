@@ -1,0 +1,46 @@
+
+data_Cs4Al4V4Br20
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Al 1.6100 1.2500 0.6750
+ V 1.6300 1.3500 0.7775
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 13.5762
+_cell_length_b 7.8065
+_cell_length_c 9.8149
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural CsAlVBr5
+_chemical_formula_sum 'Cs4 Al4 V4 Br20'
+_cell_volume 1042.3535
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.1914 0.2500 0.4200 1.0
+ Al Al1 4 0.0466 0.7500 0.2628 1.0
+ V V2 4 0.0000 0.0000 0.0000 1.0
+ Br Br3 8 0.0547 0.5012 0.7450 1.0
+ Br Br4 4 0.0929 0.7500 0.0406 1.0
+ Br Br5 4 0.1662 0.2500 0.0590 1.0
+ Br Br6 4 0.1895 0.7500 0.4119 1.0
+

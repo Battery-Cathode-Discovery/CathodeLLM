@@ -1,0 +1,51 @@
+
+data_Pr4Al4Ir3Pt1
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Pr 1.1300 1.8500 1.0600
+ Al 1.6100 1.2500 0.6750
+ Ir 2.2000 1.3500 0.7650
+ Pt 2.2800 1.3500 0.8050
+
+_symmetry_space_group_name_H-M Pm
+_cell_length_a 7.0294
+_cell_length_b 4.4405
+_cell_length_c 8.1126
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.2846
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 6
+_chemical_formula_structural Pr4Al4Ir3Pt
+_chemical_formula_sum 'Pr4 Al4 Ir3 Pt1'
+_cell_volume 253.2773
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Pr Pr0 1 0.0346 0.0000 0.6830 1.0
+ Pr Pr1 1 0.4652 0.5000 0.1746 1.0
+ Pr Pr2 1 0.5290 0.0000 0.8214 1.0
+ Pr Pr3 1 0.9635 0.5000 0.3170 1.0
+ Al Al4 1 0.3661 0.0000 0.4366 1.0
+ Al Al5 1 0.6339 0.5000 0.5636 1.0
+ Al Al6 1 0.8716 0.0000 0.0636 1.0
+ Al Al7 1 0.1343 0.5000 0.9384 1.0
+ Ir Ir8 1 0.2287 0.0000 0.1128 1.0
+ Ir Ir9 1 0.2745 0.5000 0.6175 1.0
+ Ir Ir10 1 0.7287 0.0000 0.3801 1.0
+ Pt Pt11 1 0.7743 0.5000 0.8890 1.0
+

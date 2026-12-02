@@ -1,0 +1,44 @@
+
+data_Y8Se12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M Amm2
+_cell_length_a 13.7047
+_cell_length_b 4.0024
+_cell_length_c 9.8806
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 38
+_chemical_formula_structural Y2Se3
+_chemical_formula_sum 'Y8 Se12'
+_cell_volume 544.5399
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 4 0.3157 0.0000 0.7535 1.0
+ Y Y1 2 0.0000 0.0000 0.9989 1.0
+ Y Y2 2 0.5000 0.0000 0.0062 1.0
+ Se Se3 4 0.1337 0.0000 0.3446 1.0
+ Se Se4 4 0.3587 0.0000 0.4581 1.0
+ Se Se5 2 0.0000 0.0000 0.6702 1.0
+ Se Se6 2 0.5000 0.0000 0.7194 1.0
+

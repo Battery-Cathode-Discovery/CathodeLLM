@@ -1,0 +1,45 @@
+
+data_Tb3Nd12Ho9Te24
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Tb 1.1000 1.7500 0.9815
+ Nd 1.1400 1.8500 1.2765
+ Ho 1.2300 1.7500 1.0410
+ Te 2.1000 1.4000 1.2933
+
+_symmetry_space_group_name_H-M R-3m
+_cell_length_a 8.7302
+_cell_length_b 8.7302
+_cell_length_c 22.2376
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 166
+_chemical_formula_structural TbNd4Ho3Te8
+_chemical_formula_sum 'Tb3 Nd12 Ho9 Te24'
+_cell_volume 1468.5479
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Tb Tb0 3 -0.0000 -0.0000 0.0000 1
+ Nd Nd1 9 0.0000 0.5000 0.5000 1
+ Nd Nd2 3 -0.0000 -0.0000 0.5000 1
+ Ho Ho3 9 0.0000 0.5000 0.0000 1
+ Te Te4 18 0.0013 0.5006 0.2547 1
+ Te Te5 6 0.0000 0.0000 0.2554 1
+

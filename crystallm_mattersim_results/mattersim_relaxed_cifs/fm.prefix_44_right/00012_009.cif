@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.06288101
+_cell_length_b   12.06288029
+_cell_length_c   9.31627843
+_cell_angle_alpha   90.00015989
+_cell_angle_beta   90.00000262
+_cell_angle_gamma   120.00000822
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1174.01897793
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.52987632  0.47008987  0.32351480  1.0
+  Cs  Cs1  1  0.05978165  0.52987396  0.82351224  1.0
+  Cs  Cs2  1  0.94021493  0.47009275  0.32351245  1.0
+  Cs  Cs3  1  0.47012228  0.94021255  0.82351372  1.0
+  Cs  Cs4  1  0.52987436  0.05978067  0.32351335  1.0
+  Cs  Cs5  1  0.47009380  0.52987680  0.82351462  1.0
+  Cs  Cs6  1  0.26664523  0.13331624  0.01368440  1.0
+  Cs  Cs7  1  0.13332015  0.26664250  0.51368923  1.0
+  Cs  Cs8  1  0.86667021  0.13331718  0.01369612  1.0
+  Cs  Cs9  1  0.73334748  0.86666755  0.51368638  1.0
+  Cs  Cs10  1  0.13332006  0.86666584  0.51369796  1.0
+  Cs  Cs11  1  0.86667217  0.73334300  0.01369311  1.0
+  Al  Al12  1  0.66666431  0.33332837  0.71777381  1.0
+  Al  Al13  1  0.33333070  0.66666149  0.21777373  1.0
+  Te  Te14  1  0.78917414  0.57834812  0.62034623  1.0
+  Te  Te15  1  0.21082110  0.78917116  0.12034370  1.0
+  Te  Te16  1  0.78917200  0.21081392  0.62034867  1.0
+  Te  Te17  1  0.57835341  0.78916961  0.12035405  1.0
+  Te  Te18  1  0.21081854  0.42163680  0.12035654  1.0
+  Te  Te19  1  0.42163933  0.21081585  0.62035934  1.0
+  Te  Te20  1  0.66666596  0.33332808  0.01239696  1.0
+  Te  Te21  1  0.33332870  0.66666133  0.51239692  1.0
+  Br  Br22  1  -0.00000736  -0.00000678  0.77386082  1.0
+  Br  Br23  1  0.00000054  -0.00000688  0.27386084  1.0

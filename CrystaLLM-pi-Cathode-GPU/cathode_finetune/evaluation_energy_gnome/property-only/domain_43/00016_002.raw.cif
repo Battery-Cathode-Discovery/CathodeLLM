@@ -1,0 +1,47 @@
+
+data_Y36Al3Cu9Pd12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Al 1.6100 1.2500 0.6750
+ Cu 1.9000 1.3500 0.8200
+ Pd 2.2000 1.4000 0.8462
+
+_symmetry_space_group_name_H-M R3m
+_cell_length_a 9.5904
+_cell_length_b 9.5904
+_cell_length_c 23.3474
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 160
+_chemical_formula_structural Y12AlCu3Pd4
+_chemical_formula_sum 'Y36 Al3 Cu9 Pd12'
+_cell_volume 1863.4268
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 9 0.0470 0.5235 0.8823 1.0
+ Y Y1 9 0.0755 0.5378 0.7301 1.0
+ Y Y2 9 0.0828 0.5414 0.4784 1.0
+ Y Y3 9 0.2077 0.4154 0.6041 1.0
+ Al Al4 3 0.0000 0.0000 0.3537 1.0
+ Cu Cu5 9 0.1922 0.3844 0.9519 1.0
+ Pd Pd6 9 0.1906 0.3812 0.2069 1.0
+ Pd Pd7 3 0.0000 0.0000 0.1518 1.0
+

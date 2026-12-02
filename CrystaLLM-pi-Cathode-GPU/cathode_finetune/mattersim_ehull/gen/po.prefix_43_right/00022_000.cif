@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_NaY(MoSe3)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.44550000
+_cell_length_b   6.54290000
+_cell_length_c   10.38630000
+_cell_angle_alpha   89.93850000
+_cell_angle_beta   89.96360000
+_cell_angle_gamma   89.99920000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaY(MoSe3)4
+_chemical_formula_sum   'Na1 Y1 Mo4 Se12'
+_cell_volume   438.01342353
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.00310000  0.04820000  0.75380000  1.0
+  Y  Y1  1  0.49580000  0.43850000  0.25060000  1.0
+  Mo  Mo2  1  0.49970000  0.99950000  0.49990000  1.0
+  Mo  Mo3  1  0.50000000  0.00030000  0.00010000  1.0
+  Mo  Mo4  1  0.99970000  0.56150000  0.49950000  1.0
+  Mo  Mo5  1  0.99990000  0.43950000  0.00150000  1.0
+  Se  Se6  1  0.12870000  0.37930000  0.76510000  1.0
+  Se  Se7  1  0.18450000  0.19000000  0.44780000  1.0
+  Se  Se8  1  0.18620000  0.69090000  0.04840000  1.0
+  Se  Se9  1  0.31040000  0.69040000  0.44720000  1.0
+  Se  Se10  1  0.31430000  0.19260000  0.05250000  1.0
+  Se  Se11  1  0.37210000  0.87610000  0.73510000  1.0
+  Se  Se12  1  0.62740000  0.12380000  0.26410000  1.0
+  Se  Se13  1  0.68490000  0.30910000  0.55160000  1.0
+  Se  Se14  1  0.68630000  0.30960000  0.94750000  1.0
+  Se  Se15  1  0.81540000  0.80910000  0.55170000  1.0
+  Se  Se16  1  0.82160000  0.80950000  0.95110000  1.0
+  Se  Se17  1  0.87290000  0.62030000  0.23600000  1.0

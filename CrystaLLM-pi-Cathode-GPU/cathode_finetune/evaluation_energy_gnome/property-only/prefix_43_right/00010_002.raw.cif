@@ -1,0 +1,43 @@
+
+data_Li2Mn6As6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Li 0.9800 1.4500 0.9000
+ Mn 1.5500 1.4000 0.8775
+ As 2.1800 1.1500 0.6600
+
+_symmetry_space_group_name_H-M Amm2
+_cell_length_a 19.9081
+_cell_length_b 3.9309
+_cell_length_c 8.4784
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 38
+_chemical_formula_structural Li(MnAs)3
+_chemical_formula_sum 'Li2 Mn6 As6'
+_cell_volume 674.5426
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Li Li0 2 0.0000 0.0000 0.5388 1.0
+ Mn Mn1 4 0.1014 0.0000 0.1391 1.0
+ Mn Mn2 2 0.0000 0.0000 0.8350 1.0
+ As As3 4 0.1232 0.0000 0.7942 1.0
+ As As4 2 0.0000 0.0000 0.2177 1.0
+

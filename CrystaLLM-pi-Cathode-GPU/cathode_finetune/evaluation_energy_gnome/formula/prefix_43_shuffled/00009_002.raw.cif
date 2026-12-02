@@ -1,0 +1,49 @@
+
+data_Lu20Al2Pb10S4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Lu 1.2700 1.7500 1.0010
+ Al 1.6100 1.2500 0.6750
+ Pb 2.3300 1.8000 1.1225
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M Amm2
+_cell_length_a 6.4999
+_cell_length_b 15.0180
+_cell_length_c 8.7262
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 38
+_chemical_formula_structural Lu10AlPb5S2
+_chemical_formula_sum 'Lu20 Al2 Pb10 S4'
+_cell_volume 852.1328
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Lu Lu0 8 0.2524 0.1701 0.4974 1.0
+ Lu Lu1 4 0.0000 0.1210 0.8742 1.0
+ Lu Lu2 4 0.5000 0.1247 0.1263 1.0
+ Lu Lu3 2 0.0000 0.0000 0.2483 1.0
+ Lu Lu4 2 0.5000 0.0000 0.7528 1.0
+ Al Al5 2 0.5000 0.0000 0.3985 1.0
+ Pb Pb6 4 0.0000 0.1972 0.1971 1.0
+ Pb Pb7 4 0.5000 0.1974 0.8029 1.0
+ Pb Pb8 2 0.0000 0.0000 0.6044 1.0
+ S S9 4 0.2506 0.0000 0.0033 1.0
+

@@ -1,0 +1,45 @@
+
+data_Y36Er18Al3Pt21
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Er 1.2400 1.7500 1.0300
+ Al 1.6100 1.2500 0.6750
+ Pt 2.2800 1.3500 0.8050
+
+_symmetry_space_group_name_H-M R-3
+_cell_length_a 14.6782
+_cell_length_b 14.6782
+_cell_length_c 8.6367
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 148
+_chemical_formula_structural Y12Er6AlPt7
+_chemical_formula_sum 'Y36 Er18 Al3 Pt21'
+_cell_volume 1611.8087
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 18 0.0322 0.5866 0.1713 1.0
+ Y Y1 18 0.0346 0.1636 0.3049 1.0
+ Er Er2 18 0.0329 0.2601 0.9376 1.0
+ Al Al3 3 0.0000 0.0000 0.0000 1.0
+ Pt Pt4 18 0.0434 0.2074 0.5939 1.0
+ Pt Pt5 3 0.0000 0.0000 0.5000 1.0
+

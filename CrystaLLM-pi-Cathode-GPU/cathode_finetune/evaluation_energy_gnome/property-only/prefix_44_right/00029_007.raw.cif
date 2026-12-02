@@ -1,0 +1,51 @@
+
+data_Y10C2Se14
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ C 2.5500 0.7000 0.3000
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 11.3627
+_cell_length_b 3.9494
+_cell_length_c 17.0864
+_cell_angle_alpha 90.0000
+_cell_angle_beta 108.3583
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural Y5CSe7
+_chemical_formula_sum 'Y10 C2 Se14'
+_cell_volume 736.0549
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 2 0.0200 0.7500 0.6420 1.0
+ Y Y1 2 0.0776 0.2500 0.1517 1.0
+ Y Y2 2 0.1595 0.7500 0.9708 1.0
+ Y Y3 2 0.3669 0.2500 0.3369 1.0
+ Y Y4 2 0.4609 0.7500 0.1013 1.0
+ C C5 2 0.1718 0.2500 0.9044 1.0
+ Se Se6 2 0.0971 0.2500 0.7542 1.0
+ Se Se7 2 0.1483 0.7500 0.4339 1.0
+ Se Se8 2 0.2295 0.2500 0.0696 1.0
+ Se Se9 2 0.3099 0.7500 0.6233 1.0
+ Se Se10 2 0.3569 0.2500 0.8926 1.0
+ Se Se11 2 0.4057 0.2500 0.2272 1.0
+ Se Se12 2 0.4779 0.7500 0.4234 1.0
+

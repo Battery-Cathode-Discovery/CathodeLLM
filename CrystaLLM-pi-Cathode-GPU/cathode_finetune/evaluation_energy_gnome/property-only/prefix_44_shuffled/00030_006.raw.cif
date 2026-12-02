@@ -1,0 +1,48 @@
+
+data_Y18Sc3Al3Hg3
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Sc 1.3600 1.6000 0.8850
+ Al 1.6100 1.2500 0.6750
+ Hg 2.0000 1.5000 1.2450
+
+_symmetry_space_group_name_H-M R3m
+_cell_length_a 5.2342
+_cell_length_b 5.2342
+_cell_length_c 26.2445
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 160
+_chemical_formula_structural Y6ScAlHg
+_chemical_formula_sum 'Y18 Sc3 Al3 Hg3'
+_cell_volume 623.3479
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 3 0.0000 0.0000 0.3007 1.0
+ Y Y1 3 0.0000 0.0000 0.4851 1.0
+ Y Y2 3 0.0000 0.0000 0.5235 1.0
+ Y Y3 3 0.0000 0.0000 0.7429 1.0
+ Y Y4 3 0.0000 0.0000 0.9770 1.0
+ Y Y5 3 0.0000 0.0000 0.8673 1.0
+ Sc Sc6 3 0.0000 0.0000 0.1321 1.0
+ Al Al7 3 0.0000 0.0000 0.3932 1.0
+ Hg Hg8 3 0.0000 0.0000 0.6071 1.0
+

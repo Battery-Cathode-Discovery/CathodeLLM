@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_RbTb(VSe2)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.54621788
+_cell_length_b   7.54621728
+_cell_length_c   17.75803613
+_cell_angle_alpha   89.99999634
+_cell_angle_beta   89.99975780
+_cell_angle_gamma   120.00002107
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbTb(VSe2)3
+_chemical_formula_sum   'Rb2 Tb2 V6 Se12'
+_cell_volume   875.75801536
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  -0.00000006  -0.00000005  0.00000002  1.0
+  Rb  Rb1  1  0.00000004  0.00000006  0.49999999  1.0
+  Tb  Tb2  1  -0.00000001  0.00000002  0.74999998  1.0
+  Tb  Tb3  1  -0.00000013  -0.00000010  0.25000000  1.0
+  V  V4  1  0.58862922  0.12632896  0.24999996  1.0
+  V  V5  1  0.46230033  0.58862949  0.75000008  1.0
+  V  V6  1  0.87367095  0.46230021  0.25000017  1.0
+  V  V7  1  0.41137079  0.87367100  0.75000014  1.0
+  V  V8  1  0.12632910  0.53769987  0.74999979  1.0
+  V  V9  1  0.53769966  0.41137068  0.24999987  1.0
+  Se  Se10  1  0.65091422  -0.13187436  0.84569904  1.0
+  Se  Se11  1  0.78278746  0.65091446  0.34569898  1.0
+  Se  Se12  1  1.13187579  0.78279019  0.65430097  1.0
+  Se  Se13  1  0.34908591  1.13187442  0.15430098  1.0
+  Se  Se14  1  0.65091664  -0.13187329  0.65430116  1.0
+  Se  Se15  1  0.78279080  0.65091587  0.15430110  1.0
+  Se  Se16  1  -0.13187240  0.21721155  0.15430111  1.0
+  Se  Se17  1  0.21721255  0.34908554  0.65430103  1.0
+  Se  Se18  1  1.13187221  0.78278833  0.84569886  1.0
+  Se  Se19  1  0.34908339  1.13187315  0.34569886  1.0
+  Se  Se20  1  0.21720928  0.34908447  0.84569893  1.0
+  Se  Se21  1  -0.13187576  0.21720953  0.34569899  1.0

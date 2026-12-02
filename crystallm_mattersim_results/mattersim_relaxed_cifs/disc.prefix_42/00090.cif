@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Rb2NaSc(SbSe2)6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.26508043
+_cell_length_b   10.26507020
+_cell_length_c   7.69158063
+_cell_angle_alpha   90.00005703
+_cell_angle_beta   89.99999135
+_cell_angle_gamma   120.00005535
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2NaSc(SbSe2)6
+_chemical_formula_sum   'Rb2 Na1 Sc1 Sb6 Se12'
+_cell_volume   701.89195845
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.66666662  0.33333328  0.12859141  1.0
+  Rb  Rb1  1  0.33333337  0.66666662  0.87140862  1.0
+  Na  Na2  1  -0.00000002  0.00000004  0.49999997  1.0
+  Sc  Sc3  1  0.00000003  0.00000001  -0.00000000  1.0
+  Sb  Sb4  1  0.85629844  0.58353084  0.61312531  1.0
+  Sb  Sb5  1  0.41646915  0.27276756  0.61312542  1.0
+  Sb  Sb6  1  0.58353082  0.72723250  0.38687464  1.0
+  Sb  Sb7  1  0.27276756  0.85629829  0.38687459  1.0
+  Sb  Sb8  1  0.14370153  0.41646916  0.38687473  1.0
+  Sb  Sb9  1  0.72723240  0.14370175  0.61312555  1.0
+  Se  Se10  1  0.94367195  0.17931575  0.22538129  1.0
+  Se  Se11  1  0.82068419  0.76435614  0.22538144  1.0
+  Se  Se12  1  0.17931576  0.23564382  0.77461865  1.0
+  Se  Se13  1  0.76435616  0.94367199  0.77461862  1.0
+  Se  Se14  1  0.05632811  0.82068433  0.77461855  1.0
+  Se  Se15  1  0.23564381  0.05632802  0.22538135  1.0
+  Se  Se16  1  0.91488269  0.39230239  0.78259595  1.0
+  Se  Se17  1  0.60769780  0.52258039  0.78259572  1.0
+  Se  Se18  1  0.39230229  0.47741964  0.21740438  1.0
+  Se  Se19  1  0.52258024  0.91488268  0.21740409  1.0
+  Se  Se20  1  0.08511744  0.60769768  0.21740391  1.0
+  Se  Se21  1  0.47741967  0.08511714  0.78259583  1.0

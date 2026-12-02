@@ -1,0 +1,57 @@
+
+data_Cs4Na12Ti4O16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Na 0.9300 1.8000 1.1600
+ Ti 1.5400 1.4000 0.8517
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 8.3334
+_cell_length_b 8.3644
+_cell_length_c 8.4426
+_cell_angle_alpha 88.0775
+_cell_angle_beta 88.0873
+_cell_angle_gamma 89.7860
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural CsNa3TiO4
+_chemical_formula_sum 'Cs4 Na12 Ti4 O16'
+_cell_volume 586.1300
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.0168 0.7550 0.0670 1.0
+ Cs Cs1 2 0.4811 0.7492 0.3542 1.0
+ Na Na2 2 0.0221 0.7433 0.5896 1.0
+ Na Na3 2 0.1946 0.4910 0.3884 1.0
+ Na Na4 2 0.1980 0.0097 0.3913 1.0
+ Na Na5 2 0.2158 0.4944 0.8345 1.0
+ Na Na6 2 0.3125 0.9890 0.8828 1.0
+ Na Na7 2 0.4801 0.2507 0.1013 1.0
+ Ti Ti8 2 0.2409 0.2491 0.1793 1.0
+ Ti Ti9 2 0.2636 0.7504 0.6749 1.0
+ O O10 2 0.0329 0.2542 0.3244 1.0
+ O O11 2 0.1875 0.5612 0.1240 1.0
+ O O12 2 0.2172 0.9368 0.6219 1.0
+ O O13 2 0.2286 0.2460 0.9302 1.0
+ O O14 2 0.2723 0.7537 0.9163 1.0
+ O O15 2 0.2835 0.2451 0.4098 1.0
+ O O16 2 0.2924 0.5566 0.5999 1.0
+ O O17 2 0.4724 0.7471 0.7661 1.0
+

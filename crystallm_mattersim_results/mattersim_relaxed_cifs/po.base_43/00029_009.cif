@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_La4Tb5Tm3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   17.07405636
+_cell_length_b   6.81713520
+_cell_length_c   9.26653596
+_cell_angle_alpha   65.45981606
+_cell_angle_beta   114.33270093
+_cell_angle_gamma   81.45454867
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La4Tb5Tm3
+_chemical_formula_sum   'La8 Tb10 Tm6'
+_cell_volume   824.81348246
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.09401832  0.00085055  0.94886653  1.0
+  La  La1  1  0.59401831  0.50085058  0.94886652  1.0
+  La  La2  1  0.90598168  -0.00085053  0.05113347  1.0
+  La  La3  1  0.40598168  0.49914945  0.05113347  1.0
+  La  La4  1  0.28592346  -0.04487789  0.40276780  1.0
+  La  La5  1  0.78592345  0.45512210  0.40276779  1.0
+  La  La6  1  0.71407655  0.04487786  0.59723221  1.0
+  La  La7  1  0.21407655  0.54487788  0.59723221  1.0
+  Tb  Tb8  1  0.07766758  0.42889621  0.22744938  1.0
+  Tb  Tb9  1  0.57766758  -0.07110378  0.22744937  1.0
+  Tb  Tb10  1  0.92233242  0.57110379  0.77255064  1.0
+  Tb  Tb11  1  0.42233242  0.07110379  0.77255063  1.0
+  Tb  Tb12  1  0.15696342  0.49257683  0.91977366  1.0
+  Tb  Tb13  1  0.65696341  -0.00742317  0.91977364  1.0
+  Tb  Tb14  1  0.84303659  0.50742318  0.08022635  1.0
+  Tb  Tb15  1  0.34303658  0.00742316  0.08022633  1.0
+  Tb  Tb16  1  -0.00000000  0.00000002  0.50000000  1.0
+  Tb  Tb17  1  0.50000000  0.50000001  0.50000001  1.0
+  Tm  Tm18  1  0.20859597  0.00191574  0.69710026  1.0
+  Tm  Tm19  1  0.70859597  0.50191574  0.69710026  1.0
+  Tm  Tm20  1  0.79140402  -0.00191574  0.30289973  1.0
+  Tm  Tm21  1  0.29140404  0.49808426  0.30289975  1.0
+  Tm  Tm22  1  0.00000000  0.49999998  0.49999999  1.0
+  Tm  Tm23  1  0.50000000  -0.00000001  0.49999999  1.0

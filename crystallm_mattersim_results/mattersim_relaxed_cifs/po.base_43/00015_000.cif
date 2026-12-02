@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiTi2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.75664785
+_cell_length_b   15.27846500
+_cell_length_c   4.75253496
+_cell_angle_alpha   90.00000553
+_cell_angle_beta   90.00000271
+_cell_angle_gamma   90.00000169
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTi2
+_chemical_formula_sum   'Li4 Ti8'
+_cell_volume   200.16416742
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.11522602  0.75000000  1.0
+  Li  Li1  1  0.50000000  0.88477397  0.24999999  1.0
+  Li  Li2  1  -0.00000001  0.38477398  0.24999999  1.0
+  Li  Li3  1  -0.00000001  0.61522602  0.75000002  1.0
+  Ti  Ti4  1  0.50000001  0.44492151  0.75000000  1.0
+  Ti  Ti5  1  0.50000000  0.55507850  0.25000000  1.0
+  Ti  Ti6  1  0.00000001  0.05507850  0.25000000  1.0
+  Ti  Ti7  1  -0.00000002  0.94492150  0.75000000  1.0
+  Ti  Ti8  1  0.49999999  0.22264043  0.25000001  1.0
+  Ti  Ti9  1  0.50000001  0.77735958  0.75000001  1.0
+  Ti  Ti10  1  0.00000000  0.27735957  0.75000000  1.0
+  Ti  Ti11  1  0.00000001  0.72264043  0.24999999  1.0

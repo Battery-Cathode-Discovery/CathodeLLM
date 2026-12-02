@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_KLiNiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.40916727
+_cell_length_b   10.15571624
+_cell_length_c   5.33563821
+_cell_angle_alpha   90.00000268
+_cell_angle_beta   90.00000866
+_cell_angle_gamma   90.00000435
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KLiNiO3
+_chemical_formula_sum   'K4 Li4 Ni4 O12'
+_cell_volume   293.10777770
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.50000000  0.23061754  0.25000000  1.0
+  K  K1  1  0.50000000  0.76938246  0.74999999  1.0
+  K  K2  1  0.00000000  0.26938247  0.75000000  1.0
+  K  K3  1  -0.00000000  0.73061754  0.25000000  1.0
+  Li  Li4  1  0.50000001  0.07889134  0.75000000  1.0
+  Li  Li5  1  0.50000000  0.92110865  0.25000000  1.0
+  Li  Li6  1  -0.00000000  0.42110866  0.25000000  1.0
+  Li  Li7  1  0.00000000  0.57889134  0.75000001  1.0
+  Ni  Ni8  1  0.50000000  0.45390105  0.74999999  1.0
+  Ni  Ni9  1  0.50000000  0.54609895  0.24999999  1.0
+  Ni  Ni10  1  0.00000001  0.04609896  0.24999999  1.0
+  Ni  Ni11  1  -0.00000002  0.95390105  0.75000003  1.0
+  O  O12  1  0.73247771  0.50000001  0.00000002  1.0
+  O  O13  1  0.26752228  0.50000001  0.49999998  1.0
+  O  O14  1  0.26752231  0.49999999  0.00000002  1.0
+  O  O15  1  0.76752228  0.00000001  0.49999999  1.0
+  O  O16  1  0.76752227  -0.00000001  -0.00000001  1.0
+  O  O17  1  0.23247773  0.00000001  0.00000001  1.0
+  O  O18  1  0.23247771  0.00000000  0.50000000  1.0
+  O  O19  1  0.73247771  0.49999999  0.50000000  1.0
+  O  O20  1  0.50000000  0.27338366  0.75000000  1.0
+  O  O21  1  0.50000000  0.72661634  0.25000000  1.0
+  O  O22  1  0.00000000  0.22661634  0.25000000  1.0
+  O  O23  1  -0.00000001  0.77338364  0.75000000  1.0

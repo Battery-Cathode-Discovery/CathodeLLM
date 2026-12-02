@@ -1,0 +1,42 @@
+
+data_Ca24Ni40H96
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Ni 1.9100 1.3500 0.7400
+ H 2.2000 0.2500 0.0000
+
+_symmetry_space_group_name_H-M Ia-3d
+_cell_length_a 11.0910
+_cell_length_b 11.0910
+_cell_length_c 11.0910
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 230
+_chemical_formula_structural Ca3Ni5H12
+_chemical_formula_sum 'Ca24 Ni40 H96'
+_cell_volume 1364.7599
+_cell_formula_units_Z 8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 24 0.0000 0.2500 0.1250 1.0
+ Ni Ni1 24 0.0000 0.2500 0.3750 1.0
+ Ni Ni2 16 0.0000 0.0000 0.0000 1.0
+ H H3 96 0.0406 0.1312 0.9585 1.0
+

@@ -1,0 +1,43 @@
+
+data_Dy2Y2Ir2O12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Dy 1.2200 1.7500 1.1310
+ Y 1.2200 1.8000 1.0400
+ Ir 2.2000 1.3500 0.7650
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-31c
+_cell_length_a 5.4811
+_cell_length_b 5.4811
+_cell_length_c 9.5426
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 163
+_chemical_formula_structural DyYIrO6
+_chemical_formula_sum 'Dy2 Y2 Ir2 O12'
+_cell_volume 248.5064
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Dy Dy0 2 0.0000 0.0000 0.0000 1.0
+ Y Y1 2 0.3333 0.6667 0.2500 1.0
+ Ir Ir2 2 0.3333 0.6667 0.7500 1.0
+ O O3 12 0.0423 0.3682 0.6346 1.0
+

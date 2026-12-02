@@ -1,0 +1,49 @@
+
+data_Cs4Cr4Fe8P12O48
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Cr 1.6600 1.4000 0.9400
+ Fe 1.8300 1.4000 0.8525
+ P 2.1900 1.0000 0.5500
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P2_13
+_cell_length_a 9.8626
+_cell_length_b 9.8626
+_cell_length_c 9.8626
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 198
+_chemical_formula_structural CsCrFe2(PO4)3
+_chemical_formula_sum 'Cs4 Cr4 Fe8 P12 O48'
+_cell_volume 959.3437
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0643 0.9357 0.4357 1.0
+ Cr Cr1 4 0.1732 0.6732 0.8268 1.0
+ Fe Fe2 4 0.0925 0.0925 0.0925 1.0
+ Fe Fe3 4 0.1644 0.3356 0.6644 1.0
+ P P4 12 0.0440 0.7762 0.1169 1.0
+ O O5 12 0.0018 0.4236 0.7630 1.0
+ O O6 12 0.0039 0.9255 0.1851 1.0
+ O O7 12 0.0244 0.1975 0.7347 1.0
+ O O8 12 0.0965 0.1968 0.2639 1.0
+

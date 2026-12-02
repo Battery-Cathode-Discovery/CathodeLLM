@@ -1,0 +1,56 @@
+
+data_Na4Li4Mn2V2F16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Na 0.9300 1.8000 1.1600
+ Li 0.9800 1.4500 0.9000
+ Mn 1.5500 1.4000 0.8775
+ V 1.6300 1.3500 0.7775
+ F 3.9800 0.5000 0.7050
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 5.5237
+_cell_length_b 7.7523
+_cell_length_c 7.9306
+_cell_angle_alpha 90.5023
+_cell_angle_beta 90.4126
+_cell_angle_gamma 90.1212
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Na2Li2MnVF8
+_chemical_formula_sum 'Na4 Li4 Mn2 V2 F16'
+_cell_volume 341.0785
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Na Na0 2 0.0146 0.7550 0.4322 1.0
+ Na Na1 2 0.4865 0.7552 0.9176 1.0
+ Li Li2 2 0.2508 0.0808 0.8131 1.0
+ Li Li3 2 0.2527 0.5736 0.1855 1.0
+ Mn Mn4 1 0.0000 0.0000 0.0000 1.0
+ Mn Mn5 1 0.5000 0.5000 0.5000 1.0
+ V V6 1 0.0000 0.5000 0.0000 1.0
+ V V7 1 0.5000 0.0000 0.5000 1.0
+ F F8 2 0.0504 0.5584 0.7428 1.0
+ F F9 2 0.1441 0.2572 0.9535 1.0
+ F F10 2 0.1597 0.0557 0.2487 1.0
+ F F11 2 0.2167 0.7462 0.0614 1.0
+ F F12 2 0.2815 0.0516 0.5591 1.0
+ F F13 2 0.3286 0.4417 0.0543 1.0
+ F F14 2 0.3405 0.4413 0.4264 1.0
+ F F15 2 0.4366 0.7500 0.3786 1.0
+

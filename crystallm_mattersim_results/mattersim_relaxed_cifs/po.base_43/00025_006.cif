@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LaPr2(GaCu2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.59637370
+_cell_length_b   4.27979016
+_cell_length_c   8.46427909
+_cell_angle_alpha   89.99999660
+_cell_angle_beta   100.30026577
+_cell_angle_gamma   90.00000547
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaPr2(GaCu2)2
+_chemical_formula_sum   'La2 Pr4 Ga4 Cu8'
+_cell_volume   377.67105980
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.00000002  0.00000001  -0.00000000  1.0
+  La  La1  1  0.50000000  0.50000001  -0.00000000  1.0
+  Pr  Pr2  1  0.12576231  0.50000001  0.38357185  1.0
+  Pr  Pr3  1  0.62576230  -0.00000001  0.38357184  1.0
+  Pr  Pr4  1  0.87423770  0.49999999  0.61642817  1.0
+  Pr  Pr5  1  0.37423770  -0.00000003  0.61642816  1.0
+  Ga  Ga6  1  0.18034073  0.49999999  0.77613206  1.0
+  Ga  Ga7  1  0.68034072  0.00000001  0.77613206  1.0
+  Ga  Ga8  1  0.81965927  0.50000000  0.22386793  1.0
+  Ga  Ga9  1  0.31965927  -0.00000001  0.22386794  1.0
+  Cu  Cu10  1  0.08396677  0.00000000  0.63981221  1.0
+  Cu  Cu11  1  0.58396676  0.50000000  0.63981221  1.0
+  Cu  Cu12  1  0.91603324  0.00000001  0.36018779  1.0
+  Cu  Cu13  1  0.41603323  0.50000000  0.36018778  1.0
+  Cu  Cu14  1  0.23785648  0.50000000  0.08197477  1.0
+  Cu  Cu15  1  0.73785648  0.00000001  0.08197478  1.0
+  Cu  Cu16  1  0.76214352  0.50000000  0.91802523  1.0
+  Cu  Cu17  1  0.26214352  0.00000001  0.91802523  1.0

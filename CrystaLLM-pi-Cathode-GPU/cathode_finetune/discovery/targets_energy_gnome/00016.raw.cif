@@ -1,0 +1,44 @@
+
+data_Cs2Rb2Hf2Te6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Hf 1.3000 1.5500 0.8500
+ Te 2.1000 1.4000 1.2933
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 8.4157
+_cell_length_b 7.7598
+_cell_length_c 8.8527
+_cell_angle_alpha 90.0000
+_cell_angle_beta 109.7496
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural CsRbHfTe3
+_chemical_formula_sum 'Cs2 Rb2 Hf2 Te6'
+_cell_volume 543.8077
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.1728 0.2500 0.4844 1.0
+ Rb Rb1 2 0.4953 0.7500 0.8259 1.0
+ Hf Hf2 2 0.0811 0.7500 0.0958 1.0
+ Te Te3 4 0.1596 0.5006 0.8884 1.0
+ Te Te4 2 0.3405 0.7500 0.3777 1.0
+

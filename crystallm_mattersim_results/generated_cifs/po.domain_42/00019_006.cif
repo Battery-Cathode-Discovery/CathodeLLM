@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Cs2RbCd2O4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   14.23580000
+_cell_length_b   3.88550000
+_cell_length_c   10.17350000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   133.21920000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2RbCd2O4
+_chemical_formula_sum   'Cs4 Rb2 Cd4 O8'
+_cell_volume   410.08256731
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.17180000  0.00000000  0.77580000  1.0
+  Cs  Cs0  1  0.67180000  0.50000000  0.77580000  1.0
+  Cs  Cs0  1  0.82820000  0.00000000  0.22420000  1.0
+  Cs  Cs0  1  0.32820000  0.50000000  0.22420000  1.0
+  Rb  Rb1  1  0.00000000  0.00000000  0.00000000  1.0
+  Rb  Rb1  1  0.50000000  0.50000000  0.00000000  1.0
+  Cd  Cd2  1  0.12940000  0.50000000  0.37790000  1.0
+  Cd  Cd2  1  0.62940000  0.00000000  0.37790000  1.0
+  Cd  Cd2  1  0.87060000  0.50000000  0.62210000  1.0
+  Cd  Cd2  1  0.37060000  0.00000000  0.62210000  1.0
+  O  O3  1  0.06940000  0.50000000  0.84530000  1.0
+  O  O3  1  0.56940000  0.00000000  0.84530000  1.0
+  O  O3  1  0.93060000  0.50000000  0.15470000  1.0
+  O  O3  1  0.43060000  0.00000000  0.15470000  1.0
+  O  O4  1  0.23140000  0.00000000  0.34780000  1.0
+  O  O4  1  0.73140000  0.50000000  0.34780000  1.0
+  O  O4  1  0.76860000  0.00000000  0.65220000  1.0
+  O  O4  1  0.26860000  0.50000000  0.65220000  1.0

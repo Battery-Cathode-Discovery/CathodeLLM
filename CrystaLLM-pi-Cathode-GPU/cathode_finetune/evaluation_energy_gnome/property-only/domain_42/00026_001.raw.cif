@@ -1,0 +1,53 @@
+
+data_K2Nb6Ni1Br18
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ K 0.8200 2.2000 1.5200
+ Nb 1.6000 1.4500 0.8200
+ Ni 1.9100 1.3500 0.7400
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 10.1462
+_cell_length_b 10.2213
+_cell_length_c 10.3272
+_cell_angle_alpha 118.1341
+_cell_angle_beta 100.2005
+_cell_angle_gamma 104.1252
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural K2Nb6NiBr18
+_chemical_formula_sum 'K2 Nb6 Ni1 Br18'
+_cell_volume 848.7971
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ K K0 2 0.3216 0.7723 0.4342 1.0
+ Nb Nb1 2 0.1331 0.3670 0.3775 1.0
+ Nb Nb2 2 0.1391 0.5324 0.7531 1.0
+ Nb Nb3 2 0.1444 0.2508 0.7024 1.0
+ Ni Ni4 1 0.0000 0.0000 0.5000 1.0
+ Br Br5 2 0.0044 0.7114 0.4115 1.0
+ Br Br6 2 0.0058 0.6092 0.1974 1.0
+ Br Br7 2 0.0128 0.9008 0.7102 1.0
+ Br Br8 2 0.2930 0.1266 0.4721 1.0
+ Br Br9 2 0.3178 0.9103 0.1180 1.0
+ Br Br10 2 0.3199 0.2954 0.2062 1.0
+ Br Br11 2 0.3206 0.5154 0.5997 1.0
+ Br Br12 2 0.3241 0.5159 0.0038 1.0
+ Br Br13 2 0.3293 0.1188 0.8142 1.0
+

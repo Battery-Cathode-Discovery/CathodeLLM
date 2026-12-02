@@ -1,0 +1,47 @@
+
+data_Rb8V4Tc4S20
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ V 1.6300 1.3500 0.7775
+ Tc 1.9000 1.3500 0.7417
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 16.2787
+_cell_length_b 7.1191
+_cell_length_c 9.0802
+_cell_angle_alpha 90.0000
+_cell_angle_beta 110.2161
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Rb2VTcS5
+_chemical_formula_sum 'Rb8 V4 Tc4 S20'
+_cell_volume 975.5027
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 4 0.1047 0.5000 0.3022 1.0
+ Rb Rb1 4 0.2016 0.0000 0.8024 1.0
+ V V2 4 0.0000 0.2515 0.5000 1.0
+ Tc Tc3 4 0.0000 0.2522 0.0000 1.0
+ S S4 8 0.0902 0.2295 0.8818 1.0
+ S S5 4 0.0708 0.0000 0.3880 1.0
+ S S6 4 0.0702 0.5000 0.6782 1.0
+ S S7 4 0.2489 0.0000 0.2884 1.0
+

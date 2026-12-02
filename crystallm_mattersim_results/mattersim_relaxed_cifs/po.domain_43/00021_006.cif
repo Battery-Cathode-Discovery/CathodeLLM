@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_K3RbNi2Br9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.29183362
+_cell_length_b   7.29183440
+_cell_length_c   11.24601428
+_cell_angle_alpha   90.00000645
+_cell_angle_beta   89.99999041
+_cell_angle_gamma   120.00001700
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3RbNi2Br9
+_chemical_formula_sum   'K3 Rb1 Ni2 Br9'
+_cell_volume   517.84851527
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.33333334  0.66666669  0.75519134  1.0
+  K  K1  1  0.66666664  0.33333330  0.24480866  1.0
+  K  K2  1  0.00000001  0.00000000  -0.00000002  1.0
+  Rb  Rb3  1  -0.00000004  -0.00000002  0.50000004  1.0
+  Ni  Ni4  1  0.33333338  0.66666672  0.14178243  1.0
+  Ni  Ni5  1  0.66666666  0.33333339  0.85821756  1.0
+  Br  Br6  1  0.17025992  0.82973998  0.26126206  1.0
+  Br  Br7  1  0.17025999  0.34052008  0.26126199  1.0
+  Br  Br8  1  0.34051989  0.17025989  0.73873801  1.0
+  Br  Br9  1  0.82974001  0.17026009  0.73873800  1.0
+  Br  Br10  1  0.65948012  0.82974008  0.26126198  1.0
+  Br  Br11  1  0.82974018  0.65948007  0.73873798  1.0
+  Br  Br12  1  -0.00000005  0.49999997  0.00000001  1.0
+  Br  Br13  1  0.50000000  0.49999992  -0.00000005  1.0
+  Br  Br14  1  0.49999994  -0.00000016  0.00000003  1.0

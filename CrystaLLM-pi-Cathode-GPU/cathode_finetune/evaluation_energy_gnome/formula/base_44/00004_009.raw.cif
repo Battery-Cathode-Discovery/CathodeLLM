@@ -1,0 +1,61 @@
+
+data_Dy4Lu28Al8Pt8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Dy 1.2200 1.7500 1.1310
+ Lu 1.2700 1.7500 1.0010
+ Al 1.6100 1.2500 0.6750
+ Pt 2.2800 1.3500 0.8050
+
+_symmetry_space_group_name_H-M Pm
+_cell_length_a 9.3916
+_cell_length_b 14.3724
+_cell_length_c 9.3950
+_cell_angle_alpha 90.0000
+_cell_angle_beta 109.4856
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 6
+_chemical_formula_structural DyLu7(AlPt)2
+_chemical_formula_sum 'Dy4 Lu28 Al8 Pt8'
+_cell_volume 1194.3999
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Dy Dy0 1 0.0719 0.5000 0.8258 1
+ Dy Dy1 1 0.2503 0.0000 0.5028 1
+ Dy Dy2 1 0.4294 0.0000 0.1726 1
+ Dy Dy3 1 0.5719 0.5000 0.8274 1
+ Lu Lu4 2 0.0751 0.2485 0.3487 1
+ Lu Lu5 2 0.2507 0.2498 0.9987 1
+ Lu Lu6 2 0.4150 0.2499 0.6531 1
+ Lu Lu7 2 0.5842 0.2501 0.3468 1
+ Lu Lu8 2 0.7491 0.3754 0.4995 1
+ Lu Lu9 2 0.7504 0.1247 0.0002 1
+ Lu Lu10 2 0.7510 0.1250 0.4998 1
+ Lu Lu11 2 0.9150 0.2500 0.6521 1
+ Lu Lu12 1 0.0634 0.0000 0.8245 1
+ Lu Lu13 1 0.0645 0.0000 0.1757 1
+ Lu Lu14 1 0.2487 0.5000 0.4995 1
+ Lu Lu15 1 0.2520 0.5000 0.0027 1
+ Lu Lu16 1 0.4364 0.0000 0.8246 1
+ Lu Lu17 1 0.5656 0.5000 0.1748 1
+ Lu Lu18 1 0.5657 0.5000 0.6751 1
+ Lu Lu19 1 0.5658 0.0000 0.3252 1
+ Lu Lu20 1 0.7485 0.0000 0.8251 1
+ Lu Lu21 1 0.9342 0.5000 0.1753 1
+ Lu Lu22 1 0.9361 0.50

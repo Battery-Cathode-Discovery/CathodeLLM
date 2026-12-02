@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_RbErTiTe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.21432811
+_cell_length_b   7.84269582
+_cell_length_c   9.97613213
+_cell_angle_alpha   90.00000332
+_cell_angle_beta   109.08064459
+_cell_angle_gamma   89.99998324
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbErTiTe4
+_chemical_formula_sum   'Rb2 Er2 Ti2 Te8'
+_cell_volume   533.43629161
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.21928615  0.24999999  0.04828657  1.0
+  Rb  Rb1  1  0.78071533  0.75000005  0.95172292  1.0
+  Er  Er2  1  0.22515732  0.24999999  0.55653685  1.0
+  Er  Er3  1  0.77484234  0.75000001  0.44347249  1.0
+  Ti  Ti4  1  0.23065951  0.74999999  0.33875499  1.0
+  Ti  Ti5  1  0.76934034  0.25000004  0.66125458  1.0
+  Te  Te6  1  0.01524886  0.99336728  0.70157041  1.0
+  Te  Te7  1  0.98475092  0.00663275  0.29843905  1.0
+  Te  Te8  1  0.98475091  0.49336721  0.29843901  1.0
+  Te  Te9  1  0.01524885  0.50663274  0.70157044  1.0
+  Te  Te10  1  0.42467327  0.74999997  0.16088093  1.0
+  Te  Te11  1  0.57532640  0.25000001  0.83912863  1.0
+  Te  Te12  1  0.46961434  0.75000000  0.59370615  1.0
+  Te  Te13  1  0.53038544  0.24999997  0.40630363  1.0

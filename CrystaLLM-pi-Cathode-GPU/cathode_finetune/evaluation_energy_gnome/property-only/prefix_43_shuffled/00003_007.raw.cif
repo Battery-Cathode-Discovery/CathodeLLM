@@ -1,0 +1,45 @@
+
+data_Rb4Li2La2I12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Li 0.9800 1.4500 0.9000
+ La 1.1000 1.9500 1.1720
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M P2_1/c
+_cell_length_a 8.4250
+_cell_length_b 8.7806
+_cell_length_c 14.6351
+_cell_angle_alpha 90.0000
+_cell_angle_beta 124.6793
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 14
+_chemical_formula_structural Rb2LiLaI6
+_chemical_formula_sum 'Rb4 Li2 La2 I12'
+_cell_volume 895.5303
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 4 0.2806 0.0703 0.2541 1.0
+ Li Li1 2 0.5000 0.0000 0.0000 1.0
+ La La2 2 0.0000 0.0000 0.5000 1.0
+ I I3 4 0.1691 0.0165 0.7564 1.0
+ I I4 4 0.2461 0.6999 0.5439 1.0
+ I I5 4 0.3475 0.2050 0.5445 1.0
+

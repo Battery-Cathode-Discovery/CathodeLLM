@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_DyYCuNiO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.25684043
+_cell_length_b   5.61979935
+_cell_length_c   9.14733596
+_cell_angle_alpha   90.00000364
+_cell_angle_beta   124.94690493
+_cell_angle_gamma   89.99999560
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyYCuNiO6
+_chemical_formula_sum   'Dy2 Y2 Cu2 Ni2 O12'
+_cell_volume   221.50639884
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.72738249  0.82622570  0.74952873  1.0
+  Dy  Dy1  1  0.72738250  0.17377423  0.24952876  1.0
+  Y  Y2  1  0.26929509  0.67405225  0.25039018  1.0
+  Y  Y3  1  0.26929507  0.32594781  0.75039016  1.0
+  Cu  Cu4  1  0.99865803  0.75001014  0.49992733  1.0
+  Cu  Cu5  1  0.99865798  0.24998985  -0.00007271  1.0
+  Ni  Ni6  1  0.49859428  0.75055118  -0.00008558  1.0
+  Ni  Ni7  1  0.49859425  0.24944883  0.49991444  1.0
+  O  O8  1  0.13800171  0.71737190  0.74614725  1.0
+  O  O9  1  0.13800166  0.28262810  0.24614725  1.0
+  O  O10  1  0.24325120  0.94855741  0.05410939  1.0
+  O  O11  1  0.24325117  0.05144260  0.55410936  1.0
+  O  O12  1  0.35437253  0.55938603  0.55225943  1.0
+  O  O13  1  0.35437252  0.44061396  0.05225943  1.0
+  O  O14  1  0.64354012  0.94071309  0.44773523  1.0
+  O  O15  1  0.64354014  0.05928692  0.94773523  1.0
+  O  O16  1  0.75509272  0.55235730  0.94598102  1.0
+  O  O17  1  0.75509275  0.44764271  0.44598104  1.0
+  O  O18  1  0.85851189  0.78338052  0.25380704  1.0
+  O  O19  1  0.85851189  0.21661946  0.75380704  1.0

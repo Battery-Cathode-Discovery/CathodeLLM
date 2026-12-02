@@ -1,0 +1,46 @@
+
+data_Rb2Zr2Sc2Se8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Zr 1.3300 1.5500 0.8600
+ Sc 1.3600 1.6000 0.8850
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P2_1
+_cell_length_a 6.7961
+_cell_length_b 7.0378
+_cell_length_c 9.3918
+_cell_angle_alpha 90.0000
+_cell_angle_beta 108.6392
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 4
+_chemical_formula_structural RbZrScSe4
+_chemical_formula_sum 'Rb2 Zr2 Sc2 Se8'
+_cell_volume 424.1185
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 2 0.2592 0.0131 0.0554 1.0
+ Zr Zr1 2 0.2200 0.4874 0.3457 1.0
+ Sc Sc2 2 0.2771 0.2656 0.5564 1.0
+ Se Se3 2 0.0235 0.0106 0.3198 1.0
+ Se Se4 2 0.0244 0.0130 0.6871 1.0
+ Se Se5 2 0.4398 0.7245 0.5831 1.0
+ Se Se6 2 0.4696 0.4833 0.1863 1.0
+

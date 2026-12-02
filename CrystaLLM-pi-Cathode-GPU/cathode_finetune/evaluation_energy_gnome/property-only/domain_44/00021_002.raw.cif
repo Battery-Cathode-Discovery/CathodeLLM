@@ -1,0 +1,47 @@
+
+data_Na2Fe8Ni2P4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Na 0.9300 1.8000 1.1600
+ Fe 1.8300 1.4000 0.8525
+ Ni 1.9100 1.3500 0.7400
+ P 2.1900 1.0000 0.5500
+
+_symmetry_space_group_name_H-M Amm2
+_cell_length_a 3.5660
+_cell_length_b 3.6115
+_cell_length_c 15.0557
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 38
+_chemical_formula_structural NaFe4NiP2
+_chemical_formula_sum 'Na2 Fe8 Ni2 P4'
+_cell_volume 194.4750
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Na Na0 2 0.0000 0.0000 0.9999 1.0
+ Fe Fe1 2 0.0000 0.0000 0.3149 1.0
+ Fe Fe2 2 0.0000 0.0000 0.6855 1.0
+ Fe Fe3 2 0.5000 0.0000 0.1848 1.0
+ Fe Fe4 2 0.5000 0.0000 0.8152 1.0
+ Ni Ni5 2 0.5000 0.0000 0.5825 1.0
+ P P6 2 0.0000 0.0000 0.1388 1.0
+ P P7 2 0.5000 0.0000 0.3624 1.0
+

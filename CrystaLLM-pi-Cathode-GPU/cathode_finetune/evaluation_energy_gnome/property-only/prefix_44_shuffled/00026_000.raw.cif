@@ -1,0 +1,48 @@
+
+data_Ca3Nd6Zn3Ir18O72
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Nd 1.1400 1.8500 1.2765
+ Zn 1.6500 1.3500 0.8800
+ Ir 2.2000 1.3500 0.7650
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M R-3
+_cell_length_a 12.6858
+_cell_length_b 12.6858
+_cell_length_c 9.5529
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 148
+_chemical_formula_structural CaNd2Zn(IrO4)6
+_chemical_formula_sum 'Ca3 Nd6 Zn3 Ir18 O72'
+_cell_volume 1335.2330
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 3 0.0000 0.0000 0.0000 1.0
+ Nd Nd1 6 0.0000 0.0000 0.3071 1.0
+ Zn Zn2 3 0.0000 0.0000 0.5000 1.0
+ Ir Ir3 18 0.0444 0.5414 0.6116 1.0
+ O O4 18 0.0013 0.6396 0.7544 1.0
+ O O5 18 0.0340 0.8636 0.1230 1.0
+ O O6 18 0.0433 0.2169 0.6388 1.0
+ O O7 18 0.0726 0.5258 0.1360 1.0
+

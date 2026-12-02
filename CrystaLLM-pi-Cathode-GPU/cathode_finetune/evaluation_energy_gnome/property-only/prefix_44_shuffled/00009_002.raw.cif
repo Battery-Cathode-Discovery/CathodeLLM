@@ -1,0 +1,45 @@
+
+data_Zr3Nb9Sb18Ir12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Zr 1.3300 1.5500 0.8600
+ Nb 1.6000 1.4500 0.8200
+ Sb 2.0500 1.4500 0.8300
+ Ir 2.2000 1.3500 0.7650
+
+_symmetry_space_group_name_H-M R3
+_cell_length_a 12.7483
+_cell_length_b 12.7483
+_cell_length_c 5.8147
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 146
+_chemical_formula_structural ZrNb3(Sb3Ir2)2
+_chemical_formula_sum 'Zr3 Nb9 Sb18 Ir12'
+_cell_volume 819.6425
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Zr Zr0 3 0.0000 0.0000 0.8265 1.0
+ Nb Nb1 9 0.0001 0.8297 0.1710 1.0
+ Sb Sb2 9 0.0005 0.4996 0.1697 1.0
+ Sb Sb3 9 0.1667 0.8293 0.8334 1.0
+ Ir Ir4 9 0.0000 0.1690 0.3352 1.0
+ Ir Ir5 3 0.0000 0.0000 0.3355 1.0
+

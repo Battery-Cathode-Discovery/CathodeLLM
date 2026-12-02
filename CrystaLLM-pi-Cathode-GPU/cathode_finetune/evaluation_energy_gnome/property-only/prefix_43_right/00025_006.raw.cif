@@ -1,0 +1,56 @@
+
+data_La2Pr4Y1Mg1Nb2O14
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ La 1.1000 1.9500 1.1720
+ Pr 1.1300 1.8500 1.0600
+ Y 1.2200 1.8000 1.0400
+ Mg 1.3100 1.5000 0.8600
+ Nb 1.6000 1.4500 0.8200
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 6.7160
+_cell_length_b 6.8627
+_cell_length_c 8.6248
+_cell_angle_alpha 89.5194
+_cell_angle_beta 89.5820
+_cell_angle_gamma 89.9725
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural La2Pr4YMgNb2O14
+_chemical_formula_sum 'La2 Pr4 Y1 Mg1 Nb2 O14'
+_cell_volume 398.5462
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ La La0 1 0.0000 0.0000 0.0000 1.0
+ La La1 1 0.0000 0.5000 0.5000 1.0
+ Pr Pr2 2 0.4539 0.4659 0.2479 1.0
+ Pr Pr3 2 0.4569 0.9643 0.2504 1.0
+ Y Y4 1 0.0000 0.0000 0.5000 1.0
+ Mg Mg5 1 0.0000 0.5000 0.0000 1.0
+ Nb Nb6 1 0.0000 0.5000 0.5000 1.0
+ Nb Nb7 1 0.5000 0.5000 0.5000 1.0
+ O O8 2 0.0612 0.4313 0.7536 1.0
+ O O9 2 0.1620 0.2149 0.4303 1.0
+ O O10 2 0.2062 0.1856 0.0574 1.0
+ O O11 2 0.2640 0.6851 0.4428 1.0
+ O O12 2 0.3180 0.7155 0.0517 1.0
+ O O13 2 0.3367 0.4327 0.5386 1.0
+ O O14 2 0.4330 0.9307 0.7485 1.0
+

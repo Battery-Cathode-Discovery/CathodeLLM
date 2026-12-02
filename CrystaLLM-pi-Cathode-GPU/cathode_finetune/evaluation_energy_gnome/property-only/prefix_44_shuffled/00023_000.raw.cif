@@ -1,0 +1,53 @@
+
+data_Cs2K6Cr4O16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ K 0.8200 2.2000 1.5200
+ Cr 1.6600 1.4000 0.9400
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P2_1
+_cell_length_a 8.2413
+_cell_length_b 5.9924
+_cell_length_c 10.9712
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.1223
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 4
+_chemical_formula_structural CsK3Cr2O8
+_chemical_formula_sum 'Cs2 K6 Cr4 O16'
+_cell_volume 546.9517
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.1352 0.6294 0.8941 1.0
+ K K1 2 0.0306 0.9256 0.3871 1.0
+ K K2 2 0.3769 0.3720 0.3820 1.0
+ K K3 2 0.4738 0.0758 0.1148 1.0
+ Cr Cr4 2 0.2057 0.1002 0.6633 1.0
+ Cr Cr5 2 0.2931 0.8977 0.1629 1.0
+ O O6 2 0.0922 0.1573 0.5666 1.0
+ O O7 2 0.1596 0.8198 0.1438 1.0
+ O O8 2 0.1800 0.2163 0.1534 1.0
+ O O9 2 0.2124 0.9403 0.6657 1.0
+ O O10 2 0.2406 0.1882 0.7899 1.0
+ O O11 2 0.2943 0.6773 0.5491 1.0
+ O O12 2 0.3404 0.5330 0.1526 1.0
+ O O13 2 0.4284 0.9354 0.3297 1.0
+

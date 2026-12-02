@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_CsGaSiO4
+_symmetry_space_group_name_H-M   Pna2_1
+_cell_length_a   9.35841500
+_cell_length_b   9.48130400
+_cell_length_c   5.49321000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   33
+_chemical_formula_structural   CsGaSiO4
+_chemical_formula_sum   'Cs4 Ga4 Si4 O16'
+_cell_volume   487.41240010
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, z+1/2'
+  3  '-x+1/2, y+1/2, z+1/2'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  4  0.00138200  0.29900000  0.49564600  1.0
+  Ga  Ga1  4  0.17875700  0.91379700  0.48132000  1.0
+  Si  Si2  4  0.18962000  0.08483500  0.98045500  1.0
+  O  O3  4  0.01644300  0.09791600  0.97925800  1.0
+  O  O4  4  0.24133900  0.73601900  0.39739900  1.0
+  O  O5  4  0.24586600  0.96419600  0.78525800  1.0
+  O  O6  4  0.24920400  0.04014300  0.25266200  1.0

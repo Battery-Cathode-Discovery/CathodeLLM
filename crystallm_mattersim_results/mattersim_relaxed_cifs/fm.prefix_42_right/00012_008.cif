@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.07077844
+_cell_length_b   12.07074002
+_cell_length_c   9.31419461
+_cell_angle_alpha   89.99999934
+_cell_angle_beta   90.00010879
+_cell_angle_gamma   120.00031014
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1175.28652614
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53048463  0.46948359  0.32125217  1.0
+  Cs  Cs1  1  0.06099779  0.53048304  0.82125099  1.0
+  Cs  Cs2  1  0.93899757  0.46948308  0.32125044  1.0
+  Cs  Cs3  1  0.46951468  0.93899598  0.82125107  1.0
+  Cs  Cs4  1  0.53048075  0.06099473  0.32125206  1.0
+  Cs  Cs5  1  0.46948616  0.53048247  0.82125260  1.0
+  Cs  Cs6  1  0.86657437  0.73314952  0.01090154  1.0
+  Cs  Cs7  1  0.13341520  0.86656818  0.51090715  1.0
+  Cs  Cs8  1  0.86657428  0.13341388  0.01090777  1.0
+  Cs  Cs9  1  0.73315320  0.86657060  0.51089614  1.0
+  Cs  Cs10  1  0.13341762  0.26683545  0.51090269  1.0
+  Cs  Cs11  1  0.26683923  0.13341137  0.01089669  1.0
+  Al  Al12  1  0.66666430  0.33332860  0.71637099  1.0
+  Al  Al13  1  0.33333114  0.66666196  0.21637097  1.0
+  Te  Te14  1  0.78900210  0.57800457  0.62026387  1.0
+  Te  Te15  1  0.21099333  0.78899930  0.12026210  1.0
+  Te  Te16  1  0.78899833  0.21098533  0.62027015  1.0
+  Te  Te17  1  0.57801027  0.78899656  0.12027342  1.0
+  Te  Te18  1  0.21099104  0.42198173  0.12028003  1.0
+  Te  Te19  1  0.42198293  0.21098795  0.62028155  1.0
+  Te  Te20  1  0.66666569  0.33332781  0.01083156  1.0
+  Te  Te21  1  0.33332888  0.66666130  0.51083149  1.0
+  Br  Br22  1  -0.00000503  -0.00000361  0.76982126  1.0
+  Br  Br23  1  0.00000152  -0.00000340  0.26982129  1.0

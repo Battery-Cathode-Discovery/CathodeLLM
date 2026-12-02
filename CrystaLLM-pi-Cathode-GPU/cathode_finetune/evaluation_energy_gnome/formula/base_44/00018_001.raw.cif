@@ -1,0 +1,50 @@
+
+data_Lu18Th14Al8Co8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Lu 1.2700 1.7500 1.0010
+ Th 1.3000 1.8000 1.0800
+ Al 1.6100 1.2500 0.6750
+ Co 1.8800 1.3500 0.7683
+
+_symmetry_space_group_name_H-M P6_3mc
+_cell_length_a 9.4554
+_cell_length_b 9.4554
+_cell_length_c 17.5804
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 186
+_chemical_formula_structural Lu9Th7(AlCo)4
+_chemical_formula_sum 'Lu18 Th14 Al8 Co8'
+_cell_volume 1363.6235
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Lu Lu0 6 0.0811 0.5406 0.5001 1
+ Lu Lu1 6 0.1288 0.2576 0.1212 1
+ Lu Lu2 6 0.2001 0.4002 0.2944 1
+ Th Th3 6 0.0806 0.5403 0.8650 1
+ Th Th4 6 0.2020 0.4040 0.6401 1
+ Th Th5 2 0.0000 0.0000 0.4945 1
+ Al Al6 6 0.1088 0.2177 0.7505 1
+ Al Al7 2 0.3333 0.6667 0.0479 1
+ Co Co8 4 0.3333 0.6667 0.1691 1
+ Co Co9 2 0.0000 0.0000 0.3200 1
+ Co Co10 2 0.3333 0.6667 0.4004 1
+

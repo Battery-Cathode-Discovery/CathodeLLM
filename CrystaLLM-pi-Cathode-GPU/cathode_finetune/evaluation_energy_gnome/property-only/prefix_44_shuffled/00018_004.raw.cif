@@ -1,0 +1,50 @@
+
+data_K2Pr2Y2W2O12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ K 0.8200 2.2000 1.5200
+ Pr 1.1300 1.8500 1.0600
+ Y 1.2200 1.8000 1.0400
+ W 2.3600 1.3500 0.7667
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P2_1
+_cell_length_a 5.8652
+_cell_length_b 5.9724
+_cell_length_c 8.4220
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0948
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 4
+_chemical_formula_structural KPrYWO6
+_chemical_formula_sum 'K2 Pr2 Y2 W2 O12'
+_cell_volume 295.4878
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ K K0 2 0.2512 0.0088 0.4999 1.0
+ Pr Pr1 2 0.2600 0.9880 0.0007 1.0
+ Y Y2 2 0.2366 0.4955 0.7508 1.0
+ W W3 2 0.2532 0.5009 0.2457 1.0
+ O O4 2 0.0386 0.7944 0.2096 1.0
+ O O5 2 0.0552 0.9456 0.7895 1.0
+ O O6 2 0.1688 0.5513 0.4877 1.0
+ O O7 2 0.3370 0.5489 0.0122 1.0
+ O O8 2 0.4364 0.2944 0.2203 1.0
+ O O9 2 0.4525 0.2900 0.7841 1.0
+

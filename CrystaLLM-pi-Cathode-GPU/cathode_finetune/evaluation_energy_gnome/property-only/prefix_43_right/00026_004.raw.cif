@@ -1,0 +1,44 @@
+
+data_Y3Ho9Se18
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Ho 1.2300 1.7500 1.0410
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M R3
+_cell_length_a 7.1700
+_cell_length_b 7.1700
+_cell_length_c 19.4392
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 146
+_chemical_formula_structural Y(HoSe2)3
+_chemical_formula_sum 'Y3 Ho9 Se18'
+_cell_volume 863.9070
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 3 0.0000 0.0000 0.1532 1.0
+ Ho Ho1 3 0.0000 0.0000 0.3469 1.0
+ Ho Ho2 3 0.0000 0.0000 0.6538 1.0
+ Ho Ho3 3 0.0000 0.0000 0.8460 1.0
+ Se Se4 9 0.0225 0.6675 0.9165 1.0
+ Se Se5 9 0.0228 0.3636 0.4169 1.0
+

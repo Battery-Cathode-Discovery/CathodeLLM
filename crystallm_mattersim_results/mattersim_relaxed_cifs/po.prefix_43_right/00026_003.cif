@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Zr10Al6CuSb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.52961945
+_cell_length_b   8.52961933
+_cell_length_c   5.79866018
+_cell_angle_alpha   90.00000257
+_cell_angle_beta   90.00000089
+_cell_angle_gamma   120.00000419
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr10Al6CuSb
+_chemical_formula_sum   'Zr10 Al6 Cu1 Sb1'
+_cell_volume   365.35712159
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.00000000  0.27960427  0.76500997  1.0
+  Zr  Zr1  1  0.72039573  0.72039572  0.76500999  1.0
+  Zr  Zr2  1  0.72039572  0.00000000  0.23499003  1.0
+  Zr  Zr3  1  -0.00000000  0.72039573  0.23499000  1.0
+  Zr  Zr4  1  0.27960430  -0.00000001  0.76500999  1.0
+  Zr  Zr5  1  0.27960428  0.27960429  0.23499001  1.0
+  Zr  Zr6  1  0.66666666  0.33333332  0.49999999  1.0
+  Zr  Zr7  1  0.33333334  0.66666668  0.50000000  1.0
+  Zr  Zr8  1  0.66666667  0.33333334  0.00000000  1.0
+  Zr  Zr9  1  0.33333333  0.66666666  0.00000001  1.0
+  Al  Al10  1  0.00000001  0.38446288  0.25529279  1.0
+  Al  Al11  1  0.61553712  0.61553712  0.25529276  1.0
+  Al  Al12  1  0.61553713  -0.00000000  0.74470720  1.0
+  Al  Al13  1  -0.00000000  0.61553714  0.74470722  1.0
+  Al  Al14  1  0.38446288  0.00000001  0.25529280  1.0
+  Al  Al15  1  0.38446287  0.38446287  0.74470723  1.0
+  Cu  Cu16  1  -0.00000002  -0.00000002  0.00000000  1.0
+  Sb  Sb17  1  -0.00000001  0.00000000  0.50000001  1.0

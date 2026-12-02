@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Y9Er(BiPb3)2
+_symmetry_space_group_name_H-M   P2_1
+_cell_length_a   8.31506200
+_cell_length_b   8.30936000
+_cell_length_c   15.66377300
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00081257
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   4
+_chemical_formula_structural   Y9Er(BiPb3)2
+_chemical_formula_sum   'Y18 Er2 Bi4 Pb12'
+_cell_volume   1082.25461766
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, y+1/2, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  2  0.08122100  0.45698300  0.35470600  1.0
+  Y  Y1  2  0.08236600  0.44132100  0.64266900  1.0
+  Y  Y2  2  0.09057300  0.88020900  0.12876800  1.0
+  Y  Y3  2  0.09216800  0.88503900  0.87206800  1.0
+  Y  Y4  2  0.25113600  0.78379500  0.49791000  1.0
+  Y  Y5  2  0.40780400  0.11517400  0.37175400  1.0
+  Y  Y6  2  0.40926400  0.11989100  0.62908900  1.0
+  Y  Y7  2  0.41781700  0.55869800  0.14248600  1.0
+  Y  Y8  2  0.41880300  0.54285300  0.85489100  1.0
+  Er  Er9  2  0.24873000  0.21653000  0.99769600  1.0
+  Bi  Bi10  2  0.22845200  0.22894200  0.20360600  1.0
+  Bi  Bi11  2  0.27161900  0.77092900  0.70421400  1.0
+  Pb  Pb12  2  0.09893400  0.14109200  0.49865900  1.0
+  Pb  Pb13  2  0.12004500  0.57717700  0.99866900  1.0
+  Pb  Pb14  2  0.22272400  0.22236900  0.79437100  1.0
+  Pb  Pb15  2  0.27746000  0.77753000  0.29374700  1.0
+  Pb  Pb16  2  0.37945600  0.42200100  0.49866800  1.0
+  Pb  Pb17  2  0.40194600  0.85946800  0.99863500  1.0

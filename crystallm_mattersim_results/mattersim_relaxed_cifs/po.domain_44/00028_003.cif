@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_RbHfCu3Se4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.86210224
+_cell_length_b   8.05567890
+_cell_length_c   10.18898443
+_cell_angle_alpha   89.99999450
+_cell_angle_beta   104.38210847
+_cell_angle_gamma   90.00001516
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbHfCu3Se4
+_chemical_formula_sum   'Rb2 Hf2 Cu6 Se8'
+_cell_volume   466.07750911
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.28430614  0.74999998  0.61915409  1.0
+  Rb  Rb1  1  0.71569368  0.25000003  0.38084584  1.0
+  Hf  Hf2  1  0.33359449  0.75000002  0.20112661  1.0
+  Hf  Hf3  1  0.66640559  0.25000002  0.79887339  1.0
+  Cu  Cu4  1  0.21817865  0.46944309  0.99895744  1.0
+  Cu  Cu5  1  0.78182139  0.53055691  0.00104256  1.0
+  Cu  Cu6  1  0.78182131  0.96944307  0.00104255  1.0
+  Cu  Cu7  1  0.21817871  0.03055694  0.99895746  1.0
+  Cu  Cu8  1  0.16660579  0.25000000  0.79526383  1.0
+  Cu  Cu9  1  0.83339413  0.74999998  0.20473618  1.0
+  Se  Se10  1  0.08719813  0.49325199  0.21186258  1.0
+  Se  Se11  1  0.91280184  0.50674811  0.78813742  1.0
+  Se  Se12  1  0.91280175  0.99325190  0.78813736  1.0
+  Se  Se13  1  0.08719830  0.00674797  0.21186267  1.0
+  Se  Se14  1  0.32511254  0.24999999  0.59847303  1.0
+  Se  Se15  1  0.67488752  0.75000000  0.40152704  1.0
+  Se  Se16  1  0.48038379  0.74999996  -0.01756032  1.0
+  Se  Se17  1  0.51961626  0.25000004  1.01756028  1.0

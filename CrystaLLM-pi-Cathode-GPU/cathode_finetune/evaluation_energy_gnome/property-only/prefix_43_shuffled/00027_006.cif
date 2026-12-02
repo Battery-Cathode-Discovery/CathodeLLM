@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Th5AlZnIr4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.03800000
+_cell_length_b   4.28140000
+_cell_length_c   15.95810000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Th5AlZnIr4
+_chemical_formula_sum   'Th10 Al2 Zn2 Ir8'
+_cell_volume   549.18034907
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Th  Th0  1  0.22730000  0.00000000  0.39880000  1.0
+  Th  Th0  1  0.22730000  0.50000000  0.89880000  1.0
+  Th  Th0  1  0.77270000  0.00000000  0.39880000  1.0
+  Th  Th0  1  0.77270000  0.50000000  0.89880000  1.0
+  Th  Th1  1  0.27420000  0.00000000  0.60500000  1.0
+  Th  Th1  1  0.27420000  0.50000000  0.10500000  1.0
+  Th  Th1  1  0.72580000  0.00000000  0.60500000  1.0
+  Th  Th1  1  0.72580000  0.50000000  0.10500000  1.0
+  Th  Th2  1  0.00000000  0.00000000  0.73030000  1.0
+  Th  Th2  1  0.00000000  0.50000000  0.23030000  1.0
+  Al  Al3  1  0.50000000  0.00000000  0.23540000  1.0
+  Al  Al3  1  0.50000000  0.50000000  0.73540000  1.0
+  Zn  Zn4  1  0.00000000  0.00000000  0.02950000  1.0
+  Zn  Zn4  1  0.00000000  0.50000000  0.52950000  1.0
+  Ir  Ir5  1  0.24390000  0.00000000  0.00240000  1.0
+  Ir  Ir5  1  0.24390000  0.50000000  0.50240000  1.0
+  Ir  Ir5  1  0.75610000  0.00000000  0.00240000  1.0
+  Ir  Ir5  1  0.75610000  0.50000000  0.50240000  1.0
+  Ir  Ir6  1  0.00000000  0.00000000  0.17450000  1.0
+  Ir  Ir6  1  0.00000000  0.50000000  0.67450000  1.0
+  Ir  Ir7  1  0.50000000  0.00000000  0.82350000  1.0
+  Ir  Ir7  1  0.50000000  0.50000000  0.32350000  1.0

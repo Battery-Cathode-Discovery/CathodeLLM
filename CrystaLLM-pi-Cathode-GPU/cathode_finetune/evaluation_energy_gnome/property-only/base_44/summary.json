@@ -1,0 +1,51 @@
+{
+  "attempts": 320,
+  "heldout_candidates": 32,
+  "samples_per_candidate": 10,
+  "eligible_targets_before_budget": 2741,
+  "prompt_mode": "property-only",
+  "split": "test",
+  "checkpoint": "/cluster/scratch/hf_cache/hub/models--c-bone--CrystaLLM-pi_base/snapshots/09d52e3dfc49b614e4ddc534b70e653d675f6147",
+  "control": "right",
+  "seed": 10044,
+  "scope": "structural metrics",
+  "parsed_fraction_all_attempts": 0.996875,
+  "strict_valid_fraction_all_attempts": 0.98125,
+  "unique_fraction_all_attempts": 0.98125,
+  "novel_vs_finetune_train_fraction_all_attempts": 0.98125,
+  "possible_working_ions_fraction_all_attempts": 0.5125,
+  "by_working_ion_metadata": {
+    "Al": {
+      "attempts": 100,
+      "strict_valid_fraction": 0.98
+    },
+    "Ca": {
+      "attempts": 50,
+      "strict_valid_fraction": 0.96
+    },
+    "Cs": {
+      "attempts": 40,
+      "strict_valid_fraction": 1.0
+    },
+    "K": {
+      "attempts": 20,
+      "strict_valid_fraction": 1.0
+    },
+    "Li": {
+      "attempts": 10,
+      "strict_valid_fraction": 0.9
+    },
+    "Mg": {
+      "attempts": 10,
+      "strict_valid_fraction": 1.0
+    },
+    "Na": {
+      "attempts": 10,
+      "strict_valid_fraction": 1.0
+    },
+    "Y": {
+      "attempts": 80,
+      "strict_valid_fraction": 0.9875
+    }
+  }
+}

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Tb3Pr(AlRu)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.62407663
+_cell_length_b   4.50554737
+_cell_length_c   7.62220778
+_cell_angle_alpha   90.00000293
+_cell_angle_beta   72.21446888
+_cell_angle_gamma   90.00000437
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb3Pr(AlRu)4
+_chemical_formula_sum   'Tb3 Pr1 Al4 Ru4'
+_cell_volume   249.31405673
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  -0.00420205  0.50000002  0.67882165  1.0
+  Tb  Tb1  1  0.43775498  0.50000003  0.32788659  1.0
+  Tb  Tb2  1  0.55463821  -0.00000002  0.67363384  1.0
+  Pr  Pr3  1  0.99819249  0.00000002  0.32964528  1.0
+  Al  Al4  1  0.11717236  -0.00000002  0.89744687  1.0
+  Al  Al5  1  0.29207451  0.49999997  0.96202949  1.0
+  Al  Al6  1  0.70243711  -0.00000001  0.03026612  1.0
+  Al  Al7  1  0.87174426  0.49999999  0.10234037  1.0
+  Ru  Ru8  1  0.23894087  0.00000014  0.55091374  1.0
+  Ru  Ru9  1  0.36048452  -0.00000006  0.08058953  1.0
+  Ru  Ru10  1  0.63502589  0.49999999  0.91458744  1.0
+  Ru  Ru11  1  0.75283684  0.49999994  0.45633909  1.0

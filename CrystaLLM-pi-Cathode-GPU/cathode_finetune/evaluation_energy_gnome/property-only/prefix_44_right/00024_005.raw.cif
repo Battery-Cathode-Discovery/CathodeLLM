@@ -1,0 +1,48 @@
+
+data_Y4C8S2Br4N12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ C 2.5500 0.7000 0.3000
+ S 2.5800 1.0000 0.8800
+ Br 2.9600 1.1500 0.8825
+ N 3.0400 0.6500 0.6300
+
+_symmetry_space_group_name_H-M P2_1/c
+_cell_length_a 8.2444
+_cell_length_b 7.1572
+_cell_length_c 9.9058
+_cell_angle_alpha 90.0000
+_cell_angle_beta 99.9098
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 14
+_chemical_formula_structural Y2C4S(BrN3)2
+_chemical_formula_sum 'Y4 C8 S2 Br4 N12'
+_cell_volume 576.3365
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 4 0.2536 0.6143 0.6033 1.0
+ C C1 4 0.0355 0.5936 0.3181 1.0
+ C C2 4 0.3989 0.5861 0.1847 1.0
+ S S3 2 0.5000 0.0000 0.0000 1.0
+ Br Br4 4 0.1375 0.1326 0.3957 1.0
+ N N5 4 0.1149 0.6847 0.3510 1.0
+ N N6 4 0.2796 0.5397 0.1600 1.0
+ N N7 4 0.4339 0.6882 0.7781 1.0
+

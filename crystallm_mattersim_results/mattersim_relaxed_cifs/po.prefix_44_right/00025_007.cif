@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Y3Sc3AlSb2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.92690888
+_cell_length_b   7.92690947
+_cell_length_c   4.24407419
+_cell_angle_alpha   89.99999711
+_cell_angle_beta   90.00000041
+_cell_angle_gamma   120.00000427
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y3Sc3AlSb2
+_chemical_formula_sum   'Y3 Sc3 Al1 Sb2'
+_cell_volume   230.95179627
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.40160936  0.40160936  0.49999999  1.0
+  Y  Y1  1  0.00000001  0.59839065  0.50000001  1.0
+  Y  Y2  1  0.59839061  -0.00000000  0.50000000  1.0
+  Sc  Sc3  1  0.76039472  0.76039470  0.00000001  1.0
+  Sc  Sc4  1  0.00000002  0.23960532  -0.00000002  1.0
+  Sc  Sc5  1  0.23960529  0.00000001  0.00000001  1.0
+  Al  Al6  1  0.00000002  -0.00000001  0.49999998  1.0
+  Sb  Sb7  1  0.66666665  0.33333334  0.00000002  1.0
+  Sb  Sb8  1  0.33333332  0.66666664  -0.00000000  1.0

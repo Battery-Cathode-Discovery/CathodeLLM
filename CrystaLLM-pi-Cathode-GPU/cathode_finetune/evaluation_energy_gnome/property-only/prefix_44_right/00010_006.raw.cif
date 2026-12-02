@@ -1,0 +1,44 @@
+
+data_Ca1Ta6Se12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Ta 1.5000 1.4500 0.8200
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P312
+_cell_length_a 6.0724
+_cell_length_b 6.0724
+_cell_length_c 14.5592
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 149
+_chemical_formula_structural Ca(TaSe2)6
+_chemical_formula_sum 'Ca1 Ta6 Se12'
+_cell_volume 464.0355
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 1 0.6667 0.3333 0.0000 1.0
+ Ta Ta1 2 0.0000 0.0000 0.2682 1.0
+ Ta Ta2 2 0.3333 0.6667 0.7324 1.0
+ Ta Ta3 2 0.6667 0.3333 0.7304 1.0
+ Se Se4 6 0.0037 0.3345 0.8569 1.0
+ Se Se5 6 0.3330 0.0005 0.6061 1.0
+

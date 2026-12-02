@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Y3Tm6AlCd2S
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.74340000
+_cell_length_b   6.67300000
+_cell_length_c   12.46410000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.59380000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y3Tm6AlCd2S
+_chemical_formula_sum   'Y6 Tm12 Al2 Cd4 S2'
+_cell_volume   727.17522365
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.13070000  0.75000000  0.09840000  1.0
+  Y  Y0  1  0.86930000  0.25000000  0.90160000  1.0
+  Y  Y1  1  0.15190000  0.25000000  0.59610000  1.0
+  Y  Y1  1  0.84810000  0.75000000  0.40390000  1.0
+  Y  Y2  1  0.38730000  0.25000000  0.90880000  1.0
+  Y  Y2  1  0.61270000  0.75000000  0.09120000  1.0
+  Tm  Tm3  1  0.10830000  0.99980000  0.83750000  1.0
+  Tm  Tm3  1  0.89170000  0.00020000  0.16250000  1.0
+  Tm  Tm3  1  0.89170000  0.49980000  0.16250000  1.0
+  Tm  Tm3  1  0.10830000  0.50020000  0.83750000  1.0
+  Tm  Tm4  1  0.37410000  0.99960000  0.33610000  1.0
+  Tm  Tm4  1  0.62590000  0.00040000  0.66390000  1.0
+  Tm  Tm4  1  0.62590000  0.49960000  0.66390000  1.0
+  Tm  Tm4  1  0.37410000  0.50040000  0.33610000  1.0
+  Tm  Tm5  1  0.36990000  0.75000000  0.59420000  1.0
+  Tm  Tm5  1  0.63010000  0.25000000  0.40580000  1.0
+  Tm  Tm6  1  0.39370000  0.75000000  0.90630000  1.0
+  Tm  Tm6  1  0.60630000  0.25000000  0.09370000  1.0
+  Al  Al7  1  0.36800000  0.25000000  0.15970000  1.0
+  Al  Al7  1  0.63200000  0.75000000  0.84030000  1.0
+  Cd  Cd8  1  0.11820000  0.75000000  0.38270000  1.0
+  Cd  Cd8  1  0.88180000  0.25000000  0.61730000  1.0
+  Cd  Cd9  1  0.13220000  0.25000000  0.33350000  1.0
+  Cd  Cd9  1  0.86780000  0.75000000  0.66650000  1.0
+  S  S10  1  0.11970000  0.75000000  0.66580000  1.0
+  S  S10  1  0.88030000  0.25000000  0.33420000  1.0

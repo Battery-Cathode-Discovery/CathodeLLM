@@ -1,0 +1,45 @@
+
+data_Na4Nb6O16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Na 0.9300 1.8000 1.1600
+ Nb 1.6000 1.4500 0.8200
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P6_3mc
+_cell_length_a 6.2453
+_cell_length_b 6.2453
+_cell_length_c 11.2230
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 186
+_chemical_formula_structural Na2Nb3O8
+_chemical_formula_sum 'Na4 Nb6 O16'
+_cell_volume 379.8937
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Na Na0 2 0.3333 0.6667 0.5244 1.0
+ Na Na1 2 0.3333 0.6667 0.9238 1.0
+ Nb Nb2 6 0.1612 0.3224 0.2422 1.0
+ O O3 6 0.0393 0.5196 0.3389 1.0
+ O O4 6 0.1566 0.3132 0.6640 1.0
+ O O5 2 0.0000 0.0000 0.3348 1.0
+ O O6 2 0.3333 0.6667 0.1558 1.0
+

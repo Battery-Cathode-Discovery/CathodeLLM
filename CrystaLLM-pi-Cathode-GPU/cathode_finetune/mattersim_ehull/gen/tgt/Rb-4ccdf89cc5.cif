@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Rb2Ir(S2O7)3
+_symmetry_space_group_name_H-M   P-3
+_cell_length_a   9.92077405
+_cell_length_b   9.92077405
+_cell_length_c   11.42496800
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   147
+_chemical_formula_structural   Rb2Ir(S2O7)3
+_chemical_formula_sum   'Rb4 Ir2 S12 O42'
+_cell_volume   973.81563049
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, -z'
+  3  '-y, x-y, z'
+  4  'y, -x+y, -z'
+  5  '-x+y, -x, z'
+  6  'x-y, x, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  2  0.33333333  0.66666667  0.87809300  1.0
+  Rb  Rb1  2  0.33333333  0.66666667  0.43883900  1.0
+  Ir  Ir2  2  0.00000000  0.00000000  0.24359200  1.0
+  S  S3  6  0.08196200  0.34047000  0.66027500  1.0
+  S  S4  6  0.14978400  0.80203000  0.15434500  1.0
+  O  O5  6  0.01584000  0.63825700  0.42116600  1.0
+  O  O6  6  0.02049000  0.34026800  0.79587100  1.0
+  O  O7  6  0.06157800  0.17878300  0.64471400  1.0
+  O  O8  6  0.06681600  0.18064900  0.13213900  1.0
+  O  O9  6  0.16153800  0.42623700  0.24360100  1.0
+  O  O10  6  0.16388300  0.74256700  0.04360500  1.0
+  O  O11  6  0.21595900  0.75701100  0.66808300  1.0

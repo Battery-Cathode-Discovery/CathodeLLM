@@ -1,0 +1,54 @@
+
+data_Rb4Ta6Fe1Br18
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Ta 1.5000 1.4500 0.8200
+ Fe 1.8300 1.4000 0.8525
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 10.4210
+_cell_length_b 10.7267
+_cell_length_c 10.7307
+_cell_angle_alpha 118.3089
+_cell_angle_beta 100.0777
+_cell_angle_gamma 104.0155
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Rb4Ta6FeBr18
+_chemical_formula_sum 'Rb4 Ta6 Fe1 Br18'
+_cell_volume 959.8086
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 2 0.3098 0.7719 0.4374 1.0
+ Rb Rb1 2 0.3499 0.4604 0.7697 1.0
+ Ta Ta2 2 0.1350 0.8779 0.8720 1.0
+ Ta Ta3 2 0.1385 0.2383 0.0430 1.0
+ Ta Ta4 2 0.1405 0.0559 0.2251 1.0
+ Fe Fe5 1 0.0000 0.0000 0.0000 1.0
+ Br Br6 2 0.0006 0.7973 0.2054 1.0
+ Br Br7 2 0.0021 0.4006 0.1882 1.0
+ Br Br8 2 0.0059 0.1986 0.4012 1.0
+ Br Br9 2 0.2902 0.7445 0.7139 1.0
+ Br Br10 2 0.3135 0.1253 0.9044 1.0
+ Br Br11 2 0.3192 0.9260 0.1126 1.0
+ Br Br12 2 0.3209 0.5082 0.1039 1.0
+ Br Br13 2 0.3227 0.3274 0.3125 1.0
+ Br Br14 2 0.3238 0.1206 0.4971 1.0
+

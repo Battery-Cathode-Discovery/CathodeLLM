@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Ta6MoRu5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.46880000
+_cell_length_b   6.41430000
+_cell_length_c   13.41850000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta6MoRu5
+_chemical_formula_sum   'Ta12 Mo2 Ru10'
+_cell_volume   384.63088760
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.50000000  0.25180000  0.33430000  1.0
+  Ta  Ta0  1  0.50000000  0.74820000  0.33430000  1.0
+  Ta  Ta0  1  0.00000000  0.24820000  0.83430000  1.0
+  Ta  Ta0  1  0.00000000  0.75180000  0.83430000  1.0
+  Ta  Ta0  1  0.00000000  0.75180000  0.16570000  1.0
+  Ta  Ta0  1  0.00000000  0.24820000  0.16570000  1.0
+  Ta  Ta0  1  0.50000000  0.74820000  0.66570000  1.0
+  Ta  Ta0  1  0.50000000  0.25180000  0.66570000  1.0
+  Ta  Ta1  1  0.50000000  0.24650000  0.00000000  1.0
+  Ta  Ta1  1  0.50000000  0.75350000  0.00000000  1.0
+  Ta  Ta1  1  0.00000000  0.25350000  0.50000000  1.0
+  Ta  Ta1  1  0.00000000  0.74650000  0.50000000  1.0
+  Mo  Mo2  1  0.50000000  0.50000000  0.50000000  1.0
+  Mo  Mo2  1  0.00000000  0.00000000  0.00000000  1.0
+  Ru  Ru3  1  0.50000000  0.50000000  0.16970000  1.0
+  Ru  Ru3  1  0.00000000  0.00000000  0.66970000  1.0
+  Ru  Ru3  1  0.00000000  0.00000000  0.33030000  1.0
+  Ru  Ru3  1  0.50000000  0.50000000  0.83030000  1.0
+  Ru  Ru4  1  0.50000000  0.00000000  0.16930000  1.0
+  Ru  Ru4  1  0.00000000  0.50000000  0.66930000  1.0
+  Ru  Ru4  1  0.00000000  0.50000000  0.33070000  1.0
+  Ru  Ru4  1  0.50000000  0.00000000  0.83070000  1.0
+  Ru  Ru5  1  0.50000000  0.00000000  0.50000000  1.0
+  Ru  Ru5  1  0.00000000  0.50000000  0.00000000  1.0

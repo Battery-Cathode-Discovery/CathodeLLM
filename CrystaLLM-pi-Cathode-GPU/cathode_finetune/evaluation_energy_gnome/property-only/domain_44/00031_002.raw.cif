@@ -1,0 +1,51 @@
+
+data_Rb4Tm2U2Co2Br18
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Tm 1.2500 1.7500 1.0950
+ U 1.3800 1.7500 0.9912
+ Co 1.8800 1.3500 0.7683
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 7.5798
+_cell_length_b 11.4015
+_cell_length_c 11.2942
+_cell_angle_alpha 90.0000
+_cell_angle_beta 91.0856
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural Rb2TmUCoBr9
+_chemical_formula_sum 'Rb4 Tm2 U2 Co2 Br18'
+_cell_volume 976.1820
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 4 0.2993 0.5070 0.7473 1.0
+ Tm Tm1 2 0.1854 0.2500 0.1561 1.0
+ U U2 2 0.2180 0.2500 0.4467 1.0
+ Co Co3 2 0.2903 0.2500 0.9506 1.0
+ Br Br4 4 0.0053 0.5775 0.1724 1.0
+ Br Br5 4 0.2019 0.5831 0.4607 1.0
+ Br Br6 2 0.1039 0.2500 0.6712 1.0
+ Br Br7 2 0.2751 0.2500 0.9935 1.0
+ Br Br8 2 0.3861 0.2500 0.3056 1.0
+ Br Br9 2 0.4302 0.7500 0.9968 1.0
+ Br Br10 2 0.4684 0.2500 0.6677 1.0
+

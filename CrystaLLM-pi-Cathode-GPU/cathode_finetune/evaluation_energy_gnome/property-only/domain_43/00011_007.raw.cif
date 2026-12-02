@@ -1,0 +1,45 @@
+
+data_Cs4Li4Tb8Se16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Li 0.9800 1.4500 0.9000
+ Tb 1.1000 1.7500 0.9815
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M Cmcm
+_cell_length_a 4.3056
+_cell_length_b 14.5952
+_cell_length_c 14.8743
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 63
+_chemical_formula_structural CsLi(TbSe2)2
+_chemical_formula_sum 'Cs4 Li4 Tb8 Se16'
+_cell_volume 935.8208
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0000 0.1074 0.2500 1.0
+ Li Li1 4 0.0000 0.1686 0.7500 1.0
+ Tb Tb2 8 0.0000 0.3660 0.0603 1.0
+ Se Se3 8 0.0000 0.2572 0.6030 1.0
+ Se Se4 4 0.0000 0.0000 0.0000 1.0
+ Se Se5 4 0.0000 0.4140 0.2500 1.0
+

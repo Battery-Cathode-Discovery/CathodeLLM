@@ -1,0 +1,57 @@
+
+data_Y18Er2Bi4Pb12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Er 1.2400 1.7500 1.0300
+ Bi 2.0200 1.6000 1.0350
+ Pb 2.3300 1.8000 1.1225
+
+_symmetry_space_group_name_H-M Cm
+_cell_length_a 19.1399
+_cell_length_b 4.5854
+_cell_length_c 13.7693
+_cell_angle_alpha 90.0000
+_cell_angle_beta 98.9159
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 8
+_chemical_formula_structural Y9Er(BiPb3)2
+_chemical_formula_sum 'Y18 Er2 Bi4 Pb12'
+_cell_volume 1199.2212
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 2 0.0411 0.5000 0.2725 1
+ Y Y1 2 0.1530 0.5000 0.9427 1
+ Y Y2 2 0.1691 0.0000 0.5383 1
+ Y Y3 2 0.2250 0.5000 0.7129 1
+ Y Y4 2 0.2530 0.0000 0.1319 1
+ Y Y5 2 0.3364 0.5000 0.4514 1
+ Y Y6 2 0.3376 0.0000 0.9338 1
+ Y Y7 2 0.4635 0.0000 0.6950 1
+ Y Y8 2 0.4740 0.5000 0.1353 1
+ Er Er9 2 0.4680 0.0000 0.3930 1
+ Bi Bi10 2 0.1739 0.5000 0.3812 1
+ Bi Bi11 2 0.3185 0.0000 0.6171 1
+ Pb Pb12 2 0.0081 0.0000 0.4915 1
+ Pb Pb13 2 0.0566 0.5000 0.6861 1
+ Pb Pb14 2 0.1317 0.0000 0.1136 1
+ Pb Pb15 2 0.1815 0.0000 0.8231 1
+ Pb Pb16 2 0.3110 0.5000 0.2280 1
+ Pb Pb17 2 0.3843 0.5000 0.8312 1
+

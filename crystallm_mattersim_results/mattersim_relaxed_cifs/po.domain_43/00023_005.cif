@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_KNb8CoSe16
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.00957855
+_cell_length_b   7.00956698
+_cell_length_c   14.80948316
+_cell_angle_alpha   90.00183639
+_cell_angle_beta   89.99908253
+_cell_angle_gamma   120.00015761
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KNb8CoSe16
+_chemical_formula_sum   'K1 Nb8 Co1 Se16'
+_cell_volume   630.16305944
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  -0.00000000  -0.00000045  0.50000000  1.0
+  Nb  Nb1  1  0.00608253  0.50303882  0.79049385  1.0
+  Nb  Nb2  1  0.49695841  0.50303984  0.79049352  1.0
+  Nb  Nb3  1  0.50304107  0.00608466  0.20950386  1.0
+  Nb  Nb4  1  0.99391749  0.49696082  0.20950616  1.0
+  Nb  Nb5  1  0.49695906  0.99391635  0.79049415  1.0
+  Nb  Nb6  1  0.50304144  0.49696098  0.20950846  1.0
+  Nb  Nb7  1  0.00000000  0.00000123  0.20757401  1.0
+  Nb  Nb8  1  -0.00000001  -0.00000089  0.79242599  1.0
+  Co  Co9  1  -0.00000000  -0.00000297  0.00000000  1.0
+  Se  Se10  1  0.16742795  0.83256214  0.09585162  1.0
+  Se  Se11  1  0.16743260  0.33485525  0.09585495  1.0
+  Se  Se12  1  0.33486053  0.16743460  0.90414672  1.0
+  Se  Se13  1  0.83257123  0.16743521  0.90414804  1.0
+  Se  Se14  1  0.66513947  0.83256166  0.09585328  1.0
+  Se  Se15  1  0.83256824  0.66514293  0.90414540  1.0
+  Se  Se16  1  0.16687884  0.83313520  0.32087189  1.0
+  Se  Se17  1  0.16687419  0.33376240  0.32087439  1.0
+  Se  Se18  1  0.33375301  0.16686746  0.67912686  1.0
+  Se  Se19  1  0.83312226  0.16686672  0.67912717  1.0
+  Se  Se20  1  0.66624700  0.83313734  0.32087314  1.0
+  Se  Se21  1  0.83312474  0.66623847  0.67912656  1.0
+  Se  Se22  1  0.33333332  0.66667332  0.90347331  1.0
+  Se  Se23  1  0.66666666  0.33332909  0.09652667  1.0
+  Se  Se24  1  0.33333334  0.66665595  0.67527129  1.0
+  Se  Se25  1  0.66666665  0.33334384  0.32472871  1.0

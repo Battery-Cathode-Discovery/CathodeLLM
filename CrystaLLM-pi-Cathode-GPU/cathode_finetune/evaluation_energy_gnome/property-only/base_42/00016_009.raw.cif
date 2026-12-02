@@ -1,0 +1,44 @@
+
+data_Pr4Dy8Tm12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Pr 1.1300 1.8500 1.0600
+ Dy 1.2200 1.7500 1.1310
+ Tm 1.2500 1.7500 1.0950
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 21.8332
+_cell_length_b 3.6267
+_cell_length_c 11.2365
+_cell_angle_alpha 90.0000
+_cell_angle_beta 120.9153
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural PrDy2Tm3
+_chemical_formula_sum 'Pr4 Dy8 Tm12'
+_cell_volume 760.4730
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Pr Pr0 4 0.1107 0.5000 0.9853 1
+ Dy Dy1 4 0.0571 0.0000 0.1851 1
+ Dy Dy2 4 0.2237 0.5000 0.3494 1
+ Tm Tm3 4 0.0551 0.0000 0.6755 1
+ Tm Tm4 4 0.1101 0.5000 0.4878 1
+ Tm Tm5 4 0.2211 0.5000 0.8460 1
+

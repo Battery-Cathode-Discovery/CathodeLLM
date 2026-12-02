@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Y3AlAg2Pd3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.94147768
+_cell_length_b   12.99449101
+_cell_length_c   7.30893130
+_cell_angle_alpha   90.00000528
+_cell_angle_beta   89.99999944
+_cell_angle_gamma   90.00000017
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y3AlAg2Pd3
+_chemical_formula_sum   'Y6 Al2 Ag4 Pd6'
+_cell_volume   374.34516183
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.49999998  0.79327795  0.80327112  1.0
+  Y  Y1  1  0.50000000  0.70672205  0.30327113  1.0
+  Y  Y2  1  0.50000000  0.20672204  0.80327113  1.0
+  Y  Y3  1  0.50000000  0.29327794  0.30327112  1.0
+  Y  Y4  1  0.49999997  -0.00000000  0.39437895  1.0
+  Y  Y5  1  0.49999999  0.50000000  0.89437895  1.0
+  Al  Al6  1  -0.00000001  0.00000000  0.74417558  1.0
+  Al  Al7  1  0.00000001  0.50000001  0.24417556  1.0
+  Ag  Ag8  1  0.00000001  0.87327811  0.12456715  1.0
+  Ag  Ag9  1  0.00000000  0.62672190  0.62456717  1.0
+  Ag  Ag10  1  -0.00000000  0.12672190  0.12456717  1.0
+  Ag  Ag11  1  -0.00000000  0.37327810  0.62456717  1.0
+  Pd  Pd12  1  0.00000002  0.84199090  0.51468552  1.0
+  Pd  Pd13  1  0.00000001  0.65800910  0.01468552  1.0
+  Pd  Pd14  1  0.00000001  0.15800909  0.51468553  1.0
+  Pd  Pd15  1  0.00000001  0.34199091  0.01468551  1.0
+  Pd  Pd16  1  0.50000002  -0.00000000  0.95989785  1.0
+  Pd  Pd17  1  0.49999999  0.50000001  0.45989786  1.0

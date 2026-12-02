@@ -1,0 +1,46 @@
+
+data_Al40Rh8W6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Al 1.6100 1.2500 0.6750
+ Rh 2.2800 1.3500 0.7450
+ W 2.3600 1.3500 0.7667
+
+_symmetry_space_group_name_H-M P6_3/mmc
+_cell_length_a 8.7098
+_cell_length_b 8.7098
+_cell_length_c 12.7796
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 194
+_chemical_formula_structural Al20Rh4W3
+_chemical_formula_sum 'Al40 Rh8 W6'
+_cell_volume 841.2280
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Al Al0 12 0.1112 0.5556 0.0839 1.0
+ Al Al1 12 0.2066 0.4131 0.5727 1.0
+ Al Al2 6 0.0435 0.5217 0.7500 1.0
+ Al Al3 6 0.1720 0.3440 0.2500 1.0
+ Al Al4 4 0.0000 0.0000 0.1464 1.0
+ Rh Rh5 6 0.0000 0.5000 0.0000 1.0
+ Rh Rh6 2 0.3333 0.6667 0.2500 1.0
+ W W7 6 0.1605 0.3209 0.7500 1.0
+

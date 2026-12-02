@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Cs2KTaZnP4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.91200000
+_cell_length_b   15.36800000
+_cell_length_c   5.92630000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2KTaZnP4
+_chemical_formula_sum   'Cs4 K2 Ta2 Zn2 P8'
+_cell_volume   538.43763710
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.75000000  0.25000000  0.25690000  1.0
+  Cs  Cs0  1  0.75000000  0.75000000  0.74310000  1.0
+  Cs  Cs0  1  0.25000000  0.75000000  0.25690000  1.0
+  Cs  Cs0  1  0.25000000  0.25000000  0.74310000  1.0
+  K  K1  1  0.00000000  0.50000000  0.00000000  1.0
+  K  K1  1  0.50000000  0.00000000  0.00000000  1.0
+  Ta  Ta2  1  0.00000000  0.00000000  0.00000000  1.0
+  Ta  Ta2  1  0.50000000  0.50000000  0.00000000  1.0
+  Zn  Zn3  1  0.00000000  0.00000000  0.50000000  1.0
+  Zn  Zn3  1  0.50000000  0.50000000  0.50000000  1.0
+  P  P4  1  0.77220000  0.09170000  0.76500000  1.0
+  P  P4  1  0.72780000  0.59170000  0.23500000  1.0
+  P  P4  1  0.77220000  0.90830000  0.23500000  1.0
+  P  P4  1  0.22780000  0.90830000  0.76500000  1.0
+  P  P4  1  0.22780000  0.09170000  0.23500000  1.0
+  P  P4  1  0.27220000  0.40830000  0.23500000  1.0
+  P  P4  1  0.72780000  0.40830000  0.76500000  1.0
+  P  P4  1  0.27220000  0.59170000  0.76500000  1.0

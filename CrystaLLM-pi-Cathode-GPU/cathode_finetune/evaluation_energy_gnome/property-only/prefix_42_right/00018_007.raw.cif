@@ -1,0 +1,49 @@
+
+data_Na4Pr4Mg2Ti2O12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Na 0.9300 1.8000 1.1600
+ Pr 1.1300 1.8500 1.0600
+ Mg 1.3100 1.5000 0.8600
+ Ti 1.5400 1.4000 0.8517
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 5.7868
+_cell_length_b 9.8591
+_cell_length_c 5.8510
+_cell_angle_alpha 90.0000
+_cell_angle_beta 101.4506
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural Na2Pr2MgTiO6
+_chemical_formula_sum 'Na4 Pr4 Mg2 Ti2 O12'
+_cell_volume 328.8081
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Na Na0 2 0.0000 0.3468 0.5000 1.0
+ Na Na1 2 0.0000 0.6499 0.5000 1.0
+ Pr Pr2 2 0.0000 0.1653 0.0000 1.0
+ Pr Pr3 2 0.0000 0.8343 0.0000 1.0
+ Mg Mg4 2 0.0000 0.9986 0.5000 1.0
+ Ti Ti5 2 0.0000 0.5041 0.0000 1.0
+ O O6 4 0.1886 0.5014 0.8016 1.0
+ O O7 4 0.2145 0.6525 0.2060 1.0
+ O O8 4 0.2172 0.3488 0.2067 1.0
+

@@ -1,0 +1,43 @@
+
+data_Cs4Rb8As8Pt4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ As 2.1800 1.1500 0.6600
+ Pt 2.2800 1.3500 0.8050
+
+_symmetry_space_group_name_H-M Cmcm
+_cell_length_a 10.8365
+_cell_length_b 8.3695
+_cell_length_c 8.8553
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 63
+_chemical_formula_structural CsRb2As2Pt
+_chemical_formula_sum 'Cs4 Rb8 As8 Pt4'
+_cell_volume 804.7099
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0000 0.3973 0.7500 1.0
+ Rb Rb1 8 0.1888 0.0000 0.0000 1.0
+ As As2 8 0.1303 0.2941 0.2500 1.0
+ Pt Pt3 4 0.0000 0.2088 0.2500 1.0
+

@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Cs2Cr(NiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.22094907
+_cell_length_b   9.53490944
+_cell_length_c   6.85275093
+_cell_angle_alpha   93.73232692
+_cell_angle_beta   87.83937979
+_cell_angle_gamma   95.16276348
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2Cr(NiO3)2
+_chemical_formula_sum   'Cs4 Cr2 Ni4 O12'
+_cell_volume   338.86004207
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.01752847  0.83967566  0.00289248  1.0
+  Cs  Cs1  1  0.48247156  0.66032432  -0.00289247  1.0
+  Cs  Cs2  1  -0.01752846  0.16032433  -0.00289249  1.0
+  Cs  Cs3  1  0.51752844  0.33967566  0.00289249  1.0
+  Cr  Cr4  1  -0.00000001  0.50000003  0.50000001  1.0
+  Cr  Cr5  1  0.49999997  0.00000000  0.49999999  1.0
+  Ni  Ni6  1  -0.00058649  0.83280860  0.50060735  1.0
+  Ni  Ni7  1  0.50058649  0.66719141  0.49939264  1.0
+  Ni  Ni8  1  0.00058648  0.16719141  0.49939263  1.0
+  Ni  Ni9  1  0.49941349  0.33280860  0.50060735  1.0
+  O  O10  1  0.17508406  0.66091876  0.64435745  1.0
+  O  O11  1  0.66393760  0.83646311  0.63466506  1.0
+  O  O12  1  0.82491599  0.33908123  0.35564255  1.0
+  O  O13  1  0.83606237  0.66353688  0.36533493  1.0
+  O  O14  1  0.16393759  0.33646309  0.63466507  1.0
+  O  O15  1  0.32491592  0.83908120  0.35564255  1.0
+  O  O16  1  0.33606235  0.16353691  0.36533494  1.0
+  O  O17  1  0.67508410  0.16091878  0.64435745  1.0
+  O  O18  1  0.17235782  -0.00701946  0.64471444  1.0
+  O  O19  1  0.67235783  0.49298052  0.64471444  1.0
+  O  O20  1  0.82764222  0.00701949  0.35528557  1.0
+  O  O21  1  0.32764221  0.50701947  0.35528557  1.0

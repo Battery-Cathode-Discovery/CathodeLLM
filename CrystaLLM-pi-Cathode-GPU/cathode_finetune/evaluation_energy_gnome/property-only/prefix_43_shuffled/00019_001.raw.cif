@@ -1,0 +1,49 @@
+
+data_Ca1Pr1Al2Ni2O10
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Pr 1.1300 1.8500 1.0600
+ Al 1.6100 1.2500 0.6750
+ Ni 1.9100 1.3500 0.7400
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 5.4028
+_cell_length_b 5.5046
+_cell_length_c 7.3769
+_cell_angle_alpha 107.8484
+_cell_angle_beta 106.0996
+_cell_angle_gamma 107.9290
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural CaPrAl2(NiO5)2
+_chemical_formula_sum 'Ca1 Pr1 Al2 Ni2 O10'
+_cell_volume 182.5744
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 1 0.0000 0.0000 0.0000 1.0
+ Pr Pr1 1 0.0000 0.0000 0.5000 1.0
+ Al Al2 2 0.4116 0.6010 0.7966 1.0
+ Ni Ni3 2 0.2045 0.5038 0.3025 1.0
+ O O4 2 0.1502 0.2616 0.8057 1.0
+ O O5 2 0.2134 0.7385 0.6141 1.0
+ O O6 2 0.2541 0.7278 0.0015 1.0
+ O O7 2 0.3454 0.3517 0.2243 1.0
+ O O8 2 0.4315 0.2626 0.6058 1.0
+

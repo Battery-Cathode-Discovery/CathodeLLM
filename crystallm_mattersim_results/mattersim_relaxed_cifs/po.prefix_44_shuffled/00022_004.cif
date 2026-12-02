@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_YHfAlOs
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.79325127
+_cell_length_b   6.79325118
+_cell_length_c   6.79325129
+_cell_angle_alpha   89.99999955
+_cell_angle_beta   89.99999851
+_cell_angle_gamma   89.99999977
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YHfAlOs
+_chemical_formula_sum   'Y4 Hf4 Al4 Os4'
+_cell_volume   313.49674172
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.75000000  0.25000000  0.25000000  1.0
+  Y  Y1  1  0.75000000  0.75000000  0.75000000  1.0
+  Y  Y2  1  0.25000000  0.75000000  0.25000000  1.0
+  Y  Y3  1  0.25000000  0.25000000  0.75000000  1.0
+  Hf  Hf4  1  0.75000000  0.75000000  0.25000000  1.0
+  Hf  Hf5  1  0.25000000  0.25000000  0.25000000  1.0
+  Hf  Hf6  1  0.75000000  0.25000000  0.75000000  1.0
+  Hf  Hf7  1  0.25000000  0.75000000  0.75000000  1.0
+  Al  Al8  1  0.00000000  0.50000000  0.50000000  1.0
+  Al  Al9  1  -0.00000000  0.00000000  -0.00000000  1.0
+  Al  Al10  1  0.50000000  0.00000000  0.50000000  1.0
+  Al  Al11  1  0.50000000  0.50000000  0.00000000  1.0
+  Os  Os12  1  0.00000000  0.00000000  0.50000000  1.0
+  Os  Os13  1  0.50000000  0.50000000  0.50000000  1.0
+  Os  Os14  1  0.50000000  0.00000000  0.00000000  1.0
+  Os  Os15  1  0.00000000  0.50000000  -0.00000000  1.0

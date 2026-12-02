@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_RbBa3(As2Pt)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.43188471
+_cell_length_b   4.37473986
+_cell_length_c   18.72560952
+_cell_angle_alpha   90.96828781
+_cell_angle_beta   87.92329482
+_cell_angle_gamma   130.38757970
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbBa3(As2Pt)3
+_chemical_formula_sum   'Rb1 Ba3 As6 Pt3'
+_cell_volume   401.04835547
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  -0.09951862  0.09730618  -0.00041519  1.0
+  Ba  Ba1  1  0.05355034  0.03959058  0.71296493  1.0
+  Ba  Ba2  1  0.01519579  -0.00282029  0.28181845  1.0
+  Ba  Ba3  1  -0.04719306  -0.03218262  0.49708169  1.0
+  As  As4  1  0.38044327  0.63152585  0.85912413  1.0
+  As  As5  1  0.37189682  0.60701009  0.14121263  1.0
+  As  As6  1  0.65160548  0.39556859  0.86041661  1.0
+  As  As7  1  0.64332714  0.36722812  0.14071963  1.0
+  As  As8  1  0.60170887  0.12811257  0.38293734  1.0
+  As  As9  1  0.62784649  0.15476141  0.61828402  1.0
+  Pt  Pt10  1  0.51120528  0.99317377  0.25705549  1.0
+  Pt  Pt11  1  0.53888307  1.02880560  0.74479633  1.0
+  Pt  Pt12  1  0.41771582  -0.07474651  0.50400395  1.0

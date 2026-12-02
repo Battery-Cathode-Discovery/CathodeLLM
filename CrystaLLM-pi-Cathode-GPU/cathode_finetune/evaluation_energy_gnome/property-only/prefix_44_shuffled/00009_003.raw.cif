@@ -1,0 +1,52 @@
+
+data_Dy2Y2Sc3Al1Pt4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Dy 1.2200 1.7500 1.1310
+ Y 1.2200 1.8000 1.0400
+ Sc 1.3600 1.6000 0.8850
+ Al 1.6100 1.2500 0.6750
+ Pt 2.2800 1.3500 0.8050
+
+_symmetry_space_group_name_H-M Pm
+_cell_length_a 7.0315
+_cell_length_b 4.5240
+_cell_length_c 8.3812
+_cell_angle_alpha 90.0000
+_cell_angle_beta 93.2290
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 6
+_chemical_formula_structural Dy2Y2Sc3AlPt4
+_chemical_formula_sum 'Dy2 Y2 Sc3 Al1 Pt4'
+_cell_volume 266.9185
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 1 0.0432 0.5000 0.3259 1.0
+ Dy Dy1 1 0.4710 0.0000 0.8160 1.0
+ Dy Dy2 1 0.5190 0.5000 0.1843 1.0
+ Y Y3 1 0.9889 0.0000 0.6567 1.0
+ Sc Sc4 1 0.1332 0.5000 0.9296 1.0
+ Sc Sc5 1 0.6421 0.5000 0.5659 1.0
+ Sc Sc6 1 0.8656 0.0000 0.0706 1.0
+ Al Al7 1 0.3595 0.0000 0.4326 1.0
+ Pt Pt8 1 0.2478 0.0000 0.1091 1.0
+ Pt Pt9 1 0.2673 0.5000 0.6172 1.0
+ Pt Pt10 1 0.7342 0.0000 0.3909 1.0
+ Pt Pt11 1 0.7492 0.5000 0.8991 1.0
+

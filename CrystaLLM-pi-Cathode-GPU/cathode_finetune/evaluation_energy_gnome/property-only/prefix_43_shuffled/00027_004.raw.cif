@@ -1,0 +1,51 @@
+
+data_K2Ce4V2Zn2Se12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ K 0.8200 2.2000 1.5200
+ Ce 1.1200 1.8500 1.0800
+ V 1.6300 1.3500 0.7775
+ Zn 1.6500 1.3500 0.8800
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M Pc
+_cell_length_a 9.5690
+_cell_length_b 7.3065
+_cell_length_c 9.5501
+_cell_angle_alpha 90.0000
+_cell_angle_beta 123.0276
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 7
+_chemical_formula_structural KCe2VZnSe6
+_chemical_formula_sum 'K2 Ce4 V2 Zn2 Se12'
+_cell_volume 559.0403
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ K K0 2 0.7764 0.2447 0.4302 1.0
+ Ce Ce1 2 0.3317 0.3283 0.6733 1.0
+ Ce Ce2 2 0.6681 0.1748 0.8297 1.0
+ V V3 2 0.9895 0.2592 0.9912 1.0
+ Zn Zn4 2 0.2495 0.2178 0.2411 1.0
+ Se Se5 2 0.0488 0.4479 0.8070 1.0
+ Se Se6 2 0.2228 0.0495 0.0472 1.0
+ Se Se7 2 0.4089 0.3100 0.3960 1.0
+ Se Se8 2 0.5630 0.1898 0.0575 1.0
+ Se Se9 2 0.7771 0.4544 0.7100 1.0
+ Se Se10 2 0.9466 0.0517 0.1819 1.0
+

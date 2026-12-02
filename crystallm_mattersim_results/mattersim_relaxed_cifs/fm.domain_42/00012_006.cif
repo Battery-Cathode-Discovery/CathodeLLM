@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.07659136
+_cell_length_b   12.07657762
+_cell_length_c   9.31323805
+_cell_angle_alpha   89.99950825
+_cell_angle_beta   90.00040604
+_cell_angle_gamma   119.99975906
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1176.30688302
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53072343  0.46928271  0.31560666  1.0
+  Cs  Cs1  1  0.06143543  0.53073569  0.81561246  1.0
+  Cs  Cs2  1  0.93853582  0.46928524  0.31561208  1.0
+  Cs  Cs3  1  0.46924045  0.93854913  0.81561335  1.0
+  Cs  Cs4  1  0.53072836  0.06144475  0.31561353  1.0
+  Cs  Cs5  1  0.46927241  0.53073580  0.81560649  1.0
+  Cs  Cs6  1  0.86663432  0.73328869  0.00472770  1.0
+  Cs  Cs7  1  0.13335238  0.86664475  0.50472273  1.0
+  Cs  Cs8  1  0.86661865  0.13334113  0.00471513  1.0
+  Cs  Cs9  1  0.73327945  0.86662865  0.50472611  1.0
+  Cs  Cs10  1  0.13333129  0.26670827  0.50472241  1.0
+  Cs  Cs11  1  0.26670266  0.13337352  0.00472848  1.0
+  Al  Al12  1  0.66665179  0.33332835  0.71150814  1.0
+  Al  Al13  1  0.33331880  0.66666515  0.21150816  1.0
+  Te  Te14  1  0.78905007  0.57811870  0.61399294  1.0
+  Te  Te15  1  0.21092652  0.78906388  0.11399288  1.0
+  Te  Te16  1  0.78904155  0.21093069  0.61398911  1.0
+  Te  Te17  1  0.57810539  0.78905400  0.11398443  1.0
+  Te  Te18  1  0.21091791  0.42188018  0.11398046  1.0
+  Te  Te19  1  0.42186728  0.21094502  0.61397569  1.0
+  Te  Te20  1  0.66665659  0.33333336  0.00603393  1.0
+  Te  Te21  1  0.33332813  0.66666738  0.50603400  1.0
+  Br  Br22  1  -0.00000652  -0.00000316  0.76459656  1.0
+  Br  Br23  1  -0.00001216  -0.00000188  0.26459657  1.0

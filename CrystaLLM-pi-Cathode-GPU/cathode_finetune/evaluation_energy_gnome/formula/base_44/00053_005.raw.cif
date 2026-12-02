@@ -1,0 +1,61 @@
+
+data_Rb4Hf1Zr7Se16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Hf 1.3000 1.5500 0.8500
+ Zr 1.3300 1.5500 0.8600
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 8.8756
+_cell_length_b 8.9236
+_cell_length_c 11.8669
+_cell_angle_alpha 89.8890
+_cell_angle_beta 89.8920
+_cell_angle_gamma 89.9852
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural Rb4HfZr7Se16
+_chemical_formula_sum 'Rb4 Hf1 Zr7 Se16'
+_cell_volume 937.1116
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 1 0.3454 0.4092 0.9476 1
+ Rb Rb1 1 0.3454 0.9071 0.5494 1
+ Rb Rb2 1 0.8452 0.9006 0.0454 1
+ Rb Rb3 1 0.8484 0.4091 0.4477 1
+ Hf Hf4 1 0.6644 0.9045 0.3413 1
+ Zr Zr5 1 0.1605 0.9035 0.8439 1
+ Zr Zr6 1 0.1609 0.4046 0.1708 1
+ Zr Zr7 1 0.1627 0.9026 0.1702 1
+ Zr Zr8 1 0.1646 0.4056 0.6590 1
+ Zr Zr9 1 0.6619 0.4051 0.1666 1
+ Zr Zr10 1 0.6649 0.9013 0.8338 1
+ Zr Zr11 1 0.6646 0.4029 0.6805 1
+ Se Se12 1 0.0691 0.6380 0.4287 1
+ Se Se13 1 0.0819 0.1486 0.0119 1
+ Se Se14 1 0.0822 0.6496 0.9913 1
+ Se Se15 1 0.0839 0.1512 0.6716 1
+ Se Se16 1 0.4137 0.1470 0.2222 1
+ Se Se17 1 0.4148 0.6488 0.7215 1
+ Se Se18 1 0.4239 0.6533 0.2229 1
+ Se Se19 1 0.4245 0.1496 0.7205 1
+ Se Se20 1 0.4242 0.6442 0.9749 1
+ Se Se21 1 0.4253 0.1461 0.9735 1
+ Se Se22 1 0.5740 0.6511

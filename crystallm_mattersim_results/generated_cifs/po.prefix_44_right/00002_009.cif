@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_YTa(NbSe2)8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.99700000
+_cell_length_b   6.99700000
+_cell_length_c   13.89300000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YTa(NbSe2)8
+_chemical_formula_sum   'Y1 Ta1 Nb8 Se16'
+_cell_volume   589.04763307
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.00000000  0.00000000  0.50000000  1.0
+  Ta  Ta1  1  0.00000000  0.00000000  0.00000000  1.0
+  Nb  Nb2  1  0.01390000  0.50690000  0.76190000  1.0
+  Nb  Nb2  1  0.49310000  0.50700000  0.76190000  1.0
+  Nb  Nb2  1  0.50700000  0.01390000  0.23810000  1.0
+  Nb  Nb2  1  0.98610000  0.49310000  0.23810000  1.0
+  Nb  Nb2  1  0.49310000  0.98610000  0.76190000  1.0
+  Nb  Nb2  1  0.50690000  0.49300000  0.23810000  1.0
+  Nb  Nb3  1  0.00000000  0.00000000  0.23800000  1.0
+  Nb  Nb3  1  0.00000000  0.00000000  0.76200000  1.0
+  Se  Se4  1  0.16840000  0.83150000  0.11790000  1.0
+  Se  Se4  1  0.16850000  0.33690000  0.11790000  1.0
+  Se  Se4  1  0.33690000  0.16840000  0.88210000  1.0
+  Se  Se4  1  0.83160000  0.16850000  0.88210000  1.0
+  Se  Se4  1  0.66310000  0.83150000  0.11790000  1.0
+  Se  Se4  1  0.83150000  0.66310000  0.88210000  1.0
+  Se  Se5  1  0.16860000  0.83140000  0.35870000  1.0
+  Se  Se5  1  0.16860000  0.33720000  0.35870000  1.0
+  Se  Se5  1  0.33720000  0.16860000  0.64130000  1.0
+  Se  Se5  1  0.83140000  0.16860000  0.64130000  1.0
+  Se  Se5  1  0.66280000  0.83140000  0.35870000  1.0
+  Se  Se5  1  0.83140000  0.66280000  0.64130000  1.0
+  Se  Se6  1  0.33333333  0.66666667  0.88130000  1.0
+  Se  Se6  1  0.66666667  0.33333333  0.11870000  1.0
+  Se  Se7  1  0.33333333  0.66666667  0.63660000  1.0
+  Se  Se7  1  0.66666667  0.33333333  0.36340000  1.0

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_La6AlCd5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.52230825
+_cell_length_b   7.84761543
+_cell_length_c   16.57382356
+_cell_angle_alpha   89.99999782
+_cell_angle_beta   89.99999844
+_cell_angle_gamma   90.00000158
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La6AlCd5
+_chemical_formula_sum   'La12 Al2 Cd10'
+_cell_volume   718.25898610
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.50000000  0.25578208  0.33731419  1.0
+  La  La1  1  0.49999998  0.74421792  0.33731419  1.0
+  La  La2  1  -0.00000001  0.24421791  0.83731419  1.0
+  La  La3  1  -0.00000001  0.75578208  0.83731421  1.0
+  La  La4  1  0.00000001  0.75578208  0.16268581  1.0
+  La  La5  1  -0.00000001  0.24421791  0.16268581  1.0
+  La  La6  1  0.50000000  0.74421792  0.66268580  1.0
+  La  La7  1  0.49999999  0.25578208  0.66268581  1.0
+  La  La8  1  0.50000000  0.23884038  -0.00000000  1.0
+  La  La9  1  0.49999998  0.76115961  -0.00000001  1.0
+  La  La10  1  0.00000000  0.26115962  0.50000001  1.0
+  La  La11  1  -0.00000001  0.73884037  0.50000000  1.0
+  Al  Al12  1  0.49999999  0.50000001  0.49999999  1.0
+  Al  Al13  1  0.00000001  0.00000001  -0.00000001  1.0
+  Cd  Cd14  1  0.50000000  0.50000001  0.16618484  1.0
+  Cd  Cd15  1  -0.00000000  0.00000001  0.66618482  1.0
+  Cd  Cd16  1  0.00000000  -0.00000001  0.33381517  1.0
+  Cd  Cd17  1  0.49999999  0.50000000  0.83381517  1.0
+  Cd  Cd18  1  0.49999999  0.00000001  0.17336074  1.0
+  Cd  Cd19  1  0.00000001  0.50000000  0.67336073  1.0
+  Cd  Cd20  1  0.00000002  0.50000001  0.32663927  1.0
+  Cd  Cd21  1  0.50000002  -0.00000000  0.82663928  1.0
+  Cd  Cd22  1  0.50000000  0.00000000  0.50000000  1.0
+  Cd  Cd23  1  0.00000001  0.50000000  -0.00000000  1.0

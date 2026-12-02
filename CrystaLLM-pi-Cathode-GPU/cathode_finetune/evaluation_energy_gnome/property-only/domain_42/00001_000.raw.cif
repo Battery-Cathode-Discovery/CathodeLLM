@@ -1,0 +1,48 @@
+
+data_Cs4Na4Hf2O8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Na 0.9300 1.8000 1.1600
+ Hf 1.3000 1.5500 0.8500
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 6.3455
+_cell_length_b 6.4757
+_cell_length_c 9.5007
+_cell_angle_alpha 91.0115
+_cell_angle_beta 90.3516
+_cell_angle_gamma 90.6275
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Cs2Na2HfO4
+_chemical_formula_sum 'Cs4 Na4 Hf2 O8'
+_cell_volume 390.3248
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.1024 0.7506 0.1755 1.0
+ Cs Cs1 2 0.3768 0.2509 0.5083 1.0
+ Na Na2 2 0.1353 0.6877 0.5562 1.0
+ Na Na3 2 0.3870 0.2393 0.0594 1.0
+ Hf Hf4 2 0.1212 0.7193 0.8372 1.0
+ O O5 2 0.1142 0.7287 0.6913 1.0
+ O O6 2 0.1846 0.8448 0.9332 1.0
+ O O7 2 0.2070 0.4912 0.8875 1.0
+ O O8 2 0.2956 0.4960 0.3024 1.0
+

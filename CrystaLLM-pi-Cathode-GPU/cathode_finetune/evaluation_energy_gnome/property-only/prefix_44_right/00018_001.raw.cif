@@ -1,0 +1,57 @@
+
+data_Cs4Ni12P12O44
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Ni 1.9100 1.3500 0.7400
+ P 2.1900 1.0000 0.5500
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P2_1/c
+_cell_length_a 7.3341
+_cell_length_b 18.4426
+_cell_length_c 8.2686
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.1329
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 14
+_chemical_formula_structural CsNi3P3O11
+_chemical_formula_sum 'Cs4 Ni12 P12 O44'
+_cell_volume 1116.7877
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.3550 0.0670 0.7524 1.0
+ Ni Ni1 4 0.1212 0.2042 0.3171 1.0
+ Ni Ni2 4 0.1433 0.5896 0.1140 1.0
+ Ni Ni3 4 0.4010 0.7484 0.0206 1.0
+ P P4 4 0.1297 0.6313 0.4376 1.0
+ P P5 4 0.1944 0.0705 0.1820 1.0
+ P P6 4 0.3650 0.6628 0.7684 1.0
+ O O7 4 0.0207 0.1819 0.5590 1.0
+ O O8 4 0.0311 0.1293 0.1185 1.0
+ O O9 4 0.0704 0.5949 0.3038 1.0
+ O O10 4 0.1942 0.7244 0.7459 1.0
+ O O11 4 0.2212 0.5640 0.5855 1.0
+ O O12 4 0.2568 0.5419 0.9944 1.0
+ O O13 4 0.2660 0.2102 0.8442 1.0
+ O O14 4 0.2687 0.0103 0.2754 1.0
+ O O15 4 0.2851 0.6698 0.4452 1.0
+ O O16 4 0.3106 0.1492 0.3448 1.0
+ O O17 4 0.3371 0.6661 0.1208 1.0
+

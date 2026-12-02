@@ -1,0 +1,59 @@
+
+data_Sc36Al2Re14Se4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Sc 1.3600 1.6000 0.8850
+ Al 1.6100 1.2500 0.6750
+ Re 1.9000 1.3500 0.7125
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M Cm
+_cell_length_a 15.3378
+_cell_length_b 7.6595
+_cell_length_c 10.6604
+_cell_angle_alpha 90.0000
+_cell_angle_beta 128.1547
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 8
+_chemical_formula_structural Sc18AlRe7Se2
+_chemical_formula_sum 'Sc36 Al2 Re14 Se4'
+_cell_volume 981.0453
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Sc Sc0 4 0.1377 0.2411 0.1431 1.0
+ Sc Sc1 4 0.1675 0.2463 0.5930 1.0
+ Sc Sc2 4 0.2154 0.2499 0.9417 1.0
+ Sc Sc3 4 0.2831 0.2613 0.5409 1.0
+ Sc Sc4 4 0.4998 0.2685 0.2488 1.0
+ Sc Sc5 2 0.0000 0.0000 0.0028 1.0
+ Sc Sc6 2 0.0577 0.5000 0.7700 1.0
+ Sc Sc7 2 0.2119 0.0000 0.4044 1.0
+ Sc Sc8 2 0.3057 0.5000 0.8210 1.0
+ Sc Sc9 2 0.3181 0.0000 0.8109 1.0
+ Sc Sc10 2 0.3537 0.0000 0.2388 1.0
+ Sc Sc11 2 0.4155 0.0000 0.5265 1.0
+ Al Al12 2 0.4193 0.5000 0.5270 1.0
+ Re Re13 4 0.4190 0.3327 0.3709 1.0
+ Re Re14 4 0.4947 0.1622 0.8601 1.0
+ Re Re15 2 0.0721 0.5000 0.3579 1.0
+ Re Re16 2 0.0940 0.0000 0.7252 1.0
+ Re Re17 2 0.3385 0.5000 0.1781 1.0
+ Se Se18 2 0.0901 0.0000 0.3502 1.0
+ Se Se19 2 0.2737 0.5000 0.2867 1.0
+

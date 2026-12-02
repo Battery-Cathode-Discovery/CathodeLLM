@@ -1,0 +1,46 @@
+
+data_Rb2Zr2Ga2Se8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Zr 1.3300 1.5500 0.8600
+ Ga 1.8100 1.3000 0.7600
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P2_1
+_cell_length_a 6.5961
+_cell_length_b 7.0378
+_cell_length_c 9.7918
+_cell_angle_alpha 90.0000
+_cell_angle_beta 108.6392
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 4
+_chemical_formula_structural RbZrGaSe4
+_chemical_formula_sum 'Rb2 Zr2 Ga2 Se8'
+_cell_volume 429.1185
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 2 0.2562 0.9931 0.0614 1.0
+ Zr Zr1 2 0.2220 0.7734 0.5517 1.0
+ Ga Ga2 2 0.2271 0.2256 0.3464 1.0
+ Se Se3 2 0.0235 0.0006 0.3198 1.0
+ Se Se4 2 0.0274 0.5130 0.3231 1.0
+ Se Se5 2 0.4328 0.4875 0.1831 1.0
+ Se Se6 2 0.4396 0.3833 0.5763 1.0
+

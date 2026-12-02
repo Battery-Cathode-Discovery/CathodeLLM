@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_K3Rb(NiH4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.62050064
+_cell_length_b   5.62050107
+_cell_length_c   9.40566418
+_cell_angle_alpha   89.99999939
+_cell_angle_beta   90.00000420
+_cell_angle_gamma   120.00000155
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3Rb(NiH4)2
+_chemical_formula_sum   'K3 Rb1 Ni2 H8'
+_cell_volume   257.31797792
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.33333333  0.66666666  0.76959713  1.0
+  K  K1  1  0.66666666  0.33333334  0.23040287  1.0
+  K  K2  1  0.00000001  -0.00000002  -0.00000002  1.0
+  Rb  Rb3  1  -0.00000000  0.00000000  0.50000001  1.0
+  Ni  Ni4  1  0.33333335  0.66666666  0.21608622  1.0
+  Ni  Ni5  1  0.66666667  0.33333334  0.78391377  1.0
+  H  H6  1  0.18335669  0.36671341  0.26965040  1.0
+  H  H7  1  0.63328660  0.81664329  0.26965039  1.0
+  H  H8  1  0.81664330  0.18335669  0.73034961  1.0
+  H  H9  1  0.81664331  0.63328662  0.73034961  1.0
+  H  H10  1  0.18335668  0.81664329  0.26965039  1.0
+  H  H11  1  0.36671339  0.18335669  0.73034961  1.0
+  H  H12  1  0.33333333  0.66666668  0.05297406  1.0
+  H  H13  1  0.66666667  0.33333335  0.94702594  1.0

@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_CsZr2(FeH6)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.71666526
+_cell_length_b   4.71666534
+_cell_length_c   9.54571522
+_cell_angle_alpha   90.00000176
+_cell_angle_beta   89.99999578
+_cell_angle_gamma   120.00000335
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsZr2(FeH6)2
+_chemical_formula_sum   'Cs1 Zr2 Fe2 H12'
+_cell_volume   183.91163655
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  -0.00000001  -0.00000000  0.00000001  1.0
+  Zr  Zr1  1  0.33333336  0.66666670  0.61730511  1.0
+  Zr  Zr2  1  0.66666665  0.33333331  0.38269487  1.0
+  Fe  Fe3  1  0.33333334  0.66666666  0.31588014  1.0
+  Fe  Fe4  1  0.66666667  0.33333334  0.68411986  1.0
+  H  H5  1  0.02011069  0.51005534  0.21759389  1.0
+  H  H6  1  0.97988929  0.48994466  0.78240609  1.0
+  H  H7  1  0.48994465  0.51005535  0.21759389  1.0
+  H  H8  1  0.51005537  0.48994465  0.78240610  1.0
+  H  H9  1  0.48994467  0.97988931  0.21759391  1.0
+  H  H10  1  0.51005536  0.02011073  0.78240611  1.0
+  H  H11  1  0.17104054  0.34208108  0.40802500  1.0
+  H  H12  1  0.82895944  0.65791890  0.59197500  1.0
+  H  H13  1  0.65791889  0.82895947  0.40802501  1.0
+  H  H14  1  0.34208108  0.17104052  0.59197499  1.0
+  H  H15  1  0.17104059  0.82895947  0.40802501  1.0
+  H  H16  1  0.82895943  0.17104051  0.59197499  1.0

@@ -1,0 +1,49 @@
+
+data_Li6La6Al2Pd16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Li 0.9800 1.4500 0.9000
+ La 1.1000 1.9500 1.1720
+ Al 1.6100 1.2500 0.6750
+ Pd 2.2000 1.4000 0.8462
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 9.6621
+_cell_length_b 8.3417
+_cell_length_c 8.8143
+_cell_angle_alpha 90.0000
+_cell_angle_beta 122.2842
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural Li3La3AlPd8
+_chemical_formula_sum 'Li6 La6 Al2 Pd16'
+_cell_volume 599.9506
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Li Li0 4 0.0003 0.5011 0.7458 1.0
+ Li Li1 2 0.0000 0.2532 0.0000 1.0
+ La La2 2 0.0000 0.0020 0.5000 1.0
+ La La3 2 0.0000 0.2495 0.5000 1.0
+ La La4 2 0.0000 0.7538 0.0000 1.0
+ Al Al5 2 0.0000 0.7449 0.5000 1.0
+ Pd Pd6 4 0.2497 0.5062 0.0078 1.0
+ Pd Pd7 4 0.2499 0.2497 0.4898 1.0
+ Pd Pd8 4 0.2499 0.9948 0.2484 1.0
+ Pd Pd9 4 0.2499 0.7478 0.7490 1.0
+

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.08553578
+_cell_length_b   12.08555777
+_cell_length_c   9.30643762
+_cell_angle_alpha   90.00015890
+_cell_angle_beta   90.00000900
+_cell_angle_gamma   120.00015826
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1177.18851578
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53090424  0.46906802  0.31527072  1.0
+  Cs  Cs1  1  0.06183168  0.53090188  0.81526824  1.0
+  Cs  Cs2  1  0.93816127  0.46906699  0.31526789  1.0
+  Cs  Cs3  1  0.46909423  0.93815905  0.81526911  1.0
+  Cs  Cs4  1  0.53089867  0.06182696  0.31526983  1.0
+  Cs  Cs5  1  0.46907187  0.53090103  0.81527101  1.0
+  Cs  Cs6  1  0.86680180  0.73360212  0.00597550  1.0
+  Cs  Cs7  1  0.13318899  0.86679492  0.50598164  1.0
+  Cs  Cs8  1  0.86680079  0.13318803  0.00598494  1.0
+  Cs  Cs9  1  0.73360511  0.86679760  0.50597221  1.0
+  Cs  Cs10  1  0.13319176  0.26638432  0.50598150  1.0
+  Cs  Cs11  1  0.26638800  0.13318578  0.00597538  1.0
+  Al  Al12  1  0.66666355  0.33332727  0.71205548  1.0
+  Al  Al13  1  0.33333047  0.66666067  0.21205536  1.0
+  Te  Te14  1  0.78878017  0.57756128  0.61439406  1.0
+  Te  Te15  1  0.21121359  0.78877694  0.11439200  1.0
+  Te  Te16  1  0.78877711  0.21120671  0.61439838  1.0
+  Te  Te17  1  0.57756740  0.78877581  0.11440189  1.0
+  Te  Te18  1  0.21121251  0.42242379  0.11440618  1.0
+  Te  Te19  1  0.42242528  0.21120792  0.61440810  1.0
+  Te  Te20  1  0.66666674  0.33332873  0.00670676  1.0
+  Te  Te21  1  0.33332863  0.66666191  0.50670663  1.0
+  Br  Br22  1  -0.00000561  -0.00000383  0.76609359  1.0
+  Br  Br23  1  0.00000175  -0.00000393  0.26609361  1.0

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sr4Tl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.51709971
+_cell_length_b   10.51710004
+_cell_length_c   9.19629836
+_cell_angle_alpha   89.99999706
+_cell_angle_beta   90.00000331
+_cell_angle_gamma   89.99999925
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr4Tl
+_chemical_formula_sum   'Sr16 Tl4'
+_cell_volume   1017.19694983
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.50000001  0.19651173  0.92282640  1.0
+  Sr  Sr1  1  0.30348827  0.49999999  0.67282639  1.0
+  Sr  Sr2  1  0.00000001  0.19651173  0.82717361  1.0
+  Sr  Sr3  1  0.69651173  0.00000000  0.57717360  1.0
+  Sr  Sr4  1  -0.00000001  0.30348826  0.42282640  1.0
+  Sr  Sr5  1  0.80348827  0.49999999  0.07717360  1.0
+  Sr  Sr6  1  0.49999999  0.30348827  0.32717361  1.0
+  Sr  Sr7  1  0.69651174  0.50000001  0.67282639  1.0
+  Sr  Sr8  1  -0.00000001  0.80348827  0.82717361  1.0
+  Sr  Sr9  1  0.80348827  -0.00000001  0.17282639  1.0
+  Sr  Sr10  1  0.19651173  0.00000000  0.17282639  1.0
+  Sr  Sr11  1  0.30348826  -0.00000001  0.57717360  1.0
+  Sr  Sr12  1  0.19651172  0.50000001  0.07717360  1.0
+  Sr  Sr13  1  0.50000001  0.69651174  0.32717360  1.0
+  Sr  Sr14  1  0.49999999  0.80348827  0.92282641  1.0
+  Sr  Sr15  1  0.00000001  0.69651173  0.42282639  1.0
+  Tl  Tl16  1  0.50000000  -0.00000000  0.25000000  1.0
+  Tl  Tl17  1  0.50000000  0.49999999  -0.00000000  1.0
+  Tl  Tl18  1  -0.00000000  0.00000002  0.50000000  1.0
+  Tl  Tl19  1  -0.00000001  0.50000000  0.75000000  1.0

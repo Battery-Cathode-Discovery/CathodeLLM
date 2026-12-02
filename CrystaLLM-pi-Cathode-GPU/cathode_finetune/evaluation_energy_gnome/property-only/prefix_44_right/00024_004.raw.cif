@@ -1,0 +1,60 @@
+
+data_Y20Ho12Cd8In4Si24O144
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Ho 1.2300 1.7500 1.0410
+ Cd 1.6900 1.5500 1.0900
+ In 1.7800 1.5500 0.9400
+ Si 1.9000 1.1000 0.5400
+ Si 1.9000 1.1000 0.5400
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 16.0072
+_cell_length_b 9.2096
+_cell_length_c 23.1125
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0205
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural Y5Ho3Cd2InSi6O48
+_chemical_formula_sum 'Y20 Ho12 Cd8 In4 Si24 O144'
+_cell_volume 3391.8218
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 4 0.0000 0.9999 0.7501 1.0
+ Y Y1 4 0.0000 0.0000 0.9180 1.0
+ Y Y2 4 0.1666 0.4999 0.5789 1.0
+ Y Y3 4 0.1666 0.5000 0.0789 1.0
+ Y Y4 4 0.1667 0.4999 0.7500 1.0
+ Ho Ho5 4 0.0000 0.0000 0.4164 1.0
+ Ho Ho6 4 0.1667 0.5000 0.2501 1.0
+ Ho Ho7 4 0.1668 0.4999 0.9215 1.0
+ Cd Cd8 4 0.1667 0.9998 0.4166 1.0
+ Cd Cd9 4 0.1670 0.9998 0.9167 1.0
+ In In10 2 0.0000 0.3332 0.5000 1.0
+ In In11 2 0.0000 0.6667 0.0000 1.0
+ Si Si12 4 0.0228 0.3842 0.1413 1.0
+ Si Si13 4 0.1378 0.6362 0.3596 1.0
+ Si Si14 4 0.1418 0.8597 0.1416 1.0
+ Si Si15 4 0.1431 0.1402 0.6411 1.0
+ Si Si16 4 0.1841 0.1384 0.1415 1.0
+ Si Si17 4 0.1859 0.8590 0.6415 1.0
+ O O18 4 0.0008 0.

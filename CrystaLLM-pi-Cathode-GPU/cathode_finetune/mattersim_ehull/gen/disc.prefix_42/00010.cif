@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Rb4Sc2TiBr12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.75240000
+_cell_length_b   7.75240000
+_cell_length_c   11.20120000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb4Sc2TiBr12
+_chemical_formula_sum   'Rb4 Sc2 Ti1 Br12'
+_cell_volume   673.18882416
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.00000000  0.50000000  0.78790000  1.0
+  Rb  Rb0  1  0.50000000  0.00000000  0.78790000  1.0
+  Rb  Rb0  1  0.00000000  0.50000000  0.21210000  1.0
+  Rb  Rb0  1  0.50000000  0.00000000  0.21210000  1.0
+  Sc  Sc1  1  0.00000000  0.00000000  0.00000000  1.0
+  Sc  Sc2  1  0.50000000  0.50000000  0.50000000  1.0
+  Ti  Ti3  1  0.00000000  0.00000000  0.50000000  1.0
+  Br  Br4  1  0.23680000  0.23680000  0.00000000  1.0
+  Br  Br4  1  0.76320000  0.23680000  0.00000000  1.0
+  Br  Br4  1  0.23680000  0.76320000  0.00000000  1.0
+  Br  Br4  1  0.76320000  0.76320000  0.00000000  1.0
+  Br  Br5  1  0.24940000  0.24940000  0.50000000  1.0
+  Br  Br5  1  0.75060000  0.24940000  0.50000000  1.0
+  Br  Br5  1  0.24940000  0.75060000  0.50000000  1.0
+  Br  Br5  1  0.75060000  0.75060000  0.50000000  1.0
+  Br  Br6  1  0.00000000  0.00000000  0.74030000  1.0
+  Br  Br6  1  0.00000000  0.00000000  0.25970000  1.0
+  Br  Br7  1  0.50000000  0.50000000  0.73470000  1.0
+  Br  Br7  1  0.50000000  0.50000000  0.26530000  1.0

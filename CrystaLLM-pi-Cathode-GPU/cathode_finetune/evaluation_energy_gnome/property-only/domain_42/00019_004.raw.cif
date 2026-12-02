@@ -1,0 +1,45 @@
+
+data_Rb32Ti24B4Br80
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Ti 1.5400 1.4000 0.8517
+ B 2.0400 0.8500 0.4100
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M Fm-3m
+_cell_length_a 16.8767
+_cell_length_b 16.8767
+_cell_length_c 16.8767
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 225
+_chemical_formula_structural Rb8Ti6BBr20
+_chemical_formula_sum 'Rb32 Ti24 B4 Br80'
+_cell_volume 4809.8536
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 32 0.1399 0.1399 0.3601 1.0
+ Ti Ti1 24 0.0000 0.0000 0.1297 1.0
+ B B2 4 0.0000 0.0000 0.0000 1.0
+ Br Br3 48 0.0000 0.1551 0.1551 1.0
+ Br Br4 24 0.0000 0.0000 0.3004 1.0
+ Br Br5 8 0.2500 0.2500 0.2500 1.0
+

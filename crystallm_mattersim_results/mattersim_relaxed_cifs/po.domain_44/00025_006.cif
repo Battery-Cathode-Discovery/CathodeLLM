@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_CsNbAl2VSe10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.54685784
+_cell_length_b   8.36326445
+_cell_length_c   9.54156375
+_cell_angle_alpha   64.36912536
+_cell_angle_beta   100.76957188
+_cell_angle_gamma   88.28186140
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsNbAl2VSe10
+_chemical_formula_sum   'Cs1 Nb1 Al2 V1 Se10'
+_cell_volume   459.09082713
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.75762025  0.50585064  0.33970526  1.0
+  Nb  Nb1  1  1.07155306  1.03569912  -0.05491621  1.0
+  Al  Al2  1  0.15195478  0.48019037  0.94890797  1.0
+  Al  Al3  1  0.78965906  0.95116474  0.66064717  1.0
+  V  V4  1  1.18438924  -0.03269503  0.34041577  1.0
+  Se  Se5  1  0.09719682  0.10731249  0.65360566  1.0
+  Se  Se6  1  -0.08459666  0.72816415  0.93734639  1.0
+  Se  Se7  1  0.07375380  0.37550399  0.74263649  1.0
+  Se  Se8  1  0.24963136  0.77321633  0.23679003  1.0
+  Se  Se9  1  0.48020477  -0.04299131  0.01124020  1.0
+  Se  Se10  1  0.48602314  1.06611971  0.43143543  1.0
+  Se  Se11  1  0.50327020  0.50257589  0.99017963  1.0
+  Se  Se12  1  0.65153019  0.13589278  0.79433249  1.0
+  Se  Se13  1  0.98873608  0.80885281  0.51918795  1.0
+  Se  Se14  1  0.97377388  0.20754329  0.11248577  1.0

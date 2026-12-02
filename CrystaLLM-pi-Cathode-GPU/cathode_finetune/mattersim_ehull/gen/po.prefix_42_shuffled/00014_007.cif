@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_RbNaHfSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.58070000
+_cell_length_b   13.24180000
+_cell_length_c   6.64540000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   109.76590000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbNaHfSe3
+_chemical_formula_sum   'Rb4 Na4 Hf4 Se12'
+_cell_volume   793.40138420
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.35850000  0.44320000  0.17170000  1.0
+  Rb  Rb0  1  0.64150000  0.55680000  0.82830000  1.0
+  Rb  Rb0  1  0.64150000  0.94320000  0.32830000  1.0
+  Rb  Rb0  1  0.35850000  0.05680000  0.67170000  1.0
+  Na  Na1  1  0.01770000  0.84980000  0.52080000  1.0
+  Na  Na1  1  0.98230000  0.15020000  0.47920000  1.0
+  Na  Na1  1  0.98230000  0.34980000  0.97920000  1.0
+  Na  Na1  1  0.01770000  0.65020000  0.02080000  1.0
+  Hf  Hf2  1  0.28340000  0.75330000  0.34390000  1.0
+  Hf  Hf2  1  0.71660000  0.24670000  0.65610000  1.0
+  Hf  Hf2  1  0.71660000  0.25330000  0.15610000  1.0
+  Hf  Hf2  1  0.28340000  0.74670000  0.84390000  1.0
+  Se  Se3  1  0.08970000  0.34340000  0.50390000  1.0
+  Se  Se3  1  0.91030000  0.65660000  0.49610000  1.0
+  Se  Se3  1  0.91030000  0.84340000  0.99610000  1.0
+  Se  Se3  1  0.08970000  0.15660000  0.00390000  1.0
+  Se  Se4  1  0.24250000  0.89930000  0.08220000  1.0
+  Se  Se4  1  0.75750000  0.10070000  0.91780000  1.0
+  Se  Se4  1  0.75750000  0.39930000  0.41780000  1.0
+  Se  Se4  1  0.24250000  0.60070000  0.58220000  1.0
+  Se  Se5  1  0.49040000  0.80830000  0.67160000  1.0
+  Se  Se5  1  0.50960000  0.19170000  0.32840000  1.0
+  Se  Se5  1  0.50960000  0.30830000  0.82840000  1.0
+  Se  Se5  1  0.49040000  0.69170000  0.17160000  1.0

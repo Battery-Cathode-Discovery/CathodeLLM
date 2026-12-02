@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ce3Al2InRu2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.42425817
+_cell_length_b   4.16741429
+_cell_length_c   12.09832462
+_cell_angle_alpha   89.99999695
+_cell_angle_beta   90.00000309
+_cell_angle_gamma   90.00000358
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce3Al2InRu2
+_chemical_formula_sum   'Ce6 Al4 In2 Ru4'
+_cell_volume   374.32167454
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.24648181  0.00000002  0.62659456  1.0
+  Ce  Ce1  1  0.24648178  0.50000004  0.12659459  1.0
+  Ce  Ce2  1  0.75351823  -0.00000002  0.62659458  1.0
+  Ce  Ce3  1  0.75351824  0.49999996  0.12659460  1.0
+  Ce  Ce4  1  0.49999999  -0.00000005  0.35581102  1.0
+  Ce  Ce5  1  0.49999998  0.50000008  0.85581100  1.0
+  Al  Al6  1  0.19695818  -0.00000005  0.92365100  1.0
+  Al  Al7  1  0.19695819  0.49999993  0.42365100  1.0
+  Al  Al8  1  0.80304179  -0.00000002  0.92365101  1.0
+  Al  Al9  1  0.80304179  0.49999994  0.42365100  1.0
+  In  In10  1  0.00000001  -0.00000019  0.31997454  1.0
+  In  In11  1  0.00000000  0.50000002  0.81997456  1.0
+  Ru  Ru12  1  0.00000001  0.00000070  0.09601920  1.0
+  Ru  Ru13  1  0.00000003  0.50000051  0.59601916  1.0
+  Ru  Ru14  1  0.49999996  -0.00000066  1.02930407  1.0
+  Ru  Ru15  1  0.49999999  0.49999978  0.52930409  1.0

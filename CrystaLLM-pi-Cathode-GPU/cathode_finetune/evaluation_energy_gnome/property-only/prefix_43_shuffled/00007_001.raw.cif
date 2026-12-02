@@ -1,0 +1,53 @@
+
+data_Ce1Y1Er1Al4Os6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ce 1.1200 1.8500 1.0800
+ Y 1.2200 1.8000 1.0400
+ Er 1.2400 1.7500 1.0300
+ Al 1.6100 1.2500 0.6750
+ Os 2.2000 1.3000 0.6730
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 5.3652
+_cell_length_b 5.4117
+_cell_length_c 8.5150
+_cell_angle_alpha 71.5741
+_cell_angle_beta 71.2341
+_cell_angle_gamma 60.5096
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural CeYEr(Al2Os3)2
+_chemical_formula_sum 'Ce1 Y1 Er1 Al4 Os6'
+_cell_volume 195.1933
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ce Ce0 1 0.0655 0.7435 0.3172 1.0
+ Y Y1 1 0.9341 0.2568 0.6842 1.0
+ Er Er2 1 0.0642 0.2538 0.1833 1.0
+ Al Al3 1 0.4993 0.5009 0.5005 1.0
+ Al Al4 1 0.5002 0.0009 0.9994 1.0
+ Al Al5 1 0.5004 0.9992 0.5005 1.0
+ Al Al6 1 0.9992 0.5009 0.9995 1.0
+ Os Os7 1 0.0006 0.9979 0.9996 1.0
+ Os Os8 1 0.4999 0.4999 0.8096 1.0
+ Os Os9 1 0.5022 0.4978 0.1906 1.0
+ Os Os10 1 0.5031 0.9994 0.6909 1.0
+ Os Os11 1 0.9937 0.7498 0.6878 1.0
+ Os Os12 1 0.9964 0.7508 0.3117 1.0
+

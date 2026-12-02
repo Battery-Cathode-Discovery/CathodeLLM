@@ -1,0 +1,46 @@
+
+data_Tl12Sn1Pb3
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Tl 1.6200 1.9000 1.3325
+ Sn 1.9600 1.4500 0.8300
+ Pb 2.3300 1.8000 1.1225
+
+_symmetry_space_group_name_H-M P4/mmm
+_cell_length_a 5.0020
+_cell_length_b 5.0020
+_cell_length_c 19.5843
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 123
+_chemical_formula_structural Tl12SnPb3
+_chemical_formula_sum 'Tl12 Sn1 Pb3'
+_cell_volume 490.3950
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Tl Tl0 4 0.0000 0.5000 0.1221 1
+ Tl Tl1 4 0.0000 0.5000 0.3742 1
+ Tl Tl2 2 0.5000 0.5000 0.2476 1
+ Tl Tl3 1 0.5000 0.5000 0.0000 1
+ Tl Tl4 1 0.5000 0.5000 0.5000 1
+ Sn Sn5 1 0.0000 0.0000 0.0000 1
+ Pb Pb6 2 0.0000 0.0000 0.2479 1
+ Pb Pb7 1 0.0000 0.0000 0.5000 1
+

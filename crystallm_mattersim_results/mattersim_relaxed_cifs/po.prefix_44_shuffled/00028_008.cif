@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs2RbSb2Pd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   15.14616431
+_cell_length_b   7.48406715
+_cell_length_c   11.98392485
+_cell_angle_alpha   90.00000536
+_cell_angle_beta   101.36025159
+_cell_angle_gamma   89.99998885
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2RbSb2Pd
+_chemical_formula_sum   'Cs8 Rb4 Sb8 Pd4'
+_cell_volume   1331.82232165
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.07712355  0.00000001  0.76347114  1.0
+  Cs  Cs1  1  0.57712356  0.50000007  0.76347103  1.0
+  Cs  Cs2  1  0.92287644  0.00000005  0.23652889  1.0
+  Cs  Cs3  1  0.42287643  0.50000005  0.23652889  1.0
+  Cs  Cs4  1  0.21321295  0.00000003  0.12837152  1.0
+  Cs  Cs5  1  0.71321294  0.49999998  0.12837149  1.0
+  Cs  Cs6  1  0.78678704  0.00000001  0.87162855  1.0
+  Cs  Cs7  1  0.28678706  0.49999998  0.87162852  1.0
+  Rb  Rb8  1  0.14792361  0.50000001  0.43664668  1.0
+  Rb  Rb9  1  0.64792364  0.00000001  0.43664678  1.0
+  Rb  Rb10  1  0.85207640  0.50000001  0.56335329  1.0
+  Rb  Rb11  1  0.35207636  0.00000002  0.56335323  1.0
+  Sb  Sb12  1  -0.02819034  0.49999998  0.18425346  1.0
+  Sb  Sb13  1  0.47180961  -0.00000002  0.18425349  1.0
+  Sb  Sb14  1  1.02819033  0.49999999  0.81574647  1.0
+  Sb  Sb15  1  0.52819043  -0.00000006  0.81574661  1.0
+  Sb  Sb16  1  0.14638113  0.50000000  0.11969454  1.0
+  Sb  Sb17  1  0.64638110  -0.00000002  0.11969453  1.0
+  Sb  Sb18  1  0.85361886  0.50000003  0.88030542  1.0
+  Sb  Sb19  1  0.35361888  0.00000002  0.88030553  1.0
+  Pd  Pd20  1  0.00000001  0.69358820  -0.00000009  1.0
+  Pd  Pd21  1  0.50000000  0.80641173  0.00000004  1.0
+  Pd  Pd22  1  0.00000001  0.30641173  0.00000004  1.0
+  Pd  Pd23  1  0.50000000  0.19358819  -0.00000006  1.0

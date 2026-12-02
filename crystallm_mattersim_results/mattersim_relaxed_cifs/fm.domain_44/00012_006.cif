@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.08925812
+_cell_length_b   12.08925528
+_cell_length_c   9.33006416
+_cell_angle_alpha   89.99993331
+_cell_angle_beta   89.99998603
+_cell_angle_gamma   119.99995465
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1180.90417799
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53067883  0.46929446  0.31788824  1.0
+  Cs  Cs1  1  0.06138178  0.53067756  0.81788687  1.0
+  Cs  Cs2  1  0.93861416  0.46929428  0.31788664  1.0
+  Cs  Cs3  1  0.46931969  0.93861290  0.81788733  1.0
+  Cs  Cs4  1  0.53067627  0.06137905  0.31788776  1.0
+  Cs  Cs5  1  0.46929705  0.53067737  0.81788845  1.0
+  Cs  Cs6  1  0.86693563  0.73387025  0.00088344  1.0
+  Cs  Cs7  1  0.13305699  0.86692997  0.50088766  1.0
+  Cs  Cs8  1  0.86693298  0.13304957  0.00088256  1.0
+  Cs  Cs9  1  0.73387784  0.86693007  0.50087399  1.0
+  Cs  Cs10  1  0.13305399  0.26610891  0.50087321  1.0
+  Cs  Cs11  1  0.26611174  0.13304937  0.00086895  1.0
+  Al  Al12  1  0.66666453  0.33332899  0.71350841  1.0
+  Al  Al13  1  0.33333109  0.66666235  0.21350836  1.0
+  Te  Te14  1  0.78879809  0.57759554  0.61628978  1.0
+  Te  Te15  1  0.21119793  0.78879504  0.11628862  1.0
+  Te  Te16  1  0.78879338  0.21119029  0.61629550  1.0
+  Te  Te17  1  0.57759995  0.78879174  0.11629771  1.0
+  Te  Te18  1  0.21119590  0.42239248  0.11630347  1.0
+  Te  Te19  1  0.42239404  0.21119354  0.61630458  1.0
+  Te  Te20  1  0.66666528  0.33332751  0.00774209  1.0
+  Te  Te21  1  0.33332890  0.66666088  0.50774204  1.0
+  Br  Br22  1  -0.00000713  -0.00000608  0.75986216  1.0
+  Br  Br23  1  0.00000108  -0.00000603  0.25986218  1.0

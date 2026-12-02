@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Nd3Y3IrI10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.84430000
+_cell_length_b   9.87510000
+_cell_length_c   9.96980000
+_cell_angle_alpha   107.00160000
+_cell_angle_beta   96.80860000
+_cell_angle_gamma   104.72020000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nd3Y3IrI10
+_chemical_formula_sum   'Nd3 Y3 Ir1 I10'
+_cell_volume   698.60111708
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nd  Nd0  1  0.03190000  0.71470000  0.91110000  1.0
+  Nd  Nd1  1  0.85350000  0.07380000  0.74690000  1.0
+  Nd  Nd2  1  0.97600000  0.28580000  0.08860000  1.0
+  Y  Y3  1  0.11210000  0.04100000  0.24940000  1.0
+  Y  Y4  1  0.34710000  0.12420000  0.95590000  1.0
+  Y  Y5  1  0.65030000  0.87630000  0.04550000  1.0
+  Ir  Ir6  1  0.00000000  0.00030000  0.00020000  1.0
+  I  I7  1  0.08410000  0.37030000  0.81700000  1.0
+  I  I8  1  0.22600000  0.74530000  0.65720000  1.0
+  I  I9  1  0.25480000  0.08800000  0.65320000  1.0
+  I  I10  1  0.35170000  0.45000000  0.27390000  1.0
+  I  I11  1  0.45760000  0.81750000  0.31700000  1.0
+  I  I12  1  0.54330000  0.18400000  0.68110000  1.0
+  I  I13  1  0.64900000  0.54820000  0.72500000  1.0
+  I  I14  1  0.74590000  0.91320000  0.34480000  1.0
+  I  I15  1  0.77130000  0.25270000  0.34390000  1.0
+  I  I16  1  0.91500000  0.62940000  0.18260000  1.0

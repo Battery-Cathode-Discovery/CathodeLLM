@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.08400936
+_cell_length_b   12.08402582
+_cell_length_c   9.31286491
+_cell_angle_alpha   90.00001980
+_cell_angle_beta   89.99999352
+_cell_angle_gamma   120.00001601
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1177.70511890
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.06042263  0.53021129  0.81923906  1.0
+  Cs  Cs1  1  0.53021128  0.06042259  0.31923909  1.0
+  Cs  Cs2  1  0.46978872  0.53021129  0.81923903  1.0
+  Cs  Cs3  1  0.93957738  0.46978870  0.31923906  1.0
+  Cs  Cs4  1  0.46978873  0.93957743  0.81923909  1.0
+  Cs  Cs5  1  0.53021132  0.46978872  0.31923906  1.0
+  Cs  Cs6  1  0.13282662  0.26565268  0.51164443  1.0
+  Cs  Cs7  1  0.86717363  0.13282641  0.01164439  1.0
+  Cs  Cs8  1  0.73434720  0.86717364  0.51164440  1.0
+  Cs  Cs9  1  0.86717314  0.73434737  0.01164457  1.0
+  Cs  Cs10  1  0.13282603  0.86717328  0.51164446  1.0
+  Cs  Cs11  1  0.26565275  0.13282635  0.01164438  1.0
+  Al  Al12  1  0.33333342  0.66666667  0.21486708  1.0
+  Al  Al13  1  0.66666666  0.33333341  0.71486709  1.0
+  Te  Te14  1  0.21113697  0.42227385  0.11698970  1.0
+  Te  Te15  1  0.78886306  0.21113690  0.61698964  1.0
+  Te  Te16  1  0.57772651  0.78886290  0.11698950  1.0
+  Te  Te17  1  0.78886331  0.57772631  0.61698961  1.0
+  Te  Te18  1  0.21113693  0.78886312  0.11698964  1.0
+  Te  Te19  1  0.42227373  0.21113706  0.61698960  1.0
+  Te  Te20  1  0.33333335  0.66666668  0.50963953  1.0
+  Te  Te21  1  0.66666663  0.33333330  0.00963954  1.0
+  Br  Br22  1  0.00000004  0.00000006  0.27246803  1.0
+  Br  Br23  1  -0.00000005  -0.00000004  0.77246803  1.0

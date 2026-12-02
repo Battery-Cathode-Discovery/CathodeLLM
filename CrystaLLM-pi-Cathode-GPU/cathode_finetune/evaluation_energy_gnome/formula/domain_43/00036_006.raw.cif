@@ -1,0 +1,47 @@
+
+data_K4Li4Ho4P24Pd80
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ K 0.8200 2.2000 1.5200
+ Li 0.9800 1.4500 0.9000
+ Ho 1.2300 1.7500 1.0410
+ P 2.1900 1.0000 0.5500
+ Pd 2.2000 1.4000 0.8462
+
+_symmetry_space_group_name_H-M F-43m
+_cell_length_a 12.2815
+_cell_length_b 12.2815
+_cell_length_c 12.2815
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 216
+_chemical_formula_structural KLiHo(P3Pd10)2
+_chemical_formula_sum 'K4 Li4 Ho4 P24 Pd80'
+_cell_volume 1856.9193
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ K K0 4 0.2500 0.2500 0.7500 1.0
+ Li Li1 4 0.2500 0.2500 0.2500 1.0
+ Ho Ho2 4 0.0000 0.0000 0.0000 1.0
+ P P3 24 0.0000 0.0000 0.2656 1.0
+ Pd Pd4 48 0.0034 0.1711 0.8289 1.0
+ Pd Pd5 16 0.1122 0.1122 0.3878 1.0
+ Pd Pd6 16 0.1136 0.1136 0.6136 1.0
+

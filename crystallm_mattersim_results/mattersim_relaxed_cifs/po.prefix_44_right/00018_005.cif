@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Na2Pr2MgTiO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.89934078
+_cell_length_b   10.08027015
+_cell_length_c   5.91429383
+_cell_angle_alpha   90.00007794
+_cell_angle_beta   113.17200456
+_cell_angle_gamma   89.99993766
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2Pr2MgTiO6
+_chemical_formula_sum   'Na4 Pr4 Mg2 Ti2 O12'
+_cell_volume   323.33216149
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.50000003  0.83931161  0.50000000  1.0
+  Na  Na1  1  -0.00000002  0.33931157  0.49999999  1.0
+  Na  Na2  1  0.50000002  0.16337264  0.50000003  1.0
+  Na  Na3  1  -0.00000002  0.66337261  0.49999999  1.0
+  Pr  Pr4  1  0.50000007  0.67424654  -0.00000005  1.0
+  Pr  Pr5  1  -0.00000005  0.17424647  0.00000001  1.0
+  Pr  Pr6  1  0.49999994  0.32915418  0.00000007  1.0
+  Pr  Pr7  1  0.00000005  0.82915415  0.00000000  1.0
+  Mg  Mg8  1  0.50000005  0.50156034  0.50000000  1.0
+  Mg  Mg9  1  0.00000007  0.00156036  0.49999996  1.0
+  Ti  Ti10  1  0.50000004  0.00147989  0.00000002  1.0
+  Ti  Ti11  1  0.00000003  0.50147988  -0.00000005  1.0
+  O  O12  1  0.27945094  0.00160586  0.21576268  1.0
+  O  O13  1  0.77945096  0.50160584  0.21576260  1.0
+  O  O14  1  0.72054896  0.00160586  0.78423743  1.0
+  O  O15  1  0.22054900  0.50160586  0.78423735  1.0
+  O  O16  1  0.23964024  0.14256957  0.74811133  1.0
+  O  O17  1  0.73964036  0.64256963  0.74811123  1.0
+  O  O18  1  0.76035968  0.14256959  0.25188877  1.0
+  O  O19  1  0.26035977  0.64256949  0.25188860  1.0
+  O  O20  1  0.23970527  0.86066203  0.74807411  1.0
+  O  O21  1  0.73970527  0.36066201  0.74807409  1.0
+  O  O22  1  0.76029470  0.86066202  0.25192590  1.0
+  O  O23  1  0.26029464  0.36066197  0.25192595  1.0

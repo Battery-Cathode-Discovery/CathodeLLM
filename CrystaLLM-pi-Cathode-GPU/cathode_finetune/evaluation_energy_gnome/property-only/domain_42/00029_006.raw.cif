@@ -1,0 +1,45 @@
+
+data_Cs2Mn2Ni2Se6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Mn 1.5500 1.4000 0.8775
+ Ni 1.9100 1.3500 0.7400
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 9.2140
+_cell_length_b 3.7972
+_cell_length_c 9.7482
+_cell_angle_alpha 90.0000
+_cell_angle_beta 117.3403
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural CsMnNiSe3
+_chemical_formula_sum 'Cs2 Mn2 Ni2 Se6'
+_cell_volume 303.2832
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.2273 0.7500 0.2564 1.0
+ Mn Mn1 2 0.3255 0.2500 0.8454 1.0
+ Ni Ni2 2 0.0872 0.7500 0.6035 1.0
+ Se Se3 2 0.1445 0.7500 0.8609 1.0
+ Se Se4 2 0.2175 0.2500 0.5664 1.0
+ Se Se5 2 0.4821 0.2500 0.1374 1.0
+

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.08012974
+_cell_length_b   12.08016472
+_cell_length_c   9.30874989
+_cell_angle_alpha   90.00064230
+_cell_angle_beta   89.99991709
+_cell_angle_gamma   120.00028645
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1176.42757215
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53046486  0.46949417  0.31981619  1.0
+  Cs  Cs1  1  0.06096771  0.53046334  0.81981428  1.0
+  Cs  Cs2  1  0.93902792  0.46949344  0.31981419  1.0
+  Cs  Cs3  1  0.46953535  0.93902641  0.81981515  1.0
+  Cs  Cs4  1  0.53046027  0.06096486  0.31981533  1.0
+  Cs  Cs5  1  0.46949632  0.53046269  0.81981630  1.0
+  Cs  Cs6  1  0.86697130  0.73394234  0.00918565  1.0
+  Cs  Cs7  1  0.13301873  0.86696409  0.50919142  1.0
+  Cs  Cs8  1  0.86697093  0.13302044  0.00919448  1.0
+  Cs  Cs9  1  0.73394469  0.86696847  0.50918320  1.0
+  Cs  Cs10  1  0.13302374  0.26604736  0.50919189  1.0
+  Cs  Cs11  1  0.26605018  0.13301670  0.00918629  1.0
+  Al  Al12  1  0.66666503  0.33332943  0.71763187  1.0
+  Al  Al13  1  0.33333102  0.66666281  0.21763190  1.0
+  Te  Te14  1  0.78884377  0.57768836  0.61949671  1.0
+  Te  Te15  1  0.21115037  0.78884047  0.11949437  1.0
+  Te  Te16  1  0.78884157  0.21114471  0.61950077  1.0
+  Te  Te17  1  0.57769307  0.78884000  0.11950570  1.0
+  Te  Te18  1  0.21114984  0.42229840  0.11950970  1.0
+  Te  Te19  1  0.42230037  0.21114556  0.61951220  1.0
+  Te  Te20  1  0.66666525  0.33332747  0.01160870  1.0
+  Te  Te21  1  0.33332888  0.66666077  0.51160870  1.0
+  Br  Br22  1  -0.00000278  -0.00000113  0.76703751  1.0
+  Br  Br23  1  0.00000161  -0.00000119  0.26703750  1.0

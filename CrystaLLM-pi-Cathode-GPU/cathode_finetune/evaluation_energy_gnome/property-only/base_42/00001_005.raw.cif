@@ -1,0 +1,44 @@
+
+data_Sm12Y4Ir12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Sm 1.1700 1.8500 1.2290
+ Y 1.2200 1.8000 1.0400
+ Ir 2.2000 1.3500 0.7650
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 10.8666
+_cell_length_b 9.5694
+_cell_length_c 6.7463
+_cell_angle_alpha 90.0000
+_cell_angle_beta 103.0668
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Sm3YIr3
+_chemical_formula_sum 'Sm12 Y4 Ir12'
+_cell_volume 684.2035
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Sm Sm0 4 0.0000 0.1908 0.5000 1
+ Sm Sm1 4 0.0000 0.2763 0.0000 1
+ Sm Sm2 4 0.2012 0.5000 0.5018 1
+ Y Y3 4 0.2117 0.0000 0.9543 1
+ Ir Ir4 8 0.2465 0.2498 0.2531 1
+ Ir Ir5 4 0.0540 0.0000 0.2120 1
+

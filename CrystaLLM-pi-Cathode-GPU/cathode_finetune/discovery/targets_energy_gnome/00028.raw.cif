@@ -1,0 +1,54 @@
+
+data_Na2Li2In4P4S16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Na 0.9300 1.8000 1.1600
+ Li 0.9800 1.4500 0.9000
+ In 1.7800 1.5500 0.9400
+ P 2.1900 1.0000 0.5500
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M P2_1
+_cell_length_a 9.9270
+_cell_length_b 7.0314
+_cell_length_c 10.3573
+_cell_angle_alpha 90.0000
+_cell_angle_beta 103.4686
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 4
+_chemical_formula_structural NaLiIn2(PS4)2
+_chemical_formula_sum 'Na2 Li2 In4 P4 S16'
+_cell_volume 706.1168
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Na Na0 2 0.0596 0.4732 0.7073 1.0
+ Li Li1 2 0.2246 0.3404 0.4006 1.0
+ In In2 2 0.3107 0.9840 0.9693 1.0
+ In In3 2 0.4441 0.6399 0.3304 1.0
+ P P4 2 0.1757 0.6206 0.0919 1.0
+ P P5 2 0.3866 0.4168 0.7856 1.0
+ S S6 2 0.0381 0.4254 0.1729 1.0
+ S S7 2 0.0581 0.1503 0.4339 1.0
+ S S8 2 0.1662 0.4874 0.9198 1.0
+ S S9 2 0.2463 0.1029 0.7523 1.0
+ S S10 2 0.2689 0.8125 0.1841 1.0
+ S S11 2 0.3425 0.6422 0.5606 1.0
+ S S12 2 0.4158 0.1231 0.3366 1.0
+ S S13 2 0.4834 0.5079 0.0588 1.0
+

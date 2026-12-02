@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs2NaHoBi2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.59659146
+_cell_length_b   18.91090750
+_cell_length_c   7.47474942
+_cell_angle_alpha   89.99999995
+_cell_angle_beta   90.00000246
+_cell_angle_gamma   90.00000618
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2NaHoBi2
+_chemical_formula_sum   'Cs8 Na4 Ho4 Bi8'
+_cell_volume   1073.81082936
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.71260408  0.18291503  0.49999999  1.0
+  Cs  Cs1  1  0.28739592  0.81708497  0.50000000  1.0
+  Cs  Cs2  1  0.28739592  0.18291502  -0.00000001  1.0
+  Cs  Cs3  1  0.78739592  0.31708498  0.00000000  1.0
+  Cs  Cs4  1  0.78739592  0.68291502  0.50000000  1.0
+  Cs  Cs5  1  0.21260409  0.68291502  -0.00000000  1.0
+  Cs  Cs6  1  0.21260407  0.31708498  0.49999999  1.0
+  Cs  Cs7  1  0.71260407  0.81708497  0.00000000  1.0
+  Na  Na8  1  0.50000001  0.00000000  0.75000000  1.0
+  Na  Na9  1  0.50000000  0.00000000  0.25000000  1.0
+  Na  Na10  1  -0.00000001  0.50000000  0.25000000  1.0
+  Na  Na11  1  -0.00000000  0.50000000  0.75000000  1.0
+  Ho  Ho12  1  0.50000000  0.50000000  0.75000001  1.0
+  Ho  Ho13  1  0.49999999  0.50000000  0.24999999  1.0
+  Ho  Ho14  1  -0.00000001  0.00000000  0.24999999  1.0
+  Ho  Ho15  1  0.00000001  0.00000001  0.75000000  1.0
+  Bi  Bi16  1  0.71552916  0.40547279  0.50000000  1.0
+  Bi  Bi17  1  0.28447086  0.59452720  0.50000000  1.0
+  Bi  Bi18  1  0.28447084  0.40547279  -0.00000000  1.0
+  Bi  Bi19  1  0.78447085  0.09452721  0.00000001  1.0
+  Bi  Bi20  1  0.78447084  0.90547279  0.50000000  1.0
+  Bi  Bi21  1  0.21552914  0.90547279  0.00000000  1.0
+  Bi  Bi22  1  0.21552917  0.09452721  0.50000001  1.0
+  Bi  Bi23  1  0.71552915  0.59452720  0.00000000  1.0

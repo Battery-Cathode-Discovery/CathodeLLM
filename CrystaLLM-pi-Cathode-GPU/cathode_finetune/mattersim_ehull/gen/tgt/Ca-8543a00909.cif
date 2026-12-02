@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Ca6RhIO12
+_symmetry_space_group_name_H-M   P-1
+_cell_length_a   5.59681855
+_cell_length_b   5.87882091
+_cell_length_c   8.08790514
+_cell_angle_alpha   88.94192203
+_cell_angle_beta   89.92371391
+_cell_angle_gamma   89.72419256
+_symmetry_Int_Tables_number   2
+_chemical_formula_structural   Ca6RhIO12
+_chemical_formula_sum   'Ca6 Rh1 I1 O12'
+_cell_volume   266.06520413
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  2  0.02300100  0.43095000  0.76820800  1.0
+  Ca  Ca1  2  0.49303200  0.95071900  0.77888300  1.0
+  Ca  Ca2  1  0.00000000  0.00000000  0.50000000  1.0
+  Ca  Ca3  1  0.50000000  0.50000000  0.00000000  1.0
+  Rh  Rh4  1  0.00000000  0.00000000  0.00000000  1.0
+  I  I5  1  0.50000000  0.50000000  0.50000000  1.0
+  O  O6  2  0.10803200  0.94403200  0.23296000  1.0
+  O  O7  2  0.17437300  0.71935000  0.93779600  1.0
+  O  O8  2  0.22594800  0.67396100  0.55705900  1.0
+  O  O9  2  0.29323000  0.18484200  0.95651200  1.0
+  O  O10  2  0.33722800  0.23305900  0.57853700  1.0
+  O  O11  2  0.37769500  0.44659200  0.28346400  1.0

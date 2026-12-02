@@ -1,0 +1,53 @@
+
+data_Cs2Y2Se6O18
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Y 1.2200 1.8000 1.0400
+ Se 2.5500 1.1500 1.0133
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M Pc
+_cell_length_a 5.6357
+_cell_length_b 6.4439
+_cell_length_c 15.0140
+_cell_angle_alpha 90.0000
+_cell_angle_beta 112.4509
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 7
+_chemical_formula_structural CsY(SeO3)3
+_chemical_formula_sum 'Cs2 Y2 Se6 O18'
+_cell_volume 503.1788
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.6476 0.4767 0.4057 1.0
+ Y Y1 2 0.3355 0.0078 0.1047 1.0
+ Se Se2 2 0.1172 0.0718 0.3595 1.0
+ Se Se3 2 0.5171 0.4271 0.6515 1.0
+ Se Se4 2 0.8730 0.1675 0.6436 1.0
+ O O5 2 0.0764 0.1465 0.2285 1.0
+ O O6 2 0.1704 0.2374 0.4929 1.0
+ O O7 2 0.2149 0.2143 0.9158 1.0
+ O O8 2 0.2856 0.4077 0.6517 1.0
+ O O9 2 0.3554 0.0157 0.3670 1.0
+ O O10 2 0.4225 0.2016 0.6416 1.0
+ O O11 2 0.5471 0.3540 0.2250 1.0
+ O O12 2 0.6910 0.1014 0.0358 1.0
+ O O13 2 0.8059 0.0505 0.6409 1.0
+

@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_CsCrP2Se7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.20305036
+_cell_length_b   10.02898679
+_cell_length_c   7.34823886
+_cell_angle_alpha   89.99977081
+_cell_angle_beta   97.32410096
+_cell_angle_gamma   90.00012323
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsCrP2Se7
+_chemical_formula_sum   'Cs2 Cr2 P4 Se14'
+_cell_volume   672.68870985
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.49999976  0.41532586  0.00000040  1.0
+  Cs  Cs1  1  -0.00000038  0.91532561  0.00000061  1.0
+  Cr  Cr2  1  0.49999992  1.00087883  0.49999997  1.0
+  Cr  Cr3  1  0.00000008  0.50087885  0.49999994  1.0
+  P  P4  1  0.29949858  0.65019310  0.42230983  1.0
+  P  P5  1  0.79949857  0.15019309  0.42230991  1.0
+  P  P6  1  0.70050151  0.65019311  0.57768999  1.0
+  P  P7  1  0.20050152  0.15019307  0.57769005  1.0
+  Se  Se8  1  0.36943844  0.82769453  0.27766138  1.0
+  Se  Se9  1  0.86943846  0.32769451  0.27766143  1.0
+  Se  Se10  1  0.63056159  0.82769418  0.72233845  1.0
+  Se  Se11  1  0.13056162  0.32769420  0.72233842  1.0
+  Se  Se12  1  0.35213966  0.02471068  0.76458051  1.0
+  Se  Se13  1  0.85213973  0.52471074  0.76458038  1.0
+  Se  Se14  1  0.64786033  0.02471098  0.23541959  1.0
+  Se  Se15  1  0.14786041  0.52471092  0.23541950  1.0
+  Se  Se16  1  0.32100524  0.17245666  0.33806304  1.0
+  Se  Se17  1  0.82100533  0.67245667  0.33806324  1.0
+  Se  Se18  1  0.67899472  0.17245618  0.66193651  1.0
+  Se  Se19  1  0.17899472  0.67245625  0.66193651  1.0
+  Se  Se20  1  0.50000015  0.50778602  0.50000004  1.0
+  Se  Se21  1  0.00000005  0.00778595  0.50000030  1.0

@@ -1,0 +1,57 @@
+
+data_Rb8Ta12Br28O20
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Ta 1.5000 1.4500 0.8200
+ Br 2.9600 1.1500 0.8825
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 21.9307
+_cell_length_b 10.7529
+_cell_length_c 10.6179
+_cell_angle_alpha 90.0000
+_cell_angle_beta 112.7538
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural Rb2Ta3Br7O5
+_chemical_formula_sum 'Rb8 Ta12 Br28 O20'
+_cell_volume 2319.4903
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 4 0.1052 0.4356 0.1874 1.0
+ Rb Rb1 4 0.1072 0.5660 0.6838 1.0
+ Ta Ta2 4 0.1764 0.2105 0.5102 1.0
+ Ta Ta3 4 0.1767 0.7898 0.4896 1.0
+ Ta Ta4 4 0.1773 0.7884 0.2100 1.0
+ Br Br5 4 0.0753 0.2221 0.4115 1.0
+ Br Br6 4 0.0767 0.7777 0.3876 1.0
+ Br Br7 4 0.0766 0.2216 0.8869 1.0
+ Br Br8 4 0.2256 0.7735 0.9876 1.0
+ Br Br9 4 0.2264 0.2278 0.2659 1.0
+ Br Br10 4 0.2266 0.9843 0.5006 1.0
+ Br Br11 2 0.0000 0.0002 0.0000 1.0
+ Br Br12 2 0.0000 0.9997 0.5000 1.0
+ O O13 4 0.1230 0.6264 0.0002 1.0
+ O O14 4 0.1245 0.3730 0.5000 1.0
+ O O15 4 0.1249 0.6236 0.3774 1.0
+ O O16 4 0.1250 0.3765 0.6277 1.0
+ O O17 4 0.1701 0.8741 0.1704 1.0
+

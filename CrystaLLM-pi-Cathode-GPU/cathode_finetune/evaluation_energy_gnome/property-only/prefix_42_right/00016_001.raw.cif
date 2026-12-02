@@ -1,0 +1,50 @@
+
+data_Ca1Dy3B8O16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Dy 1.2200 1.7500 1.1310
+ B 2.0400 0.8500 0.4100
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-3
+_cell_length_a 4.6201
+_cell_length_b 4.6201
+_cell_length_c 15.5840
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 147
+_chemical_formula_structural CaDy3(BO2)8
+_chemical_formula_sum 'Ca1 Dy3 B8 O16'
+_cell_volume 288.7966
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 1 0.0000 0.0000 0.0000 1.0
+ Dy Dy1 2 0.0000 0.0000 0.2574 1.0
+ Dy Dy2 1 0.0000 0.0000 0.5000 1.0
+ B B3 2 0.3333 0.6667 0.1339 1.0
+ B B4 2 0.3333 0.6667 0.3786 1.0
+ B B5 2 0.3333 0.6667 0.6229 1.0
+ B B6 2 0.3333 0.6667 0.8675 1.0
+ O O7 6 0.0031 0.6255 0.2493 1.0
+ O O8 6 0.0569 0.3741 0.4009 1.0
+ O O9 2 0.3333 0.6667 0.8878 1.0
+ O O10 2 0.3333 0.6667 0.6057 1.0
+

@@ -1,0 +1,54 @@
+
+data_Rb4Hf6C1I18
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Hf 1.3000 1.5500 0.8500
+ C 2.5500 0.7000 0.3000
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 11.4432
+_cell_length_b 11.5003
+_cell_length_c 11.5200
+_cell_angle_alpha 118.3035
+_cell_angle_beta 100.1518
+_cell_angle_gamma 104.1313
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Rb4Hf6CI18
+_chemical_formula_sum 'Rb4 Hf6 C1 I18'
+_cell_volume 1200.8918
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 2 0.3147 0.7751 0.4343 1.0
+ Rb Rb1 2 0.3496 0.4642 0.7732 1.0
+ Hf Hf2 2 0.1280 0.8787 0.8743 1.0
+ Hf Hf3 2 0.1334 0.2288 0.0430 1.0
+ Hf Hf4 2 0.1393 0.0616 0.2275 1.0
+ C C5 1 0.0000 0.0000 0.0000 1.0
+ I I6 2 0.0012 0.8071 0.2070 1.0
+ I I7 2 0.0040 0.4003 0.1989 1.0
+ I I8 2 0.0145 0.1998 0.4059 1.0
+ I I9 2 0.2928 0.7349 0.7054 1.0
+ I I10 2 0.3169 0.1304 0.9073 1.0
+ I I11 2 0.3184 0.9173 0.1067 1.0
+ I I12 2 0.3188 0.5026 0.1065 1.0
+ I I13 2 0.3238 0.3263 0.3070 1.0
+ I I14 2 0.3257 0.1152 0.4932 1.0
+

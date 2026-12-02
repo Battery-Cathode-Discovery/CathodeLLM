@@ -1,0 +1,44 @@
+
+data_La20Al8Ru6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ La 1.1000 1.9500 1.1720
+ Al 1.6100 1.2500 0.6750
+ Ru 2.2000 1.3000 0.6610
+
+_symmetry_space_group_name_H-M P6_3/mmc
+_cell_length_a 10.0589
+_cell_length_b 10.0589
+_cell_length_c 10.0989
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 194
+_chemical_formula_structural La10Al4Ru3
+_chemical_formula_sum 'La20 Al8 Ru6'
+_cell_volume 883.9738
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ La La0 12 0.2055 0.7945 0.5590 1.0
+ La La1 6 0.0856 0.5428 0.2500 1.0
+ La La2 2 0.0000 0.0000 0.0000 1.0
+ Al Al3 6 0.1093 0.2186 0.2500 1.0
+ Al Al4 2 0.3333 0.6667 0.7500 1.0
+ Ru Ru5 6 0.0000 0.5000 0.0000 1.0
+

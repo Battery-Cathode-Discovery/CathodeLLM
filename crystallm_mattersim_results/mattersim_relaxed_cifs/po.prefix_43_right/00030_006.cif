@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Y5ZnAs5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.79002929
+_cell_length_b   5.75193201
+_cell_length_c   8.11414173
+_cell_angle_alpha   90.00000194
+_cell_angle_beta   108.09369307
+_cell_angle_gamma   89.99999726
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y5ZnAs5
+_chemical_formula_sum   'Y10 Zn2 As10'
+_cell_volume   567.41760158
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.16923256  0.50000000  0.84188944  1.0
+  Y  Y1  1  0.66923256  0.00000000  0.84188944  1.0
+  Y  Y2  1  0.83076745  0.50000000  0.15811055  1.0
+  Y  Y3  1  0.33076744  0.00000000  0.15811055  1.0
+  Y  Y4  1  0.16939044  0.49999999  0.32744637  1.0
+  Y  Y5  1  0.66939045  0.00000001  0.32744637  1.0
+  Y  Y6  1  0.83060956  0.50000000  0.67255364  1.0
+  Y  Y7  1  0.33060955  0.00000000  0.67255363  1.0
+  Y  Y8  1  -0.00000000  -0.00000000  0.50000000  1.0
+  Y  Y9  1  0.50000000  0.50000000  0.50000000  1.0
+  Zn  Zn10  1  -0.00000000  0.00000000  0.00000000  1.0
+  Zn  Zn11  1  0.50000000  0.50000000  -0.00000000  1.0
+  As  As12  1  0.16436867  0.00000000  0.33089632  1.0
+  As  As13  1  0.66436867  0.50000000  0.33089632  1.0
+  As  As14  1  0.83563133  -0.00000000  0.66910368  1.0
+  As  As15  1  0.33563133  0.50000000  0.66910368  1.0
+  As  As16  1  0.15851318  0.00000001  0.83328619  1.0
+  As  As17  1  0.65851318  0.50000000  0.83328620  1.0
+  As  As18  1  0.84148683  0.00000001  0.16671382  1.0
+  As  As19  1  0.34148682  0.50000000  0.16671380  1.0
+  As  As20  1  -0.00000000  0.49999999  0.00000001  1.0
+  As  As21  1  0.50000000  -0.00000000  -0.00000001  1.0

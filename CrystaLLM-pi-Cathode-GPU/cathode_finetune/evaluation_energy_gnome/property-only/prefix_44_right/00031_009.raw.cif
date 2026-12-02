@@ -1,0 +1,60 @@
+
+data_La6Ho1Er2Os1I10
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ La 1.1000 1.9500 1.1720
+ Ho 1.2300 1.7500 1.0410
+ Er 1.2400 1.7500 1.0300
+ Os 2.2000 1.3000 0.6730
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M Pm
+_cell_length_a 11.0452
+_cell_length_b 4.1980
+_cell_length_c 17.2608
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0165
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 6
+_chemical_formula_structural La6HoEr2OsI10
+_chemical_formula_sum 'La6 Ho1 Er2 Os1 I10'
+_cell_volume 800.2561
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ La La0 1 0.0396 0.5000 0.6223 1.0
+ La La1 1 0.2626 0.0000 0.1067 1.0
+ La La2 1 0.4602 0.5000 0.3775 1.0
+ La La3 1 0.7373 0.5000 0.8933 1.0
+ La La4 1 0.7371 0.0000 0.3941 1.0
+ La La5 1 0.9604 0.0000 0.8775 1.0
+ Ho Ho6 1 0.1468 0.0000 0.2961 1.0
+ Er Er7 1 0.3640 0.0000 0.7600 1.0
+ Er Er8 1 0.6353 0.5000 0.2399 1.0
+ Os Os9 1 0.9096 0.5000 0.7501 1.0
+ I I10 1 0.0689 0.0000 0.7500 1.0
+ I I11 1 0.1617 0.5000 0.9245 1.0
+ I I12 1 0.2480 0.5000 0.4866 1.0
+ I I13 1 0.3351 0.0000 0.2500 1.0
+ I I14 1 0.4311 0.0000 0.6278 1.0
+ I I15 1 0.5687 0.5000 0.0925 1.0
+ I I16 1 0.6648 0.5000 0.5756 1.0
+ I I17 1 0.7484 0.0000 0.7485 1.0
+ I I18 1 0.8358 0.0000 0.0759 1.0
+ I I19 1 0.9315 0.0000 0.2496 1.0
+

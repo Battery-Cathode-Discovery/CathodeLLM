@@ -1,0 +1,60 @@
+
+data_Ca1Nd1Y2Fe6O12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Nd 1.1400 1.8500 1.2765
+ Y 1.2200 1.8000 1.0400
+ Fe 1.8300 1.4000 0.8525
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 6.3362
+_cell_length_b 6.3742
+_cell_length_c 6.6094
+_cell_angle_alpha 90.0196
+_cell_angle_beta 90.3754
+_cell_angle_gamma 90.0322
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural CaNdY2(FeO2)6
+_chemical_formula_sum 'Ca1 Nd1 Y2 Fe6 O12'
+_cell_volume 268.6010
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 1 0.5028 0.5005 0.5024 1.0
+ Nd Nd1 1 0.0051 0.4270 0.0038 1.0
+ Y Y2 1 0.0018 0.9247 0.5038 1.0
+ Y Y3 1 0.4956 0.9250 0.0036 1.0
+ Fe Fe4 1 0.2479 0.7489 0.7484 1.0
+ Fe Fe5 1 0.2527 0.2472 0.2524 1.0
+ Fe Fe6 1 0.2538 0.7487 0.2528 1.0
+ Fe Fe7 1 0.7458 0.2499 0.7526 1.0
+ Fe Fe8 1 0.7486 0.7462 0.2491 1.0
+ Fe Fe9 1 0.7523 0.2493 0.2512 1.0
+ O O10 1 0.0278 0.7130 0.2247 1.0
+ O O11 1 0.0301 0.7114 0.7323 1.0
+ O O12 1 0.2085 0.0429 0.9742 1.0
+ O O13 1 0.2951 0.4533 0.9732 1.0
+ O O14 1 0.2984 0.9580 0.5202 1.0
+ O O15 1 0.4630 0.7141 0.2310 1.0
+ O O16 1 0.4651 0.2143 0.2634 1.0
+ O O17 1 0.5395 0.7872 0.7632 1.0
+ O O18 1 0.6979 0.0420 0.4833 1.0
+ O O19 1 0.7070 0.5427 0.0277 1.0
+ O O20 1 0.7926 

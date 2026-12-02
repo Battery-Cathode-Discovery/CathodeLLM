@@ -1,0 +1,42 @@
+
+data_Rb4In8Au12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ In 1.7800 1.5500 0.9400
+ Au 2.5400 1.3500 1.0700
+
+_symmetry_space_group_name_H-M Cmcm
+_cell_length_a 11.7599
+_cell_length_b 8.7321
+_cell_length_c 6.6702
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 63
+_chemical_formula_structural RbIn2Au3
+_chemical_formula_sum 'Rb4 In8 Au12'
+_cell_volume 685.9280
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 4 0.0000 0.3398 0.7500 1.0
+ In In1 8 0.1990 0.0000 0.0000 1.0
+ Au Au2 8 0.1889 0.2892 0.2500 1.0
+ Au Au3 4 0.0000 0.1232 0.2500 1.0
+

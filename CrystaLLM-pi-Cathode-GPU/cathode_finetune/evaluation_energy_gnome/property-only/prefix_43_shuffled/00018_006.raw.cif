@@ -1,0 +1,45 @@
+
+data_Cs4K4Nb4Te12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ K 0.8200 2.2000 1.5200
+ Nb 1.6000 1.4500 0.8200
+ Te 2.1000 1.4000 1.2933
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 17.4298
+_cell_length_b 4.3517
+_cell_length_c 13.5668
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural CsKNbTe3
+_chemical_formula_sum 'Cs4 K4 Nb4 Te12'
+_cell_volume 1027.5745
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.2091 0.7500 0.5398 1.0
+ K K1 4 0.0762 0.2500 0.8902 1.0
+ Nb Nb2 4 0.0128 0.2500 0.3545 1.0
+ Te Te3 4 0.0753 0.2500 0.1998 1.0
+ Te Te4 4 0.1024 0.7500 0.3261 1.0
+ Te Te5 4 0.1257 0.7500 0.7053 1.0
+

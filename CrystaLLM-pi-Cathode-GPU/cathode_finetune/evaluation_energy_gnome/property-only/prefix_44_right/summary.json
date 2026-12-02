@@ -1,0 +1,51 @@
+{
+  "attempts": 320,
+  "heldout_candidates": 32,
+  "samples_per_candidate": 10,
+  "eligible_targets_before_budget": 2741,
+  "prompt_mode": "property-only",
+  "split": "test",
+  "checkpoint": "CrystaLLM-pi-Cathode-GPU/cathode_finetune/runs_energy_gnome/prefix_44",
+  "control": "right",
+  "seed": 10044,
+  "scope": "structural metrics",
+  "parsed_fraction_all_attempts": 0.925,
+  "strict_valid_fraction_all_attempts": 0.603125,
+  "unique_fraction_all_attempts": 0.596875,
+  "novel_vs_finetune_train_fraction_all_attempts": 0.56875,
+  "possible_working_ions_fraction_all_attempts": 0.590625,
+  "by_working_ion_metadata": {
+    "Al": {
+      "attempts": 100,
+      "strict_valid_fraction": 0.57
+    },
+    "Ca": {
+      "attempts": 50,
+      "strict_valid_fraction": 0.58
+    },
+    "Cs": {
+      "attempts": 40,
+      "strict_valid_fraction": 0.675
+    },
+    "K": {
+      "attempts": 20,
+      "strict_valid_fraction": 0.6
+    },
+    "Li": {
+      "attempts": 10,
+      "strict_valid_fraction": 0.8
+    },
+    "Mg": {
+      "attempts": 10,
+      "strict_valid_fraction": 0.5
+    },
+    "Na": {
+      "attempts": 10,
+      "strict_valid_fraction": 0.6
+    },
+    "Y": {
+      "attempts": 80,
+      "strict_valid_fraction": 0.6125
+    }
+  }
+}

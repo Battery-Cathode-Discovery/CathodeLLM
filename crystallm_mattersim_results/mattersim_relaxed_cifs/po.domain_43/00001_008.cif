@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Cs2Zr(CuS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.81722426
+_cell_length_b   14.27648269
+_cell_length_c   5.81770752
+_cell_angle_alpha   90.00000408
+_cell_angle_beta   90.00000592
+_cell_angle_gamma   89.99999007
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2Zr(CuS2)2
+_chemical_formula_sum   'Cs4 Zr2 Cu4 S8'
+_cell_volume   483.15770910
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.75000000  0.24999999  0.25715981  1.0
+  Cs  Cs1  1  0.74999999  0.75000001  0.74284017  1.0
+  Cs  Cs2  1  0.25000001  0.75000000  0.25715983  1.0
+  Cs  Cs3  1  0.25000000  0.25000001  0.74284019  1.0
+  Zr  Zr4  1  0.00000002  -0.00000001  -0.00000002  1.0
+  Zr  Zr5  1  0.50000001  0.49999999  -0.00000000  1.0
+  Cu  Cu6  1  0.00000000  -0.00000000  0.50000001  1.0
+  Cu  Cu7  1  0.49999999  0.50000000  0.50000000  1.0
+  Cu  Cu8  1  -0.00000002  0.50000000  -0.00000001  1.0
+  Cu  Cu9  1  0.50000000  -0.00000000  -0.00000001  1.0
+  S  S10  1  0.74591960  0.40811095  0.75362512  1.0
+  S  S11  1  0.75408035  0.90811096  0.24637488  1.0
+  S  S12  1  0.74591960  0.59188905  0.24637490  1.0
+  S  S13  1  0.25408043  0.59188906  0.75362510  1.0
+  S  S14  1  0.25408040  0.40811093  0.24637489  1.0
+  S  S15  1  0.24591965  0.09188904  0.24637491  1.0
+  S  S16  1  0.75408034  0.09188905  0.75362512  1.0
+  S  S17  1  0.24591963  0.90811097  0.75362511  1.0

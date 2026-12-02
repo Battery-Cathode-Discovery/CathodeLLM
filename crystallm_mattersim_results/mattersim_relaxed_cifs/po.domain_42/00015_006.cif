@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CsMg2InAs4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.51342608
+_cell_length_b   5.11553428
+_cell_length_c   19.29061019
+_cell_angle_alpha   87.43360552
+_cell_angle_beta   99.23956891
+_cell_angle_gamma   77.27364272
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsMg2InAs4
+_chemical_formula_sum   'Cs2 Mg4 In2 As8'
+_cell_volume   522.00473951
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.45410115  0.58457493  0.39550773  1.0
+  Cs  Cs1  1  -0.04589855  0.08457240  0.89550797  1.0
+  Mg  Mg2  1  0.49685769  -0.06836463  0.67030650  1.0
+  Mg  Mg3  1  0.08978702  0.49093637  0.67104011  1.0
+  Mg  Mg4  1  0.58978245  -0.00906752  0.17103813  1.0
+  Mg  Mg5  1  -0.00314634  0.43163216  0.17030428  1.0
+  In  In6  1  0.37916392  0.55415490  0.06302984  1.0
+  In  In7  1  -0.12083372  0.05415923  0.56303150  1.0
+  As  As8  1  0.39085346  0.04871225  0.52863647  1.0
+  As  As9  1  0.06938968  0.48247283  0.53063433  1.0
+  As  As10  1  0.56938391  -0.01752844  0.03063252  1.0
+  As  As11  1  -0.10915060  0.54871274  0.02863470  1.0
+  As  As12  1  0.61644437  0.40040974  0.72011394  1.0
+  As  As13  1  0.11644061  -0.09959389  0.22011165  1.0
+  As  As14  1  0.50341081  0.50710641  0.20943446  1.0
+  As  As15  1  0.00341415  0.00711054  0.70943588  1.0

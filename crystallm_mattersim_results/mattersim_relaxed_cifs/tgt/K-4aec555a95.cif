@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_KSc(SiAu)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.35326745
+_cell_length_b   4.35326720
+_cell_length_c   8.29512897
+_cell_angle_alpha   90.00005129
+_cell_angle_beta   89.99996516
+_cell_angle_gamma   120.00000127
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KSc(SiAu)2
+_chemical_formula_sum   'K1 Sc1 Si2 Au2'
+_cell_volume   136.13959126
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.66666667  0.33333334  0.50000000  1.0
+  Sc  Sc1  1  0.66666668  0.33333332  0.00000002  1.0
+  Si  Si2  1  0.00000004  0.00000005  0.16031346  1.0
+  Si  Si3  1  0.00000002  -0.00000001  0.83968654  1.0
+  Au  Au4  1  0.33333330  0.66666666  0.19553260  1.0
+  Au  Au5  1  0.33333328  0.66666664  0.80446738  1.0

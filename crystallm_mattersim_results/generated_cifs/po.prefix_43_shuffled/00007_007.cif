@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Rb2LiCeBr6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   13.66040000
+_cell_length_b   7.95600000
+_cell_length_c   7.93550000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   125.48020000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2LiCeBr6
+_chemical_formula_sum   'Rb4 Li2 Ce2 Br12'
+_cell_volume   702.30463224
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.24980000  0.00000000  0.24080000  1.0
+  Rb  Rb0  1  0.74980000  0.50000000  0.24080000  1.0
+  Rb  Rb0  1  0.75020000  0.00000000  0.75920000  1.0
+  Rb  Rb0  1  0.25020000  0.50000000  0.75920000  1.0
+  Li  Li1  1  0.00000000  0.50000000  0.00000000  1.0
+  Li  Li1  1  0.50000000  0.00000000  0.00000000  1.0
+  Ce  Ce2  1  0.00000000  0.00000000  0.50000000  1.0
+  Ce  Ce2  1  0.50000000  0.50000000  0.50000000  1.0
+  Br  Br3  1  0.04000000  0.74310000  0.79760000  1.0
+  Br  Br3  1  0.54000000  0.75690000  0.79760000  1.0
+  Br  Br3  1  0.96000000  0.25690000  0.20240000  1.0
+  Br  Br3  1  0.96000000  0.74310000  0.20240000  1.0
+  Br  Br3  1  0.04000000  0.25690000  0.79760000  1.0
+  Br  Br3  1  0.46000000  0.75690000  0.20240000  1.0
+  Br  Br3  1  0.46000000  0.24310000  0.20240000  1.0
+  Br  Br3  1  0.54000000  0.24310000  0.79760000  1.0
+  Br  Br4  1  0.24330000  0.50000000  0.30810000  1.0
+  Br  Br4  1  0.74330000  0.00000000  0.30810000  1.0
+  Br  Br4  1  0.75670000  0.50000000  0.69190000  1.0
+  Br  Br4  1  0.25670000  0.00000000  0.69190000  1.0

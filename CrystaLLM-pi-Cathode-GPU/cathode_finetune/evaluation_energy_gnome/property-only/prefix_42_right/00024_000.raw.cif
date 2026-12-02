@@ -1,0 +1,55 @@
+
+data_Ca2La4Y12Os2Br36
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ La 1.1000 1.9500 1.1720
+ Y 1.2200 1.8000 1.0400
+ Os 2.2000 1.3000 0.6730
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 13.9836
+_cell_length_b 13.5321
+_cell_length_c 10.3975
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0028
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural CaLa2Y6OsBr18
+_chemical_formula_sum 'Ca2 La4 Y12 Os2 Br36'
+_cell_volume 1960.8302
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 2 0.0000 0.0000 0.0000 1.0
+ La La1 4 0.2008 0.2006 0.7514 1.0
+ Y Y2 4 0.0400 0.8558 0.7001 1.0
+ Y Y3 4 0.0401 0.1430 0.2974 1.0
+ Y Y4 4 0.2016 0.8569 0.9990 1.0
+ Os Os5 2 0.0000 0.0003 0.5000 1.0
+ Br Br6 4 0.0786 0.0000 0.2565 1.0
+ Br Br7 4 0.1032 0.3013 0.9999 1.0
+ Br Br8 4 0.1071 0.6961 0.7542 1.0
+ Br Br9 4 0.1215 0.3015 0.4999 1.0
+ Br Br10 4 0.1236 0.8005 0.2479 1.0
+ Br Br11 4 0.1293 0.6994 0.5016 1.0
+ Br Br12 4 0.1460 0.9975 0.7552 1.0
+ Br Br13 4 0.1520 0.9986 0.0562 1.0
+ Br Br14 4 0.1534 0.9992 0.4433 1.0
+

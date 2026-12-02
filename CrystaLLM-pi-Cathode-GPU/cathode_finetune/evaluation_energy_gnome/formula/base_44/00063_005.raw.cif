@@ -1,0 +1,59 @@
+
+data_Tb2Y3Ta1Ru1O12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Tb 1.1000 1.7500 0.9815
+ Y 1.2200 1.8000 1.0400
+ Ta 1.5000 1.4500 0.8200
+ Ru 2.2000 1.3000 0.6610
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 5.6802
+_cell_length_b 5.9260
+_cell_length_c 8.2275
+_cell_angle_alpha 89.8240
+_cell_angle_beta 89.9570
+_cell_angle_gamma 89.8585
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural Tb2Y3TaRuO12
+_chemical_formula_sum 'Tb2 Y3 Ta1 Ru1 O12'
+_cell_volume 277.7419
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Tb Tb0 1 0.4783 0.5636 0.2548 1
+ Tb Tb1 1 0.9679 0.9361 0.7448 1
+ Y Y2 1 0.0226 0.4185 0.2461 1
+ Y Y3 1 0.5289 0.0666 0.7470 1
+ Y Y4 1 0.9753 0.5670 0.7554 1
+ Ta Ta5 1 0.4809 0.9985 0.0030 1
+ Ru Ru6 1 0.9968 0.0047 0.4942 1
+ O O7 1 0.0878 0.9749 0.2526 1
+ O O8 1 0.2007 0.6905 0.5430 1
+ O O9 1 0.2023 0.7016 0.9440 1
+ O O10 1 0.2898 0.1899 0.5491 1
+ O O11 1 0.3082 0.1977 0.9439 1
+ O O12 1 0.4093 0.4576 0.7475 1
+ O O13 1 0.5564 0.5360 0.0091 1
+ O O14 1 0.7189 0.8000 0.4517 1
+ O O15 1 0.7221 0.8116 0.0544 1
+ O O16 1 0.7882 0.3001 0.4531 1
+ O O17 1 0.8022 0.2917 0.0572 1
+ O O18 1 0.8976 0.0342 0.7537 1
+

@@ -1,0 +1,50 @@
+
+data_Cs2Rb12Al8As12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Al 1.6100 1.2500 0.6750
+ As 2.1800 1.1500 0.6600
+
+_symmetry_space_group_name_H-M Cm
+_cell_length_a 8.8151
+_cell_length_b 14.4907
+_cell_length_c 8.5601
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.3132
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 8
+_chemical_formula_structural CsRb6(Al2As3)2
+_chemical_formula_sum 'Cs2 Rb12 Al8 As12'
+_cell_volume 1091.8027
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.3411 0.0000 0.6595 1.0
+ Rb Rb1 4 0.1494 0.1543 0.1602 1.0
+ Rb Rb2 4 0.3500 0.3475 0.8398 1.0
+ Rb Rb3 2 0.1786 0.5000 0.3473 1.0
+ Rb Rb4 2 0.3124 0.0000 0.0174 1.0
+ Al Al5 4 0.0017 0.3332 0.5757 1.0
+ Al Al6 4 0.1666 0.3337 0.1653 1.0
+ As As7 4 0.0241 0.1842 0.5017 1.0
+ As As8 4 0.4760 0.1849 0.9863 1.0
+ As As9 2 0.1522 0.5000 0.9661 1.0
+ As As10 2 0.3520 0.0000 0.3309 1.0
+

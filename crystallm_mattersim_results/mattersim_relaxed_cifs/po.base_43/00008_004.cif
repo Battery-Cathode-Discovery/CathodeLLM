@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Sc6Ga5Sn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.72893088
+_cell_length_b   14.19939818
+_cell_length_c   7.04753378
+_cell_angle_alpha   90.00000576
+_cell_angle_beta   90.00000266
+_cell_angle_gamma   90.00000208
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sc6Ga5Sn
+_chemical_formula_sum   'Sc12 Ga10 Sn2'
+_cell_volume   473.22760487
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc  Sc0  1  0.49999999  0.33033777  0.73725703  1.0
+  Sc  Sc1  1  0.49999999  0.66966225  0.73725705  1.0
+  Sc  Sc2  1  -0.00000001  0.16966223  0.73725704  1.0
+  Sc  Sc3  1  0.00000002  0.83033776  0.73725704  1.0
+  Sc  Sc4  1  0.00000003  0.83033776  0.26274295  1.0
+  Sc  Sc5  1  -0.00000001  0.16966222  0.26274297  1.0
+  Sc  Sc6  1  0.49999997  0.66966224  0.26274296  1.0
+  Sc  Sc7  1  0.50000000  0.33033778  0.26274298  1.0
+  Sc  Sc8  1  0.50000000  -0.00000000  0.73900007  1.0
+  Sc  Sc9  1  0.00000000  0.50000000  0.73900006  1.0
+  Sc  Sc10  1  -0.00000001  0.50000001  0.26099993  1.0
+  Sc  Sc11  1  0.49999999  -0.00000000  0.26099994  1.0
+  Ga  Ga12  1  0.49999999  0.17166916  -0.00000001  1.0
+  Ga  Ga13  1  0.50000001  0.82833084  -0.00000002  1.0
+  Ga  Ga14  1  0.00000002  0.32833085  -0.00000002  1.0
+  Ga  Ga15  1  0.00000001  0.67166914  -0.00000002  1.0
+  Ga  Ga16  1  0.50000000  0.16439573  0.49999999  1.0
+  Ga  Ga17  1  0.49999998  0.83560426  0.50000002  1.0
+  Ga  Ga18  1  0.00000000  0.33560426  0.49999999  1.0
+  Ga  Ga19  1  -0.00000002  0.66439574  0.50000003  1.0
+  Ga  Ga20  1  0.50000004  0.49999998  0.50000002  1.0
+  Ga  Ga21  1  0.00000001  0.00000002  0.50000000  1.0
+  Sn  Sn22  1  0.50000000  0.49999999  0.00000000  1.0
+  Sn  Sn23  1  0.00000000  0.00000000  -0.00000000  1.0

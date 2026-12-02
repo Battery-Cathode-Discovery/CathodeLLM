@@ -1,0 +1,55 @@
+
+data_Y2Er10Ru4O28
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Er 1.2400 1.7500 1.0300
+ Ru 2.2000 1.3000 0.6610
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M Cm
+_cell_length_a 11.9067
+_cell_length_b 7.3764
+_cell_length_c 7.4037
+_cell_angle_alpha 90.0000
+_cell_angle_beta 124.6802
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 8
+_chemical_formula_structural YEr5(RuO7)2
+_chemical_formula_sum 'Y2 Er10 Ru4 O28'
+_cell_volume 533.9343
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 2 0.3231 0.0000 0.1851 1
+ Er Er1 4 0.2750 0.2342 0.7747 1
+ Er Er2 2 0.0264 0.5000 0.2804 1
+ Er Er3 2 0.0299 0.5000 0.7840 1
+ Er Er4 2 0.0414 0.0000 0.7816 1
+ Ru Ru5 4 0.2754 0.2720 0.2769 1
+ O O6 4 0.0847 0.3005 0.0673 1
+ O O7 4 0.1302 0.1841 0.4729 1
+ O O8 4 0.3836 0.2745 0.0475 1
+ O O9 4 0.4221 0.3089 0.4535 1
+ O O10 2 0.1111 0.0000 0.1453 1
+ O O11 2 0.1542 0.5000 0.6321 1
+ O O12 2 0.2123 0.5000 0.3429 1
+ O O13 2 0.3229 0.0000 0.8572 1
+ O O14 2 0.3446 0.0000 0.5185 1
+ O O15 2 0.4132 0.5000 0.8086 1
+

@@ -1,0 +1,51 @@
+
+data_Cs24K8Rb4Ga4As16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ K 0.8200 2.2000 1.5200
+ Rb 0.8200 2.3500 1.6600
+ Ga 1.8100 1.3000 0.7600
+ As 2.1800 1.1500 0.6600
+
+_symmetry_space_group_name_H-M Ama2
+_cell_length_a 11.7983
+_cell_length_b 19.6557
+_cell_length_c 11.0711
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 40
+_chemical_formula_structural Cs6K2RbGaAs4
+_chemical_formula_sum 'Cs24 K8 Rb4 Ga4 As16'
+_cell_volume 2566.8699
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 8 0.0402 0.3944 0.3184 1.0
+ Cs Cs1 8 0.0405 0.3947 0.6826 1.0
+ Cs Cs2 8 0.0429 0.2929 0.9995 1.0
+ K K3 4 0.2500 0.0477 0.6786 1.0
+ K K4 4 0.2500 0.0476 0.3211 1.0
+ Rb Rb5 4 0.2500 0.2506 0.2787 1.0
+ Ga Ga6 4 0.2500 0.0424 0.9999 1.0
+ As As7 4 0.0000 0.0000 0.5001 1.0
+ As As8 4 0.2500 0.1083 0.9993 1.0
+ As As9 4 0.2500 0.2083 0.6214 1.0
+ As As10 4 0.2500 0.4796 0.9994 1.0
+

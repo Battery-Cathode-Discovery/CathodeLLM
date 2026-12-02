@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Sr2In6Ga
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.30560091
+_cell_length_b   4.82496762
+_cell_length_c   26.18748985
+_cell_angle_alpha   90.00002403
+_cell_angle_beta   89.99999177
+_cell_angle_gamma   89.99999789
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2In6Ga
+_chemical_formula_sum   'Sr4 In12 Ga2'
+_cell_volume   544.02899692
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  -0.00000000  -0.00000000  0.00143297  1.0
+  Sr  Sr1  1  0.00000001  0.49999999  0.50143297  1.0
+  Sr  Sr2  1  0.00000000  0.00000002  0.66804349  1.0
+  Sr  Sr3  1  0.00000001  0.50000002  0.16804349  1.0
+  In  In4  1  -0.00000001  -0.00000002  0.28927266  1.0
+  In  In5  1  0.00000003  0.50000002  0.78927267  1.0
+  In  In6  1  0.00000001  0.00000001  0.40426316  1.0
+  In  In7  1  0.00000001  0.49999999  0.90426316  1.0
+  In  In8  1  0.50000000  -0.00000002  0.11170671  1.0
+  In  In9  1  0.49999997  0.49999999  0.61170671  1.0
+  In  In10  1  0.50000001  -0.00000001  0.55004001  1.0
+  In  In11  1  0.50000001  0.50000002  0.05004001  1.0
+  In  In12  1  0.49999999  -0.00000003  0.77879766  1.0
+  In  In13  1  0.49999999  0.50000001  0.27879765  1.0
+  In  In14  1  0.49999998  -0.00000000  0.89216213  1.0
+  In  In15  1  0.50000000  0.50000000  0.39216214  1.0
+  Ga  Ga16  1  0.50000000  -0.00000001  0.21828122  1.0
+  Ga  Ga17  1  0.49999999  0.50000001  0.71828121  1.0

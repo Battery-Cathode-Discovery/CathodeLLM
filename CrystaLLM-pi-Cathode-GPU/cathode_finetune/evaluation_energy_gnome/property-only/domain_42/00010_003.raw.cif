@@ -1,0 +1,46 @@
+
+data_Cs24Al40H8Br80
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Al 1.6100 1.2500 0.6750
+ H 2.2000 0.2500 0.0000
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M Fm-3m
+_cell_length_a 17.2053
+_cell_length_b 17.2053
+_cell_length_c 17.2053
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 225
+_chemical_formula_structural Cs3Al5HBr10
+_chemical_formula_sum 'Cs24 Al40 H8 Br80'
+_cell_volume 5094.4654
+_cell_formula_units_Z 8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 24 0.0000 0.0000 0.3144 1.0
+ Al Al1 32 0.1252 0.1252 0.1252 1.0
+ Al Al2 8 0.2500 0.2500 0.2500 1.0
+ H H3 8 0.2500 0.2500 0.2500 1.0
+ Br Br4 48 0.0000 0.1626 0.1626 1.0
+ Br Br5 24 0.0000 0.0000 0.1281 1.0
+ Br Br6 8 0.2500 0.2500 0.2500 1.0
+

@@ -1,0 +1,54 @@
+
+data_Y2Re6O24
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Re 1.9000 1.3500 0.7125
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 7.2520
+_cell_length_b 7.2500
+_cell_length_c 10.1205
+_cell_angle_alpha 75.7445
+_cell_angle_beta 74.3175
+_cell_angle_gamma 89.5435
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Y(ReO4)3
+_chemical_formula_sum 'Y2 Re6 O24'
+_cell_volume 492.8575
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 2 0.2449 0.2383 0.2474 1.0
+ Re Re1 2 0.2046 0.6891 0.4085 1.0
+ Re Re2 2 0.2829 0.6933 0.0614 1.0
+ Re Re3 2 0.3038 0.1837 0.8234 1.0
+ O O4 2 0.0288 0.6027 0.2726 1.0
+ O O5 2 0.0703 0.2174 0.4374 1.0
+ O O6 2 0.1299 0.2366 0.0402 1.0
+ O O7 2 0.1826 0.9526 0.2587 1.0
+ O O8 2 0.2002 0.5885 0.9492 1.0
+ O O9 2 0.2164 0.8575 0.4962 1.0
+ O O10 2 0.2594 0.4891 0.5012 1.0
+ O O11 2 0.3077 0.5273 0.1958 1.0
+ O O12 2 0.3188 0.0676 0.7079 1.0
+ O O13 2 0.3861 0.7783 0.1855 1.0
+ O O14 2 0.4333 0.1678 0.0269 1.0
+ O O15 2 0.4506 0.2108 0.3637 1.0
+

@@ -1,0 +1,24 @@
+{
+  "data": [
+    {
+      "last_updated": "2025-09-19T09:42:05.632000"
+    },
+    {
+      "last_updated": "2025-09-19T09:41:58.030000"
+    },
+    {
+      "last_updated": "2025-09-19T09:44:17.689000"
+    }
+  ],
+  "meta": {
+    "api_version": "0.88.3",
+    "time_stamp": "2026-11-19T05:06:04.849530+00:00",
+    "total_doc": 6847,
+    "facet": null,
+    "max_limit": 1000,
+    "default_fields": [
+      "battery_id",
+      "last_updated"
+    ]
+  }
+}

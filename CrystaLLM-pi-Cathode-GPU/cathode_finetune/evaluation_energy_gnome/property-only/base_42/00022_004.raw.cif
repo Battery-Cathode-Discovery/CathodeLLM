@@ -1,0 +1,43 @@
+
+data_Rb4Mn4Br12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Mn 1.5500 1.4000 0.6483
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 9.5589
+_cell_length_b 4.1844
+_cell_length_c 15.5993
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural RbMnBr3
+_chemical_formula_sum 'Rb4 Mn4 Br12'
+_cell_volume 625.7531
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 4 0.0533 0.7500 0.3250 1
+ Mn Mn1 4 0.1562 0.2500 0.0565 1
+ Br Br2 4 0.0267 0.2500 0.9025 1
+ Br Br3 4 0.1808 0.2500 0.4942 1
+ Br Br4 4 0.2311 0.7500 0.7098 1
+

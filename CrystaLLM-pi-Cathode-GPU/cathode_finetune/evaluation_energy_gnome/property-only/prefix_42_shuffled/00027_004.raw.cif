@@ -1,0 +1,46 @@
+
+data_Lu8Sc4Al4Re6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Lu 1.2700 1.7500 1.0010
+ Sc 1.3600 1.6000 0.8850
+ Al 1.6100 1.2500 0.6750
+ Re 1.9000 1.3500 0.7125
+
+_symmetry_space_group_name_H-M Amm2
+_cell_length_a 8.7552
+_cell_length_b 6.2557
+_cell_length_c 9.8429
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 38
+_chemical_formula_structural Lu4Sc2Al2Re3
+_chemical_formula_sum 'Lu8 Sc4 Al4 Re6'
+_cell_volume 539.1347
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Lu Lu0 4 0.1923 0.0000 0.6709 1.0
+ Lu Lu1 4 0.3005 0.0000 0.3294 1.0
+ Sc Sc2 4 0.2453 0.0000 0.9949 1.0
+ Al Al3 2 0.0000 0.0000 0.1747 1.0
+ Al Al4 2 0.5000 0.0000 0.8297 1.0
+ Re Re5 4 0.5000 0.2352 0.5792 1.0
+ Re Re6 2 0.0000 0.0000 0.4238 1.0
+

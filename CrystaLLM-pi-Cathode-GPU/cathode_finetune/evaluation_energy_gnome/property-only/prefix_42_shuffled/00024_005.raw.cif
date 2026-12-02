@@ -1,0 +1,44 @@
+
+data_K3Er18Co3I36
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ K 0.8200 2.2000 1.5200
+ Er 1.2400 1.7500 1.0300
+ Co 1.8800 1.3500 0.7683
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M R-3
+_cell_length_a 15.6633
+_cell_length_b 15.6633
+_cell_length_c 11.2723
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 148
+_chemical_formula_structural KEr6CoI12
+_chemical_formula_sum 'K3 Er18 Co3 I36'
+_cell_volume 2395.9236
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ K K0 3 0.0000 0.0000 0.5000 1.0
+ Er Er1 18 0.0425 0.1559 0.8675 1.0
+ Co Co2 3 0.0000 0.0000 0.0000 1.0
+ I I3 18 0.0195 0.5831 0.6572 1.0
+ I I4 18 0.0514 0.1801 0.3003 1.0
+

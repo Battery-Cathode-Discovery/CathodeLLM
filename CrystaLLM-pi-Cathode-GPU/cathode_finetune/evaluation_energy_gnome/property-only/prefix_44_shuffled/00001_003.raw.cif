@@ -1,0 +1,44 @@
+
+data_Rb1Sm2Y1Se4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Sm 1.1700 1.8500 1.2290
+ Y 1.2200 1.8000 1.0400
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P-6m2
+_cell_length_a 4.1639
+_cell_length_b 4.1639
+_cell_length_c 15.1066
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 187
+_chemical_formula_structural RbSm2YSe4
+_chemical_formula_sum 'Rb1 Sm2 Y1 Se4'
+_cell_volume 225.8631
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 1 0.6667 0.3333 0.5000 1.0
+ Sm Sm1 2 0.3333 0.6667 0.2303 1.0
+ Y Y2 1 0.0000 0.0000 0.0000 1.0
+ Se Se3 2 0.0000 0.0000 0.3303 1.0
+ Se Se4 2 0.6667 0.3333 0.8926 1.0
+

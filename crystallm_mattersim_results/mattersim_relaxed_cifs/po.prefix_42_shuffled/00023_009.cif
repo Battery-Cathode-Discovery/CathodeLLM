@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs4Na2YInSb4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.37709667
+_cell_length_b   7.64796798
+_cell_length_c   17.58499648
+_cell_angle_alpha   89.99999172
+_cell_angle_beta   90.00000523
+_cell_angle_gamma   90.00000289
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4Na2YInSb4
+_chemical_formula_sum   'Cs8 Na4 Y2 In2 Sb8'
+_cell_volume   992.14196852
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.75461253  0.22389442  0.82307352  1.0
+  Cs  Cs1  1  0.74538748  0.72389442  0.67692647  1.0
+  Cs  Cs2  1  0.75461252  0.77610559  0.17692649  1.0
+  Cs  Cs3  1  0.24538747  0.77610558  0.82307351  1.0
+  Cs  Cs4  1  0.24538747  0.22389442  0.17692649  1.0
+  Cs  Cs5  1  0.25461252  0.27610558  0.67692648  1.0
+  Cs  Cs6  1  0.74538748  0.27610558  0.32307352  1.0
+  Cs  Cs7  1  0.25461251  0.72389441  0.32307352  1.0
+  Na  Na8  1  -0.00000001  -0.00000000  -0.00000000  1.0
+  Na  Na9  1  0.50000001  0.50000000  0.50000000  1.0
+  Na  Na10  1  -0.00000001  0.49999999  0.50000000  1.0
+  Na  Na11  1  0.50000000  0.00000001  0.00000001  1.0
+  Y  Y12  1  0.00000001  -0.00000001  0.49999999  1.0
+  Y  Y13  1  0.49999999  0.50000000  0.00000001  1.0
+  In  In14  1  0.00000001  0.50000001  0.00000000  1.0
+  In  In15  1  0.50000002  -0.00000001  0.50000000  1.0
+  Sb  Sb16  1  0.75326468  0.27364821  0.09078184  1.0
+  Sb  Sb17  1  0.74673532  0.77364822  0.40921817  1.0
+  Sb  Sb18  1  0.75326469  0.72635179  0.90921816  1.0
+  Sb  Sb19  1  0.24673531  0.72635179  0.09078184  1.0
+  Sb  Sb20  1  0.24673532  0.27364820  0.90921815  1.0
+  Sb  Sb21  1  0.25326468  0.22635179  0.40921816  1.0
+  Sb  Sb22  1  0.74673532  0.22635179  0.59078183  1.0
+  Sb  Sb23  1  0.25326468  0.77364820  0.59078184  1.0

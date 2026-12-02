@@ -1,0 +1,44 @@
+
+data_Cs4Nb8As12S4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Nb 1.6000 1.4500 0.8200
+ As 2.1800 1.1500 0.6600
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M Fmm2
+_cell_length_a 5.4527
+_cell_length_b 16.3896
+_cell_length_c 9.3228
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 42
+_chemical_formula_structural CsNb2As3S
+_chemical_formula_sum 'Cs4 Nb8 As12 S4'
+_cell_volume 832.6082
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0000 0.0000 0.0018 1.0
+ Nb Nb1 8 0.2500 0.2500 0.2498 1.0
+ As As2 8 0.0000 0.1863 0.4992 1.0
+ As As3 4 0.0000 0.0000 0.3425 1.0
+ S S4 4 0.0000 0.0000 0.6622 1.0
+

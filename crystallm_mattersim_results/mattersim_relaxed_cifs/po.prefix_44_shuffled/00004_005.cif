@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Tm10AlTl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.12243052
+_cell_length_b   9.12242992
+_cell_length_c   6.44373295
+_cell_angle_alpha   89.99999738
+_cell_angle_beta   90.00001135
+_cell_angle_gamma   120.00001395
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tm10AlTl6
+_chemical_formula_sum   'Tm10 Al1 Tl6'
+_cell_volume   464.39678452
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tm  Tm0  1  0.00000001  0.26600594  0.75693523  1.0
+  Tm  Tm1  1  0.73399407  0.73399406  0.75693523  1.0
+  Tm  Tm2  1  0.73399406  -0.00000000  0.24306478  1.0
+  Tm  Tm3  1  -0.00000001  0.73399406  0.24306477  1.0
+  Tm  Tm4  1  0.26600594  -0.00000001  0.75693525  1.0
+  Tm  Tm5  1  0.26600594  0.26600595  0.24306476  1.0
+  Tm  Tm6  1  0.66666667  0.33333333  0.50000000  1.0
+  Tm  Tm7  1  0.33333334  0.66666667  0.50000001  1.0
+  Tm  Tm8  1  0.66666667  0.33333334  0.00000000  1.0
+  Tm  Tm9  1  0.33333333  0.66666667  -0.00000000  1.0
+  Al  Al10  1  -0.00000001  -0.00000000  0.50000000  1.0
+  Tl  Tl11  1  -0.00000001  0.38474841  0.25242816  1.0
+  Tl  Tl12  1  0.61525159  0.61525159  0.25242815  1.0
+  Tl  Tl13  1  0.61525158  -0.00000001  0.74757183  1.0
+  Tl  Tl14  1  -0.00000000  0.61525157  0.74757184  1.0
+  Tl  Tl15  1  0.38474842  -0.00000001  0.25242815  1.0
+  Tl  Tl16  1  0.38474842  0.38474842  0.74757185  1.0

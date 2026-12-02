@@ -1,0 +1,54 @@
+
+data_Cs4Hf6Al1Br18
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Hf 1.3000 1.5500 0.8500
+ Al 1.6100 1.2500 0.6750
+ Br 2.9600 1.1500 0.8825
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 10.9790
+_cell_length_b 11.0300
+_cell_length_c 11.2690
+_cell_angle_alpha 101.5442
+_cell_angle_beta 101.2902
+_cell_angle_gamma 117.7321
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Cs4Hf6AlBr18
+_chemical_formula_sum 'Cs4 Hf6 Al1 Br18'
+_cell_volume 1090.7394
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.3111 0.2703 0.4391 1.0
+ Cs Cs1 2 0.3455 0.0460 0.7826 1.0
+ Hf Hf2 2 0.1261 0.3733 0.8746 1.0
+ Hf Hf3 2 0.1298 0.6411 0.2265 1.0
+ Hf Hf4 2 0.1388 0.7176 0.9675 1.0
+ Al Al5 1 0.0000 0.0000 0.0000 1.0
+ Br Br6 2 0.0020 0.8184 0.7800 1.0
+ Br Br7 2 0.0048 0.1874 0.6113 1.0
+ Br Br8 2 0.0053 0.4156 0.6892 1.0
+ Br Br9 2 0.2919 0.7897 0.7131 1.0
+ Br Br10 2 0.3188 0.2219 0.0474 1.0
+ Br Br11 2 0.3201 0.5060 0.7398 1.0
+ Br Br12 2 0.3254 0.8734 0.0953 1.0
+ Br Br13 2 0.3288 0.6215 0.4116 1.0
+ Br Br14 2 0.3320 0.5208 0.0977 1.0
+

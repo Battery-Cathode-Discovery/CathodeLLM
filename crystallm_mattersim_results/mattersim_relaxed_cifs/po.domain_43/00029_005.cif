@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CsMnNiSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.19845230
+_cell_length_b   3.83611408
+_cell_length_c   9.94025122
+_cell_angle_alpha   90.00000137
+_cell_angle_beta   116.82848492
+_cell_angle_gamma   89.99999502
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsMnNiSe3
+_chemical_formula_sum   'Cs2 Mn2 Ni2 Se6'
+_cell_volume   313.00010625
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.23036800  0.74999999  0.25922677  1.0
+  Cs  Cs1  1  0.76963199  0.25000000  0.74077323  1.0
+  Mn  Mn2  1  0.32702102  0.24999997  0.85245494  1.0
+  Mn  Mn3  1  0.67297897  0.74999999  0.14754506  1.0
+  Ni  Ni4  1  0.07617333  0.75000002  0.59374201  1.0
+  Ni  Ni5  1  0.92382667  0.25000001  0.40625800  1.0
+  Se  Se6  1  0.14482097  0.74999998  0.85375568  1.0
+  Se  Se7  1  0.85517904  0.25000001  0.14624434  1.0
+  Se  Se8  1  0.20912501  0.24999998  0.56619529  1.0
+  Se  Se9  1  0.79087498  0.75000000  0.43380469  1.0
+  Se  Se10  1  0.48232413  0.25000002  0.13534694  1.0
+  Se  Se11  1  0.51767589  0.75000003  0.86465306  1.0

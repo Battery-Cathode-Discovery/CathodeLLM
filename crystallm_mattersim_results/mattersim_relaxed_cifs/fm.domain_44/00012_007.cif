@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.07686159
+_cell_length_b   12.07687058
+_cell_length_c   9.31055793
+_cell_angle_alpha   90.00002333
+_cell_angle_beta   90.00002192
+_cell_angle_gamma   120.00006795
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1176.01955184
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53051999  0.46945044  0.31591980  1.0
+  Cs  Cs1  1  0.06106525  0.53051790  0.81591810  1.0
+  Cs  Cs2  1  0.93892920  0.46945065  0.31591778  1.0
+  Cs  Cs3  1  0.46947866  0.93892709  0.81591867  1.0
+  Cs  Cs4  1  0.53051585  0.06106183  0.31591923  1.0
+  Cs  Cs5  1  0.46945405  0.53051804  0.81592009  1.0
+  Cs  Cs6  1  0.86666630  0.73333149  0.00818032  1.0
+  Cs  Cs7  1  0.13332461  0.86665984  0.50818617  1.0
+  Cs  Cs8  1  0.86666561  0.13332286  0.00818743  1.0
+  Cs  Cs9  1  0.73333507  0.86666169  0.50817544  1.0
+  Cs  Cs10  1  0.13332631  0.26665352  0.50818279  1.0
+  Cs  Cs11  1  0.26665742  0.13332078  0.00817672  1.0
+  Al  Al12  1  0.66666387  0.33332773  0.71174279  1.0
+  Al  Al13  1  0.33333053  0.66666110  0.21174276  1.0
+  Te  Te14  1  0.78891839  0.57783762  0.61495837  1.0
+  Te  Te15  1  0.21107562  0.78891506  0.11495607  1.0
+  Te  Te16  1  0.78891538  0.21106889  0.61496286  1.0
+  Te  Te17  1  0.57784335  0.78891372  0.11496710  1.0
+  Te  Te18  1  0.21107430  0.42214790  0.11497173  1.0
+  Te  Te19  1  0.42214939  0.21107012  0.61497374  1.0
+  Te  Te20  1  0.66666624  0.33332817  0.00621014  1.0
+  Te  Te21  1  0.33332868  0.66666169  0.50621014  1.0
+  Br  Br22  1  -0.00000546  -0.00000416  0.76745088  1.0
+  Br  Br23  1  0.00000137  -0.00000400  0.26745090  1.0

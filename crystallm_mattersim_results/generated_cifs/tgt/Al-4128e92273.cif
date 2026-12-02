@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_YHoTi2Al2O10
+_symmetry_space_group_name_H-M   P2/m
+_cell_length_a   7.42332219
+_cell_length_b   5.70189000
+_cell_length_c   8.45823167
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.10649371
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   10
+_chemical_formula_structural   YHoTi2Al2O10
+_chemical_formula_sum   'Y2 Ho2 Ti4 Al4 O20'
+_cell_volume   358.01067067
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, -z'
+  3  '-x, y, -z'
+  4  'x, -y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  2  0.14212500  0.00000000  0.17027300  1.0
+  Ho  Ho1  2  0.35798600  0.00000000  0.66996400  1.0
+  Ti  Ti2  2  0.12437200  0.50000000  0.85355300  1.0
+  Ti  Ti3  2  0.37636300  0.50000000  0.35390800  1.0
+  Al  Al4  2  0.00000000  0.24291700  0.50000000  1.0
+  Al  Al5  2  0.50000000  0.24256900  0.00000000  1.0
+  O  O6  4  0.11056000  0.25046800  0.70540300  1.0
+  O  O7  4  0.39269900  0.25057700  0.20606300  1.0
+  O  O8  2  0.00000000  0.27704400  0.00000000  1.0
+  O  O9  2  0.14921000  0.50000000  0.42711100  1.0
+  O  O10  2  0.16012600  0.00000000  0.44178900  1.0
+  O  O11  2  0.34016700  0.00000000  0.94043800  1.0
+  O  O12  2  0.35019500  0.50000000  0.92891100  1.0
+  O  O13  2  0.50000000  0.27595900  0.50000000  1.0

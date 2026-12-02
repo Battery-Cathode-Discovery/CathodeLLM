@@ -1,0 +1,55 @@
+
+data_Ca2Cr1Si1Mo1O10
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Cr 1.6600 1.4000 0.9400
+ Si 1.9000 1.1000 0.5400
+ Mo 2.1600 1.4500 0.7750
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 5.3438
+_cell_length_b 5.4559
+_cell_length_c 7.5815
+_cell_angle_alpha 106.9892
+_cell_angle_beta 106.7322
+_cell_angle_gamma 107.4602
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural Ca2CrSiMoO10
+_chemical_formula_sum 'Ca2 Cr1 Si1 Mo1 O10'
+_cell_volume 183.3791
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 1 0.2989 0.6056 0.7997 1.0
+ Ca Ca1 1 0.6962 0.3931 0.2019 1.0
+ Cr Cr2 1 0.9991 0.9996 0.0002 1.0
+ Si Si3 1 0.1043 0.2958 0.3005 1.0
+ Mo Mo4 1 0.8964 0.7037 0.6993 1.0
+ O O5 1 0.0325 0.3834 0.8470 1.0
+ O O6 1 0.0873 0.9808 0.2490 1.0
+ O O7 1 0.2105 0.3073 0.4917 1.0
+ O O8 1 0.3007 0.7666 0.0694 1.0
+ O O9 1 0.3497 0.1578 0.9417 1.0
+ O O10 1 0.6544 0.8437 0.0594 1.0
+ O O11 1 0.7101 0.2339 0.9296 1.0
+ O O12 1 0.7801 0.7283 0.5309 1.0
+ O O13 1 0.9338 0.0152 0.7513 1.0
+ O O14 1 0.9806 0.6126 0.1540 1.0
+

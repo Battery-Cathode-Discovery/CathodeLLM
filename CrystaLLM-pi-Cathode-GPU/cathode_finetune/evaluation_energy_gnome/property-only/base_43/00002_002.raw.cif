@@ -1,0 +1,48 @@
+
+data_Sm12Er2Tl6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Sm 1.1700 1.8500 1.2290
+ Er 1.2400 1.7500 1.0300
+ Tl 1.6200 1.9000 1.3325
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 10.3698
+_cell_length_b 5.2470
+_cell_length_c 11.4328
+_cell_angle_alpha 90.0000
+_cell_angle_beta 98.6152
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural Sm6ErTl3
+_chemical_formula_sum 'Sm12 Er2 Tl6'
+_cell_volume 615.9682
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Sm Sm0 2 0.0697 0.7500 0.9091 1
+ Sm Sm1 2 0.1324 0.7500 0.2195 1
+ Sm Sm2 2 0.1781 0.2500 0.7177 1
+ Sm Sm3 2 0.2691 0.7500 0.5165 1
+ Sm Sm4 2 0.3575 0.2500 0.3145 1
+ Sm Sm5 2 0.4527 0.7500 0.0957 1
+ Er Er6 2 0.0491 0.2500 0.4070 1
+ Tl Tl7 2 0.2414 0.2500 0.0263 1
+ Tl Tl8 2 0.3579 0.7500 0.8091 1
+ Tl Tl9 2 0.4575 0.2500 0.6083 1
+

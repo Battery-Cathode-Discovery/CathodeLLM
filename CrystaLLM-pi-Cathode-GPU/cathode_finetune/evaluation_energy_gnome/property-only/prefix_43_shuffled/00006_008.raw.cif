@@ -1,0 +1,47 @@
+
+data_Rb2Pr2Dy2B2I12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Pr 1.1300 1.8500 1.0600
+ Dy 1.2200 1.7500 1.1310
+ B 2.0400 0.8500 0.4100
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 14.1802
+_cell_length_b 8.1169
+_cell_length_c 9.2236
+_cell_angle_alpha 90.0000
+_cell_angle_beta 121.9326
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural RbPrDyBI6
+_chemical_formula_sum 'Rb2 Pr2 Dy2 B2 I12'
+_cell_volume 889.2757
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 2 0.0000 0.5033 0.0000 1.0
+ Pr Pr1 2 0.0000 0.9927 0.5000 1.0
+ Dy Dy2 2 0.0000 0.4871 0.5000 1.0
+ B B3 2 0.0000 0.7337 0.5000 1.0
+ I I4 4 0.0448 0.7392 0.7712 1.0
+ I I5 4 0.2319 0.4951 0.6245 1.0
+ I I6 4 0.2448 0.2686 0.8006 1.0
+

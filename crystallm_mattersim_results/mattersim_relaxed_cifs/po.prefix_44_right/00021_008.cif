@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Cs2NbCrSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.06056790
+_cell_length_b   12.94962185
+_cell_length_c   6.14823589
+_cell_angle_alpha   89.99998680
+_cell_angle_beta   111.78441294
+_cell_angle_gamma   90.00001378
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2NbCrSe4
+_chemical_formula_sum   'Cs4 Nb2 Cr2 Se8'
+_cell_volume   595.93070790
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.50000001  0.64624138  0.00000000  1.0
+  Cs  Cs1  1  -0.00000010  0.14624135  -0.00000024  1.0
+  Cs  Cs2  1  0.49999999  0.35285482  0.49999998  1.0
+  Cs  Cs3  1  0.00000001  0.85285482  0.49999999  1.0
+  Nb  Nb4  1  0.50000003  1.00051204  0.00000008  1.0
+  Nb  Nb5  1  -0.00000001  0.50051200  -0.00000003  1.0
+  Cr  Cr6  1  0.49999999  -0.00020717  0.50000001  1.0
+  Cr  Cr7  1  0.00000001  0.49979283  0.50000001  1.0
+  Se  Se8  1  0.30700072  0.10501998  0.66781382  1.0
+  Se  Se9  1  0.80700073  0.60502000  0.66781378  1.0
+  Se  Se10  1  0.69299938  0.10502001  0.33218643  1.0
+  Se  Se11  1  0.19299927  0.60502001  0.33218622  1.0
+  Se  Se12  1  0.30740302  0.89447948  0.14105305  1.0
+  Se  Se13  1  0.80740303  0.39447949  0.14105307  1.0
+  Se  Se14  1  0.69259695  0.89447948  0.85894690  1.0
+  Se  Se15  1  0.19259696  0.39447949  0.85894692  1.0

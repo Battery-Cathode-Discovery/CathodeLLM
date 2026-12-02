@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_YMnFe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.08355158
+_cell_length_b   3.08355777
+_cell_length_c   24.29342687
+_cell_angle_alpha   89.99991817
+_cell_angle_beta   89.99995747
+_cell_angle_gamma   119.99998857
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YMnFe2
+_chemical_formula_sum   'Y3 Mn3 Fe6'
+_cell_volume   200.04272847
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.33333331  0.66666664  0.66666665  1.0
+  Y  Y1  1  -0.00000001  -0.00000001  0.00000000  1.0
+  Y  Y2  1  0.66666667  0.33333333  0.33333333  1.0
+  Mn  Mn3  1  0.33333330  0.66666664  0.16666667  1.0
+  Mn  Mn4  1  -0.00000004  -0.00000003  0.50000000  1.0
+  Mn  Mn5  1  0.66666673  0.33333327  0.83333332  1.0
+  Fe  Fe6  1  0.33333330  0.66666672  0.90419820  1.0
+  Fe  Fe7  1  0.00000008  0.00000009  0.23753153  1.0
+  Fe  Fe8  1  0.66666666  0.33333328  0.57086487  1.0
+  Fe  Fe9  1  -0.00000002  0.00000003  0.76246849  1.0
+  Fe  Fe10  1  0.33333338  0.66666675  0.42913514  1.0
+  Fe  Fe11  1  0.66666663  0.33333328  0.09580181  1.0

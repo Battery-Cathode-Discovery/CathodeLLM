@@ -1,0 +1,57 @@
+
+data_Cs3Na2Th1I12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Na 0.9300 1.8000 1.1600
+ Th 1.3000 1.8000 1.0800
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 8.1605
+_cell_length_b 8.5194
+_cell_length_c 11.9166
+_cell_angle_alpha 89.3445
+_cell_angle_beta 89.4574
+_cell_angle_gamma 89.6157
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural Cs3Na2ThI12
+_chemical_formula_sum 'Cs3 Na2 Th1 I12'
+_cell_volume 826.1466
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 1 0.4908 0.4782 0.7601 1.0
+ Cs Cs1 1 0.4930 0.4787 0.2477 1.0
+ Cs Cs2 1 0.9915 0.9785 0.2494 1.0
+ Na Na3 1 0.0045 0.4824 0.4954 1.0
+ Na Na4 1 0.4949 0.9932 0.0034 1.0
+ Th Th5 1 0.9945 0.9870 0.7498 1.0
+ I I6 1 0.0286 0.6825 0.9857 1.0
+ I I7 1 0.1962 0.6926 0.5292 1.0
+ I I8 1 0.2055 0.1799 0.9688 1.0
+ I I9 1 0.2749 0.1731 0.5327 1.0
+ I I10 1 0.2877 0.6925 0.0359 1.0
+ I I11 1 0.2888 0.1932 0.2596 1.0
+ I I12 1 0.5084 0.9683 0.7520 1.0
+ I I13 1 0.7170 0.8314 0.4838 1.0
+ I I14 1 0.7165 0.8233 0.0283 1.0
+ I I15 1 0.7283 0.3216 0.9707 1.0
+ I I16 1 0.7865 0.3139 0.5381 1.0
+ I I17 1 0.8001 0.8205 0.7491 1.0
+

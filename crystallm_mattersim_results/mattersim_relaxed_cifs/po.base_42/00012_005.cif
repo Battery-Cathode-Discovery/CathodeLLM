@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Li(SmGe)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.99689626
+_cell_length_b   4.34919356
+_cell_length_c   10.71641287
+_cell_angle_alpha   89.99999855
+_cell_angle_beta   118.91891859
+_cell_angle_gamma   90.00000131
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li(SmGe)2
+_chemical_formula_sum   'Li4 Sm8 Ge8'
+_cell_volume   448.62933000
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.22273661  0.50000001  0.36623336  1.0
+  Li  Li1  1  0.72273660  -0.00000000  0.36623335  1.0
+  Li  Li2  1  0.77726340  0.49999999  0.63376665  1.0
+  Li  Li3  1  0.27726340  0.00000000  0.63376664  1.0
+  Sm  Sm4  1  0.00304894  0.00000000  0.32837164  1.0
+  Sm  Sm5  1  0.50304896  0.50000001  0.32837164  1.0
+  Sm  Sm6  1  0.99695106  -0.00000000  0.67162836  1.0
+  Sm  Sm7  1  0.49695106  0.50000000  0.67162837  1.0
+  Sm  Sm8  1  0.19184690  0.00000000  0.10505186  1.0
+  Sm  Sm9  1  0.69184688  0.50000000  0.10505186  1.0
+  Sm  Sm10  1  0.80815310  0.00000000  0.89494813  1.0
+  Sm  Sm11  1  0.30815310  0.50000000  0.89494814  1.0
+  Ge  Ge12  1  0.01736360  0.50000000  0.88750522  1.0
+  Ge  Ge13  1  0.51736361  -0.00000000  0.88750522  1.0
+  Ge  Ge14  1  0.98263639  0.49999999  0.11249478  1.0
+  Ge  Ge15  1  0.48263639  -0.00000000  0.11249479  1.0
+  Ge  Ge16  1  0.13540876  0.50000000  0.56887384  1.0
+  Ge  Ge17  1  0.63540876  0.00000000  0.56887384  1.0
+  Ge  Ge18  1  0.86459123  0.50000000  0.43112615  1.0
+  Ge  Ge19  1  0.36459124  -0.00000000  0.43112615  1.0

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.00440000
+_cell_length_b   12.00440000
+_cell_length_c   9.44960000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1179.30183233
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.52730000  0.47270000  0.13920000  1.0
+  Cs  Cs0  1  0.05460000  0.52730000  0.63920000  1.0
+  Cs  Cs0  1  0.94540000  0.47270000  0.13920000  1.0
+  Cs  Cs0  1  0.47270000  0.94540000  0.63920000  1.0
+  Cs  Cs0  1  0.52730000  0.05460000  0.13920000  1.0
+  Cs  Cs0  1  0.47270000  0.52730000  0.63920000  1.0
+  Cs  Cs1  1  0.87220000  0.74440000  0.45030000  1.0
+  Cs  Cs1  1  0.12780000  0.87220000  0.95030000  1.0
+  Cs  Cs1  1  0.87220000  0.12780000  0.45030000  1.0
+  Cs  Cs1  1  0.74440000  0.87220000  0.95030000  1.0
+  Cs  Cs1  1  0.12780000  0.25560000  0.95030000  1.0
+  Cs  Cs1  1  0.25560000  0.12780000  0.45030000  1.0
+  Al  Al2  1  0.66666667  0.33333333  0.75200000  1.0
+  Al  Al2  1  0.33333333  0.66666667  0.25200000  1.0
+  Te  Te3  1  0.78420000  0.56840000  0.83760000  1.0
+  Te  Te3  1  0.21580000  0.78420000  0.33760000  1.0
+  Te  Te3  1  0.78420000  0.21580000  0.83760000  1.0
+  Te  Te3  1  0.56840000  0.78420000  0.33760000  1.0
+  Te  Te3  1  0.21580000  0.43160000  0.33760000  1.0
+  Te  Te3  1  0.43160000  0.21580000  0.83760000  1.0
+  Te  Te4  1  0.66666667  0.33333333  0.47930000  1.0
+  Te  Te4  1  0.33333333  0.66666667  0.97930000  1.0
+  Br  Br5  1  0.00000000  0.00000000  0.68470000  1.0
+  Br  Br5  1  0.00000000  0.00000000  0.18470000  1.0

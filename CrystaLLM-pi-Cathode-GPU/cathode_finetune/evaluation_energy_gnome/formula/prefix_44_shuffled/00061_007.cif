@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_PrY4(ThS4)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.85520000
+_cell_length_b   8.64590000
+_cell_length_c   8.64360000
+_cell_angle_alpha   106.49730000
+_cell_angle_beta   96.81390000
+_cell_angle_gamma   90.00390000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrY4(ThS4)3
+_chemical_formula_sum   'Pr1 Y4 Th3 S12'
+_cell_volume   487.43465469
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.22840000  0.92450000  0.57350000  1.0
+  Y  Y1  1  0.22760000  0.42510000  0.42670000  1.0
+  Y  Y2  1  0.27290000  0.07540000  0.92320000  1.0
+  Y  Y3  1  0.72730000  0.92610000  0.07630000  1.0
+  Y  Y4  1  0.77290000  0.57430000  0.57600000  1.0
+  Th  Th5  1  0.27080000  0.57410000  0.07340000  1.0
+  Th  Th6  1  0.72950000  0.42490000  0.92660000  1.0
+  Th  Th7  1  0.77170000  0.07570000  0.42550000  1.0
+  S  S8  1  0.00050000  0.63640000  0.87510000  1.0
+  S  S9  1  0.00300000  0.36120000  0.12380000  1.0
+  S  S10  1  0.10470000  0.95440000  0.20960000  1.0
+  S  S11  1  0.11380000  0.37260000  0.70940000  1.0
+  S  S12  1  0.39440000  0.12920000  0.20740000  1.0
+  S  S13  1  0.40090000  0.63000000  0.40100000  1.0
+  S  S14  1  0.49840000  0.86260000  0.87290000  1.0
+  S  S15  1  0.50140000  0.13930000  0.62630000  1.0
+  S  S16  1  0.59880000  0.37160000  0.59960000  1.0
+  S  S17  1  0.60430000  0.87100000  0.30000000  1.0
+  S  S18  1  0.89450000  0.04520000  0.79190000  1.0
+  S  S19  1  0.99950000  0.63870000  0.37210000  1.0

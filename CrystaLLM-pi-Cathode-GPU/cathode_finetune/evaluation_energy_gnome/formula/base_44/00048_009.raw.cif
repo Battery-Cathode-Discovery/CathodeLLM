@@ -1,0 +1,45 @@
+
+data_Rb6Tb1Rh1F12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Tb 1.1000 1.7500 0.9815
+ Rh 2.2800 1.3500 0.7450
+ F 3.9800 0.5000 0.7050
+
+_symmetry_space_group_name_H-M P4/mbm
+_cell_length_a 11.1814
+_cell_length_b 11.1814
+_cell_length_c 3.4294
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 127
+_chemical_formula_structural Rb6TbRhF12
+_chemical_formula_sum 'Rb6 Tb1 Rh1 F12'
+_cell_volume 429.2644
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 4 0.1700 0.3300 0.5000 1
+ Rb Rb1 2 0.0000 0.0000 0.5000 1
+ Tb Tb2 2 0.0000 0.5000 0.0000 1
+ Rh Rh3 1 0.0000 0.0000 0.0000 1
+ F F4 8 0.0760 0.7101 0.0000 1
+ F F5 4 0.1317 0.6317 0.5000 1
+

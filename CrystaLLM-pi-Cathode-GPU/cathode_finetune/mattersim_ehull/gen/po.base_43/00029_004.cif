@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_CsCeNiSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.21810000
+_cell_length_b   15.85150000
+_cell_length_c   11.37640000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsCeNiSe3
+_chemical_formula_sum   'Cs4 Ce4 Ni4 Se12'
+_cell_volume   760.66264670
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.50000000  0.24160000  0.25000000  1.0
+  Cs  Cs0  1  0.50000000  0.75840000  0.75000000  1.0
+  Cs  Cs0  1  0.00000000  0.25840000  0.75000000  1.0
+  Cs  Cs0  1  0.00000000  0.74160000  0.25000000  1.0
+  Ce  Ce1  1  0.50000000  0.50000000  0.00000000  1.0
+  Ce  Ce1  1  0.50000000  0.50000000  0.50000000  1.0
+  Ce  Ce1  1  0.00000000  0.00000000  0.50000000  1.0
+  Ce  Ce1  1  0.00000000  0.00000000  0.00000000  1.0
+  Ni  Ni2  1  0.50000000  0.03130000  0.75000000  1.0
+  Ni  Ni2  1  0.50000000  0.96870000  0.25000000  1.0
+  Ni  Ni2  1  0.00000000  0.46870000  0.25000000  1.0
+  Ni  Ni2  1  0.00000000  0.53130000  0.75000000  1.0
+  Se  Se3  1  0.50000000  0.12050000  0.92140000  1.0
+  Se  Se3  1  0.50000000  0.87950000  0.42140000  1.0
+  Se  Se3  1  0.00000000  0.37950000  0.42140000  1.0
+  Se  Se3  1  0.00000000  0.62050000  0.92140000  1.0
+  Se  Se3  1  0.00000000  0.62050000  0.57860000  1.0
+  Se  Se3  1  0.00000000  0.37950000  0.07860000  1.0
+  Se  Se3  1  0.50000000  0.87950000  0.07860000  1.0
+  Se  Se3  1  0.50000000  0.12050000  0.57860000  1.0
+  Se  Se4  1  0.50000000  0.44910000  0.75000000  1.0
+  Se  Se4  1  0.50000000  0.55090000  0.25000000  1.0
+  Se  Se4  1  0.00000000  0.05090000  0.25000000  1.0
+  Se  Se4  1  0.00000000  0.94910000  0.75000000  1.0

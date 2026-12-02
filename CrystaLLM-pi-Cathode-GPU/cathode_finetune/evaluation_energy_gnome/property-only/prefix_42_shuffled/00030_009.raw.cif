@@ -1,0 +1,44 @@
+
+data_Rb6Sc12Bi18O54
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Sc 1.3600 1.6000 0.8850
+ Bi 2.0200 1.6000 1.0350
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M R-3c
+_cell_length_a 9.9152
+_cell_length_b 9.9152
+_cell_length_c 14.9441
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 167
+_chemical_formula_structural RbSc2Bi3O9
+_chemical_formula_sum 'Rb6 Sc12 Bi18 O54'
+_cell_volume 1276.3904
+_cell_formula_units_Z 6
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 6 0.0000 0.0000 0.2500 1.0
+ Sc Sc1 12 0.0000 0.0000 0.0953 1.0
+ Bi Bi2 18 0.0000 0.4648 0.7500 1.0
+ O O3 36 0.0213 0.8359 0.9171 1.0
+ O O4 18 0.0000 0.1865 0.2500 1.0
+

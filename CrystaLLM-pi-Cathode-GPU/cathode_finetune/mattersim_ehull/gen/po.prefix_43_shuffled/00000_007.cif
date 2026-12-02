@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Ca3Th(Al4Pt)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.01980000
+_cell_length_b   5.54900000
+_cell_length_c   8.01240000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   111.14470000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca3Th(Al4Pt)2
+_chemical_formula_sum   'Ca3 Th1 Al8 Pt2'
+_cell_volume   291.09262925
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.44500000  0.50000000  0.80130000  1.0
+  Ca  Ca1  1  0.51560000  0.50000000  0.40740000  1.0
+  Ca  Ca2  1  0.53270000  0.00000000  0.59700000  1.0
+  Th  Th3  1  0.98920000  0.00000000  0.59700000  1.0
+  Al  Al4  1  0.00010000  0.74710000  0.00150000  1.0
+  Al  Al4  1  0.00010000  0.25290000  0.00150000  1.0
+  Al  Al5  1  0.33780000  0.75290000  0.18570000  1.0
+  Al  Al5  1  0.33780000  0.24710000  0.18570000  1.0
+  Al  Al6  1  0.13820000  0.00000000  0.29620000  1.0
+  Al  Al7  1  0.63060000  0.00000000  0.99600000  1.0
+  Al  Al8  1  0.87330000  0.50000000  0.70300000  1.0
+  Al  Al9  1  0.91490000  0.50000000  0.30180000  1.0
+  Pt  Pt10  1  0.23220000  0.50000000  0.45300000  1.0
+  Pt  Pt11  1  0.77560000  0.00000000  0.28180000  1.0

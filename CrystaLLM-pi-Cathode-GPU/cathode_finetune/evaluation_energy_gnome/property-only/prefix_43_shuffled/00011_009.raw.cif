@@ -1,0 +1,55 @@
+
+data_Y1V6Sb4O20
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ V 1.6300 1.3500 0.7775
+ Sb 2.0500 1.4500 0.8300
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 6.7587
+_cell_length_b 7.9585
+_cell_length_c 8.2536
+_cell_angle_alpha 83.9397
+_cell_angle_beta 81.1931
+_cell_angle_gamma 70.0049
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural YV6(SbO5)4
+_chemical_formula_sum 'Y1 V6 Sb4 O20'
+_cell_volume 412.2174
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 1 0.0000 0.0000 0.0000 1.0
+ V V1 2 0.1034 0.3834 0.8156 1.0
+ V V2 2 0.1118 0.8646 0.6101 1.0
+ V V3 2 0.3888 0.6168 0.6824 1.0
+ Sb Sb4 2 0.3201 0.2037 0.3932 1.0
+ Sb Sb5 2 0.3224 0.7045 0.1103 1.0
+ O O6 2 0.0440 0.0812 0.6978 1.0
+ O O7 2 0.0458 0.2470 0.9971 1.0
+ O O8 2 0.0461 0.4199 0.3003 1.0
+ O O9 2 0.1645 0.6727 0.3849 1.0
+ O O10 2 0.1762 0.3306 0.5839 1.0
+ O O11 2 0.2222 0.8275 0.8569 1.0
+ O O12 2 0.2267 0.8243 0.2111 1.0
+ O O13 2 0.2693 0.1741 0.1566 1.0
+ O O14 2 0.4555 0.5711 0.1938 1.0
+ O O15 2 0.4561 0.9205 0.6042 1.0
+

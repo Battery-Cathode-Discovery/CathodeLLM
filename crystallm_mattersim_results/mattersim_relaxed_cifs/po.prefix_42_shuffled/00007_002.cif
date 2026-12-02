@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs4Li2ErInAs4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.75709350
+_cell_length_b   6.70990548
+_cell_length_c   18.15206358
+_cell_angle_alpha   90.00001424
+_cell_angle_beta   90.00002087
+_cell_angle_gamma   90.00000784
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4Li2ErInAs4
+_chemical_formula_sum   'Cs8 Li4 Er2 In2 As8'
+_cell_volume   823.00473675
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.75541092  0.23388980  0.67474509  1.0
+  Cs  Cs1  1  0.74458909  0.73388981  0.82525491  1.0
+  Cs  Cs2  1  0.75541092  0.76611019  0.32525490  1.0
+  Cs  Cs3  1  0.24458910  0.76611020  0.67474510  1.0
+  Cs  Cs4  1  0.24458909  0.23388981  0.32525490  1.0
+  Cs  Cs5  1  0.25541093  0.26611020  0.82525490  1.0
+  Cs  Cs6  1  0.74458907  0.26611021  0.17474510  1.0
+  Cs  Cs7  1  0.25541091  0.73388977  0.17474511  1.0
+  Li  Li8  1  -0.00000001  -0.00000000  0.50000000  1.0
+  Li  Li9  1  0.49999999  0.50000000  0.00000000  1.0
+  Li  Li10  1  0.00000000  0.50000000  0.00000000  1.0
+  Li  Li11  1  0.50000000  0.00000001  0.50000000  1.0
+  Er  Er12  1  0.00000003  0.00000001  -0.00000003  1.0
+  Er  Er13  1  0.50000001  0.49999999  0.50000000  1.0
+  In  In14  1  -0.00000003  0.50000000  0.50000000  1.0
+  In  In15  1  0.49999996  -0.00000003  0.00000000  1.0
+  As  As16  1  0.75211509  0.25753016  0.41705615  1.0
+  As  As17  1  0.74788489  0.75753014  0.08294386  1.0
+  As  As18  1  0.75211508  0.74246985  0.58294386  1.0
+  As  As19  1  0.24788490  0.74246985  0.41705614  1.0
+  As  As20  1  0.24788491  0.25753014  0.58294385  1.0
+  As  As21  1  0.25211511  0.24246985  0.08294385  1.0
+  As  As22  1  0.74788490  0.24246988  0.91705613  1.0
+  As  As23  1  0.25211511  0.75753015  0.91705615  1.0

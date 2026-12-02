@@ -1,0 +1,45 @@
+
+data_Sc20Al4Co4Ru4
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Sc 1.3600 1.6000 0.8850
+ Al 1.6100 1.2500 0.6750
+ Co 1.8800 1.3500 0.7683
+ Ru 2.2000 1.3000 0.6610
+
+_symmetry_space_group_name_H-M Cmcm
+_cell_length_a 8.4951
+_cell_length_b 6.8644
+_cell_length_c 10.2952
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 63
+_chemical_formula_structural Sc5AlCoRu
+_chemical_formula_sum 'Sc20 Al4 Co4 Ru4'
+_cell_volume 603.4487
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Sc Sc0 8 0.0000 0.2931 0.0179 1.0
+ Sc Sc1 8 0.2217 0.0113 0.2500 1.0
+ Sc Sc2 4 0.0000 0.3161 0.7500 1.0
+ Al Al3 4 0.0000 0.2906 0.2500 1.0
+ Co Co4 4 0.0000 0.0000 0.0000 1.0
+ Ru Ru5 4 0.0000 0.2620 0.7500 1.0
+

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Pr4Al4Ir3Pt
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.25719852
+_cell_length_b   4.22941161
+_cell_length_c   8.23465949
+_cell_angle_alpha   89.99999503
+_cell_angle_beta   89.94413538
+_cell_angle_gamma   90.00000188
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pr4Al4Ir3Pt
+_chemical_formula_sum   'Pr4 Al4 Ir3 Pt1'
+_cell_volume   252.75188067
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.02381078  0.00000000  0.68225566  1.0
+  Pr  Pr1  1  0.47694938  0.50000001  0.17702324  1.0
+  Pr  Pr2  1  0.52595857  0.00000000  0.82257675  1.0
+  Pr  Pr3  1  0.96925461  0.50000000  0.31970202  1.0
+  Al  Al4  1  0.12975202  0.00000000  0.05637824  1.0
+  Al  Al5  1  0.36978099  0.50000000  0.56326693  1.0
+  Al  Al6  1  0.63892313  -0.00000001  0.44253281  1.0
+  Al  Al7  1  0.86531082  0.50000000  0.94222043  1.0
+  Ir  Ir8  1  0.22264542  0.50000000  0.88557760  1.0
+  Ir  Ir9  1  0.77488849  0.00000000  0.11958532  1.0
+  Ir  Ir10  1  0.72382654  0.50000001  0.61714684  1.0
+  Pt  Pt11  1  0.27949924  0.00000000  0.38713416  1.0

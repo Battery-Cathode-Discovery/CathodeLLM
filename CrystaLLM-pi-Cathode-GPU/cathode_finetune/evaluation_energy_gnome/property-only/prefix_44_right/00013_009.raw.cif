@@ -1,0 +1,52 @@
+
+data_Ca2Mn2P4O16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Mn 1.5500 1.4000 0.8775
+ P 2.1900 1.0000 0.5500
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 5.0774
+_cell_length_b 7.4770
+_cell_length_c 7.7860
+_cell_angle_alpha 88.5997
+_cell_angle_beta 89.0202
+_cell_angle_gamma 75.2313
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural CaMn(PO4)2
+_chemical_formula_sum 'Ca2 Mn2 P4 O16'
+_cell_volume 286.5618
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 2 0.1710 0.2477 0.8567 1.0
+ Mn Mn1 1 0.0000 0.0000 0.5000 1.0
+ Mn Mn2 1 0.0000 0.5000 0.5000 1.0
+ P P3 2 0.1327 0.8031 0.8092 1.0
+ P P4 2 0.4300 0.6959 0.6875 1.0
+ O O5 2 0.0069 0.6896 0.9129 1.0
+ O O6 2 0.0222 0.0808 0.6919 1.0
+ O O7 2 0.0968 0.7351 0.6126 1.0
+ O O8 2 0.2646 0.0588 0.0355 1.0
+ O O9 2 0.2771 0.5941 0.3159 1.0
+ O O10 2 0.3057 0.3734 0.5867 1.0
+ O O11 2 0.3819 0.8415 0.8042 1.0
+ O O12 2 0.4045 0.3315 0.1931 1.0
+

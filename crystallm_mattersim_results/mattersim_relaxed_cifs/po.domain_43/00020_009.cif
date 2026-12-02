@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_NaLiAlSe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.98383888
+_cell_length_b   13.80001754
+_cell_length_c   10.73584777
+_cell_angle_alpha   90.00002061
+_cell_angle_beta   90.00000114
+_cell_angle_gamma   89.99990456
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLiAlSe3
+_chemical_formula_sum   'Na4 Li4 Al4 Se12'
+_cell_volume   590.22520071
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.49999994  0.25580346  0.74999999  1.0
+  Na  Na1  1  0.50000009  0.74419655  0.25000000  1.0
+  Na  Na2  1  -0.00000002  0.24419651  0.25000002  1.0
+  Na  Na3  1  0.00000008  0.75580353  0.75000003  1.0
+  Li  Li4  1  0.49999988  0.49999997  -0.00000002  1.0
+  Li  Li5  1  0.50000004  0.49999998  0.49999994  1.0
+  Li  Li6  1  0.00000010  0.00000006  0.50000000  1.0
+  Li  Li7  1  -0.00000010  -0.00000000  0.00000009  1.0
+  Al  Al8  1  0.50000004  0.02762713  0.25000009  1.0
+  Al  Al9  1  0.50000001  0.97237286  0.75000001  1.0
+  Al  Al10  1  0.00000009  0.47237280  0.74999990  1.0
+  Al  Al11  1  -0.00000016  0.52762713  0.25000002  1.0
+  Se  Se12  1  0.50000003  0.12819650  0.42802261  1.0
+  Se  Se13  1  0.49999971  0.87180357  0.92802267  1.0
+  Se  Se14  1  -0.00000027  0.37180365  0.92802255  1.0
+  Se  Se15  1  0.00000018  0.62819641  0.42802248  1.0
+  Se  Se16  1  0.00000018  0.62819646  0.07197751  1.0
+  Se  Se17  1  0.00000058  0.37180359  0.57197741  1.0
+  Se  Se18  1  0.50000003  0.87180364  0.57197747  1.0
+  Se  Se19  1  0.50000000  0.12819633  0.07197732  1.0
+  Se  Se20  1  0.49999985  0.42435446  0.25000000  1.0
+  Se  Se21  1  0.49999960  0.57564550  0.75000009  1.0
+  Se  Se22  1  0.00000012  0.07564563  0.74999988  1.0
+  Se  Se23  1  0.00000002  0.92435428  0.24999992  1.0

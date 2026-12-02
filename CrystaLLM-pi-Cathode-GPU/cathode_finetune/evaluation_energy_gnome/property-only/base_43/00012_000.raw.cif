@@ -1,0 +1,47 @@
+
+data_Dy12Y3Tm3Se24
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Dy 1.2200 1.7500 1.1310
+ Y 1.2200 1.8000 1.0400
+ Tm 1.2500 1.7500 1.0950
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M R3m
+_cell_length_a 8.3986
+_cell_length_b 8.3986
+_cell_length_c 20.5664
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 160
+_chemical_formula_structural Dy4YTmSe8
+_chemical_formula_sum 'Dy12 Y3 Tm3 Se24'
+_cell_volume 1250.7618
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Dy Dy0 9 0.1672 0.3344 0.8332 1
+ Dy Dy1 3 0.0000 0.0000 0.3756 1
+ Y Y2 3 0.0000 0.0000 0.6246 1
+ Tm Tm3 3 0.0000 0.0000 0.0001 1
+ Se Se4 9 0.0210 0.5105 0.7513 1
+ Se Se5 9 0.1784 0.3568 0.5820 1
+ Se Se6 3 0.0000 0.0000 0.2435 1
+ Se Se7 3 0.0000 0.0000 0.7573 1
+

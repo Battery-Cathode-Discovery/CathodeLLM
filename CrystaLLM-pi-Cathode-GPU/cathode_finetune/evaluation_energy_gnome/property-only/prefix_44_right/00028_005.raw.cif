@@ -1,0 +1,60 @@
+
+data_Y3Ho1B8O20
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Ho 1.2300 1.7500 1.0410
+ B 2.0400 0.8500 0.4100
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 6.6329
+_cell_length_b 6.6598
+_cell_length_c 9.4171
+_cell_angle_alpha 106.2051
+_cell_angle_beta 107.9611
+_cell_angle_gamma 108.8908
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural Y3Ho(B2O5)4
+_chemical_formula_sum 'Y3 Ho1 B8 O20'
+_cell_volume 338.9641
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 1 0.1796 0.0720 0.7460 1.0
+ Y Y1 1 0.2781 0.6876 0.4666 1.0
+ Y Y2 1 0.6808 0.4280 0.7460 1.0
+ Ho Ho3 1 0.7217 0.3120 0.5330 1.0
+ B B4 1 0.0682 0.2470 0.3523 1.0
+ B B5 1 0.2392 0.5347 0.0896 1.0
+ B B6 1 0.3815 0.1291 0.3722 1.0
+ B B7 1 0.4601 0.3247 0.1641 1.0
+ B B8 1 0.5390 0.6757 0.8357 1.0
+ B B9 1 0.6188 0.8722 0.6271 1.0
+ B B10 1 0.7607 0.4660 0.9107 1.0
+ B B11 1 0.9385 0.7516 0.6478 1.0
+ O O12 1 0.0215 0.2627 0.6023 1.0
+ O O13 1 0.0799 0.3257 0.2243 1.0
+ O O14 1 0.1216 0.3913 0.9386 1.0
+ O O15 1 0.2308 0.9846 0.3770 1.0
+ O O16 1 0.2806 0.7559 0.7262 1.0
+ O O17 1 0.3791 0.6114 0.2484 1.0
+ O O18 1 0.3915 0.2325 0.4996 1.0
+ O O19 1 0.4134 0.1007 0.2489 1.0
+ O O20 1 0.4979 0.2375 0.9965 1.0
+ O O21 1

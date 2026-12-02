@@ -1,0 +1,45 @@
+
+data_Y10C2S10
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ C 2.5500 0.7000 0.3000
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 12.2292
+_cell_length_b 5.4525
+_cell_length_c 7.6606
+_cell_angle_alpha 90.0000
+_cell_angle_beta 108.6032
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Y5CS5
+_chemical_formula_sum 'Y10 C2 S10'
+_cell_volume 484.6378
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 4 0.1489 0.0000 0.8355 1.0
+ Y Y1 4 0.1516 0.0000 0.3146 1.0
+ Y Y2 2 0.0000 0.5000 0.0000 1.0
+ C C3 2 0.0000 0.0000 0.0000 1.0
+ S S4 4 0.1688 0.5000 0.8344 1.0
+ S S5 4 0.1807 0.5000 0.3348 1.0
+ S S6 2 0.0000 0.0000 0.5000 1.0
+

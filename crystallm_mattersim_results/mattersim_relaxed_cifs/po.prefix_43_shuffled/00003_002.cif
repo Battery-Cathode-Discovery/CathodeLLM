@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Er2LuAlIr2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.09827102
+_cell_length_b   7.26054303
+_cell_length_c   8.52699851
+_cell_angle_alpha   89.99999654
+_cell_angle_beta   89.99999570
+_cell_angle_gamma   90.00000219
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er2LuAlIr2
+_chemical_formula_sum   'Er4 Lu2 Al2 Ir4'
+_cell_volume   253.72658020
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.50000001  0.73775932  1.00276314  1.0
+  Er  Er1  1  -0.00000000  0.26224067  0.50276315  1.0
+  Er  Er2  1  0.49999997  0.61536589  0.38735631  1.0
+  Er  Er3  1  0.00000003  0.38463411  -0.11264368  1.0
+  Lu  Lu4  1  0.50000001  0.19569856  0.16269584  1.0
+  Lu  Lu5  1  0.00000001  0.80430144  0.66269585  1.0
+  Al  Al6  1  0.50000000  0.10401113  0.76504239  1.0
+  Al  Al7  1  -0.00000002  0.89598889  0.26504240  1.0
+  Ir  Ir8  1  0.50000000  0.99200250  0.45490829  1.0
+  Ir  Ir9  1  0.00000001  0.00799750  0.95490829  1.0
+  Ir  Ir10  1  0.50000003  0.49893218  0.69463400  1.0
+  Ir  Ir11  1  -0.00000003  0.50106782  0.19463401  1.0

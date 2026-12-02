@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_DyY2AlBi
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.06970217
+_cell_length_b   14.32956606
+_cell_length_c   10.17843716
+_cell_angle_alpha   90.00059637
+_cell_angle_beta   81.30038852
+_cell_angle_gamma   90.00123133
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyY2AlBi
+_chemical_formula_sum   'Dy4 Y8 Al4 Bi4'
+_cell_volume   586.74744110
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.41854905  0.85937225  0.85112911  1.0
+  Dy  Dy1  1  0.41856158  0.64062597  0.35113054  1.0
+  Dy  Dy2  1  0.41856089  0.14062601  0.85113050  1.0
+  Dy  Dy3  1  0.41854958  0.35937225  0.35112915  1.0
+  Y  Y4  1  -0.07824385  0.81384711  0.15758360  1.0
+  Y  Y5  1  -0.07829127  0.68615118  0.65757855  1.0
+  Y  Y6  1  -0.07829119  0.18615124  0.15757875  1.0
+  Y  Y7  1  -0.07824404  0.31384711  0.65758359  1.0
+  Y  Y8  1  -0.01571945  0.00000046  0.63618665  1.0
+  Y  Y9  1  -0.01571893  0.50000044  0.13618673  1.0
+  Y  Y10  1  0.65401219  -0.00000174  0.33531725  1.0
+  Y  Y11  1  0.65401306  0.49999833  0.83531732  1.0
+  Al  Al12  1  0.30880648  0.00000635  0.10960291  1.0
+  Al  Al13  1  0.30880725  0.50000625  0.60960300  1.0
+  Al  Al14  1  0.87404597  -0.00000257  -0.04483019  1.0
+  Al  Al15  1  0.87404673  0.49999743  0.45516989  1.0
+  Bi  Bi16  1  0.49912689  0.83088567  0.52270258  1.0
+  Bi  Bi17  1  0.49915058  0.66911531  1.02269883  1.0
+  Bi  Bi18  1  0.49915097  0.16911527  0.52269876  1.0
+  Bi  Bi19  1  0.49912751  0.33088569  1.02270250  1.0

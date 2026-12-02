@@ -1,0 +1,46 @@
+
+data_Yb2Y2Er4Lu2Sb8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Yb 1.1000 1.7500 1.0840
+ Y 1.2200 1.8000 1.0400
+ Er 1.2400 1.7500 1.0300
+ Lu 1.2700 1.7500 1.0010
+ Sb 2.0500 1.4500 0.8300
+
+_symmetry_space_group_name_H-M Amm2
+_cell_length_a 6.3449
+_cell_length_b 6.2751
+_cell_length_c 16.0625
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 38
+_chemical_formula_structural YbYEr2LuSb4
+_chemical_formula_sum 'Yb2 Y2 Er4 Lu2 Sb8'
+_cell_volume 637.3761
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Yb Yb0 2 0.5000 0.0000 0.3336 1.0
+ Y Y1 2 0.0000 0.0000 0.1315 1.0
+ Er Er2 4 0.2487 0.0000 0.8685 1.0
+ Lu Lu3 2 0.0000 0.0000 0.6378 1.0
+ Sb Sb4 4 0.0000 0.2486 0.4989 1.0
+ Sb Sb5 4 0.5000 0.2483 0.0019 1.0
+

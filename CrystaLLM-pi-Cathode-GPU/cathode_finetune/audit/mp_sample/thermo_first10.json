@@ -1,0 +1,136 @@
+{
+  "data": [
+    {
+      "material_id": "mp-aaaaakcw",
+      "thermo_type": "GGA_GGA+U",
+      "formation_energy_per_atom": -2.338630507510417,
+      "energy_above_hull": 0.20021022276040945
+    },
+    {
+      "material_id": "mp-aaaaakcw",
+      "thermo_type": "GGA_GGA+U_R2SCAN",
+      "formation_energy_per_atom": -2.3357377832053565,
+      "energy_above_hull": 0.20037532110415945
+    },
+    {
+      "material_id": "mp-aaabtxsp",
+      "thermo_type": "GGA_GGA+U",
+      "formation_energy_per_atom": 0.7248468339999997,
+      "energy_above_hull": 3.374990588296299
+    },
+    {
+      "material_id": "mp-aaabtxsp",
+      "thermo_type": "GGA_GGA+U_R2SCAN",
+      "formation_energy_per_atom": 0.7251363031587298,
+      "energy_above_hull": 3.376325831938276
+    },
+    {
+      "material_id": "mp-aaaclezj",
+      "thermo_type": "GGA_GGA+U",
+      "formation_energy_per_atom": -2.897663484833333,
+      "energy_above_hull": 0.01836166175000198
+    },
+    {
+      "material_id": "mp-aaaclezj",
+      "thermo_type": "GGA_GGA+U_R2SCAN",
+      "formation_energy_per_atom": -2.897663484833333,
+      "energy_above_hull": 0.01836166175000198
+    },
+    {
+      "material_id": "mp-aaaclfgl",
+      "thermo_type": "GGA_GGA+U",
+      "formation_energy_per_atom": -2.8987763559333333,
+      "energy_above_hull": 0.07328382550000168
+    },
+    {
+      "material_id": "mp-aaaclfgl",
+      "thermo_type": "GGA_GGA+U_R2SCAN",
+      "formation_energy_per_atom": -2.894582200783333,
+      "energy_above_hull": 0.07328382550000168
+    },
+    {
+      "material_id": "mp-aaaclfqz",
+      "thermo_type": "GGA_GGA+U",
+      "formation_energy_per_atom": -3.032381125933333,
+      "energy_above_hull": 0.09493682295000294
+    },
+    {
+      "material_id": "mp-aaaclfqz",
+      "thermo_type": "GGA_GGA+U_R2SCAN",
+      "formation_energy_per_atom": -3.028186970783333,
+      "energy_above_hull": 0.09493682295000294
+    },
+    {
+      "material_id": "mp-aaaclfsl",
+      "thermo_type": "GGA_GGA+U",
+      "formation_energy_per_atom": -2.6448212009333334,
+      "energy_above_hull": 0.02224548200000065
+    },
+    {
+      "material_id": "mp-aaaclfsl",
+      "thermo_type": "GGA_GGA+U_R2SCAN",
+      "formation_energy_per_atom": -2.6406270457833334,
+      "energy_above_hull": 0.02224548200000065
+    },
+    {
+      "material_id": "mp-aaacljnb",
+      "thermo_type": "GGA_GGA+U",
+      "formation_energy_per_atom": -2.948360186626437,
+      "energy_above_hull": 0.061861961000004406
+    },
+    {
+      "material_id": "mp-aaacljnb",
+      "thermo_type": "GGA_GGA+U_R2SCAN",
+      "formation_energy_per_atom": -2.948360186626437,
+      "energy_above_hull": 0.061861960999994636
+    },
+    {
+      "material_id": "mp-aaaclkhk",
+      "thermo_type": "GGA_GGA+U",
+      "formation_energy_per_atom": -2.8762135644367812,
+      "energy_above_hull": 0.1046147467500047
+    },
+    {
+      "material_id": "mp-aaaclkhk",
+      "thermo_type": "GGA_GGA+U_R2SCAN",
+      "formation_energy_per_atom": -2.872374467402299,
+      "energy_above_hull": 0.1046147467500047
+    },
+    {
+      "material_id": "mp-aaacozyf",
+      "thermo_type": "GGA_GGA+U",
+      "formation_energy_per_atom": -2.851867220686276,
+      "energy_above_hull": 0.0
+    },
+    {
+      "material_id": "mp-aaacozyf",
+      "thermo_type": "GGA_GGA+U_R2SCAN",
+      "formation_energy_per_atom": -2.8516118067226897,
+      "energy_above_hull": 0.0
+    },
+    {
+      "material_id": "mp-aaaewffs",
+      "thermo_type": "GGA_GGA+U",
+      "formation_energy_per_atom": -2.5937135824999995,
+      "energy_above_hull": 0.18819007217592354
+    },
+    {
+      "material_id": "mp-aaaewffs",
+      "thermo_type": "GGA_GGA+U_R2SCAN",
+      "formation_energy_per_atom": -2.591197752083333,
+      "energy_above_hull": 0.1895127654629647
+    }
+  ],
+  "meta": {
+    "api_version": "0.88.3",
+    "time_stamp": "2026-11-19T05:07:46.395648+00:00",
+    "total_doc": 20,
+    "facet": null,
+    "max_limit": 1000,
+    "default_fields": [
+      "thermo_id",
+      "material_id",
+      "last_updated"
+    ]
+  }
+}

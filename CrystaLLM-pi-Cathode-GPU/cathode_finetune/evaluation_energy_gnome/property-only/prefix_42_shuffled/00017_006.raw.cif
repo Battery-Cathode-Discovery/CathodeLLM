@@ -1,0 +1,45 @@
+
+data_Cs36Rb18Th3Bi36
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Th 1.3000 1.8000 1.0800
+ Bi 2.0200 1.6000 1.0350
+
+_symmetry_space_group_name_H-M R-3
+_cell_length_a 15.2785
+_cell_length_b 15.2785
+_cell_length_c 20.1842
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 148
+_chemical_formula_structural Cs12Rb6ThBi12
+_chemical_formula_sum 'Cs36 Rb18 Th3 Bi36'
+_cell_volume 4076.0053
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 18 0.0360 0.4637 0.2390 1.0
+ Cs Cs1 18 0.0443 0.5904 0.9217 1.0
+ Rb Rb2 18 0.0671 0.8765 0.7714 1.0
+ Th Th3 3 0.0000 0.0000 0.0000 1.0
+ Bi Bi4 18 0.0524 0.8714 0.0634 1.0
+ Bi Bi5 18 0.0645 0.1877 0.3779 1.0
+

@@ -1,0 +1,57 @@
+
+data_Y6Al6Si2Cl4O16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Y 1.2200 1.8000 1.0400
+ Al 1.6100 1.2500 0.6750
+ Si 1.9000 1.1000 0.5400
+ Cl 3.1600 1.0000 0.7800
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 9.2669
+_cell_length_b 3.6940
+_cell_length_c 13.3748
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.4858
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural Y3Al3Si(ClO4)2
+_chemical_formula_sum 'Y6 Al6 Si2 Cl4 O16'
+_cell_volume 459.8299
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Y Y0 2 0.1396 0.7500 0.1052 1.0
+ Y Y1 2 0.1678 0.7500 0.3896 1.0
+ Y Y2 2 0.3541 0.7500 0.9040 1.0
+ Al Al3 2 0.0394 0.2500 0.7342 1.0
+ Al Al4 2 0.3301 0.2500 0.5821 1.0
+ Al Al5 2 0.4619 0.2500 0.2683 1.0
+ Si Si6 2 0.1564 0.2500 0.9700 1.0
+ Cl Cl7 2 0.1503 0.2500 0.5450 1.0
+ Cl Cl8 2 0.3490 0.2500 0.1030 1.0
+ O O9 2 0.0074 0.2500 0.1902 1.0
+ O O10 2 0.0276 0.7500 0.6541 1.0
+ O O11 2 0.1914 0.2500 0.8455 1.0
+ O O12 2 0.2041 0.7500 0.9928 1.0
+ O O13 2 0.2862 0.2500 0.3385 1.0
+ O O14 2 0.3340 0.2500 0.6957 1.0
+ O O15 2 0.3966 0.7500 0.5455 1.0
+ O O16 2 0.4733 0.2500 0.8516 1.0
+

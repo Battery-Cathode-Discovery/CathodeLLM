@@ -1,0 +1,50 @@
+
+data_Cs16Na8Dy2Y6Sb16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Na 0.9300 1.8000 1.1600
+ Dy 1.2200 1.7500 1.1310
+ Y 1.2200 1.8000 1.0400
+ Sb 2.0500 1.4500 0.8300
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 14.8080
+_cell_length_b 13.7743
+_cell_length_c 10.2770
+_cell_angle_alpha 90.0000
+_cell_angle_beta 115.9774
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural Cs8Na4DyY3Sb8
+_chemical_formula_sum 'Cs16 Na8 Dy2 Y6 Sb16'
+_cell_volume 1871.4411
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 8 0.0829 0.3130 0.7660 1
+ Cs Cs1 8 0.2497 0.2576 0.2643 1
+ Na Na2 4 0.0000 0.2226 0.0000 1
+ Na Na3 4 0.1559 0.0000 0.5083 1
+ Dy Dy4 2 0.0000 0.0000 0.0000 1
+ Y Y5 4 0.2009 0.5000 0.1084 1
+ Y Y6 2 0.0000 0.5000 0.5000 1
+ Sb Sb7 8 0.1296 0.1656 0.4124 1
+ Sb Sb8 4 0.0847 0.0000 0.7886 1
+ Sb Sb9 4 0.1523 0.5000 0.4092 1
+

@@ -1,0 +1,57 @@
+
+data_Rb6Hf12Te20
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Rb 0.8200 2.3500 1.6600
+ Hf 1.3000 1.5500 0.8500
+ Te 2.1000 1.4000 1.2933
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 10.2950
+_cell_length_b 10.3003
+_cell_length_c 15.0219
+_cell_angle_alpha 89.8559
+_cell_angle_beta 89.8671
+_cell_angle_gamma 89.8680
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Rb3(Hf3Te5)2
+_chemical_formula_sum 'Rb6 Hf12 Te20'
+_cell_volume 1593.1057
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Rb Rb0 2 0.1245 0.8756 0.6243 1.0
+ Rb Rb1 2 0.3750 0.6257 0.8752 1.0
+ Rb Rb2 2 0.3760 0.1243 0.8755 1.0
+ Hf Hf3 2 0.0378 0.6510 0.9997 1.0
+ Hf Hf4 2 0.0553 0.1509 0.0002 1.0
+ Hf Hf5 2 0.0610 0.6498 0.2505 1.0
+ Hf Hf6 2 0.1060 0.3527 0.7500 1.0
+ Hf Hf7 2 0.1097 0.8507 0.1201 1.0
+ Hf Hf8 2 0.3898 0.3515 0.5000 1.0
+ Te Te9 2 0.0515 0.8519 0.8654 1.0
+ Te Te10 2 0.0554 0.1513 0.4040 1.0
+ Te Te11 2 0.0618 0.3472 0.9057 1.0
+ Te Te12 2 0.1338 0.4427 0.6028 1.0
+ Te Te13 2 0.1361 0.4427 0.3442 1.0
+ Te Te14 2 0.3366 0.0578 0.6027 1.0
+ Te Te15 2 0.3373 0.0568 0.1088 1.0
+ Te Te16 2 0.3375 0.5621 0.1078 1.0
+ Te Te17 2 0.3380 0.9434 0.3561 1.0
+ Te Te18 2 0.4451 0.3514 0.6443 1.0
+

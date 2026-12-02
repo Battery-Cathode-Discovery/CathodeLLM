@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_RbLaCr2O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.89805536
+_cell_length_b   5.89802780
+_cell_length_c   8.23518458
+_cell_angle_alpha   90.00020296
+_cell_angle_beta   89.99989546
+_cell_angle_gamma   120.00046131
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbLaCr2O8
+_chemical_formula_sum   'Rb1 La1 Cr2 O8'
+_cell_volume   248.09477099
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  -0.00000002  0.00000355  0.50000000  1.0
+  La  La1  1  0.00000003  0.00001064  -0.00000000  1.0
+  Cr  Cr2  1  0.33333333  0.66668634  0.74275793  1.0
+  Cr  Cr3  1  0.66666665  0.33333538  0.25724210  1.0
+  O  O4  1  0.17829530  0.82175900  0.81084869  1.0
+  O  O5  1  0.17826536  0.35658507  0.81086147  1.0
+  O  O6  1  0.35656067  0.17832167  0.18914493  1.0
+  O  O7  1  0.82166463  0.17822817  0.18914480  1.0
+  O  O8  1  0.64343932  0.82172015  0.81085507  1.0
+  O  O9  1  0.82177472  0.64344223  0.18914504  1.0
+  O  O10  1  0.33333335  0.66667001  0.54569335  1.0
+  O  O11  1  0.66666666  0.33333779  0.45430663  1.0

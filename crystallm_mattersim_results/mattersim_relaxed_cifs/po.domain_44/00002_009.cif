@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_KRbNi(PPt)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.98537236
+_cell_length_b   3.98522179
+_cell_length_c   11.81787557
+_cell_angle_alpha   90.00000346
+_cell_angle_beta   89.89815517
+_cell_angle_gamma   90.00000538
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KRbNi(PPt)2
+_chemical_formula_sum   'K1 Rb1 Ni1 P2 Pt2'
+_cell_volume   187.69820867
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.24681230  0.00000001  0.28315618  1.0
+  Rb  Rb1  1  0.75461932  0.50000000  0.70589664  1.0
+  Ni  Ni2  1  0.75160152  -0.00000001  0.00235561  1.0
+  P  P3  1  0.25180689  0.00000000  0.89889313  1.0
+  P  P4  1  0.75019708  0.50000001  0.10703681  1.0
+  Pt  Pt5  1  0.25096046  0.49999998  0.00306055  1.0
+  Pt  Pt6  1  0.75030244  0.00000000  0.49360108  1.0

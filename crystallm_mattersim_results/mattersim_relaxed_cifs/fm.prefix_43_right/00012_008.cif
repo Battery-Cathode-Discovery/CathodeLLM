@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.08343677
+_cell_length_b   12.08343864
+_cell_length_c   9.30396904
+_cell_angle_alpha   90.00019709
+_cell_angle_beta   89.99980424
+_cell_angle_gamma   120.00018815
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1176.46518638
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53095309  0.46901880  0.31573646  1.0
+  Cs  Cs1  1  0.06192954  0.53095069  0.81573443  1.0
+  Cs  Cs2  1  0.93806445  0.46901922  0.31573423  1.0
+  Cs  Cs3  1  0.46904527  0.93806207  0.81573526  1.0
+  Cs  Cs4  1  0.53094875  0.06192597  0.31573557  1.0
+  Cs  Cs5  1  0.46902284  0.53095116  0.81573664  1.0
+  Cs  Cs6  1  0.86673269  0.73346473  0.00752029  1.0
+  Cs  Cs7  1  0.13325801  0.86672645  0.50752594  1.0
+  Cs  Cs8  1  0.86673183  0.13325579  0.00752702  1.0
+  Cs  Cs9  1  0.73346859  0.86672876  0.50751534  1.0
+  Cs  Cs10  1  0.13325963  0.26652020  0.50752200  1.0
+  Cs  Cs11  1  0.26652385  0.13325433  0.00751627  1.0
+  Al  Al12  1  0.66666370  0.33332728  0.71252841  1.0
+  Al  Al13  1  0.33333035  0.66666069  0.21252837  1.0
+  Te  Te14  1  0.78866583  0.57733202  0.61503529  1.0
+  Te  Te15  1  0.21132847  0.78866208  0.11503329  1.0
+  Te  Te16  1  0.78866246  0.21132161  0.61503922  1.0
+  Te  Te17  1  0.57733817  0.78866136  0.11504302  1.0
+  Te  Te18  1  0.21132705  0.42265346  0.11504712  1.0
+  Te  Te19  1  0.42265518  0.21132288  0.61504920  1.0
+  Te  Te20  1  0.66666655  0.33332853  0.00697194  1.0
+  Te  Te21  1  0.33332869  0.66666193  0.50697191  1.0
+  Br  Br22  1  -0.00000632  -0.00000502  0.76820638  1.0
+  Br  Br23  1  0.00000134  -0.00000499  0.26820640  1.0

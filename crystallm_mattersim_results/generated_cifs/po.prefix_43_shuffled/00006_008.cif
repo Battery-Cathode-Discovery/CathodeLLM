@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_RbPrDyBI6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   14.18020000
+_cell_length_b   8.11690000
+_cell_length_c   9.22360000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   121.93260000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbPrDyBI6
+_chemical_formula_sum   'Rb2 Pr2 Dy2 B2 I12'
+_cell_volume   900.97411426
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.50000000  0.00330000  0.00000000  1.0
+  Rb  Rb0  1  0.00000000  0.50330000  0.00000000  1.0
+  Pr  Pr1  1  0.50000000  0.49270000  0.50000000  1.0
+  Pr  Pr1  1  0.00000000  0.99270000  0.50000000  1.0
+  Dy  Dy2  1  0.50000000  0.98710000  0.50000000  1.0
+  Dy  Dy2  1  0.00000000  0.48710000  0.50000000  1.0
+  B  B3  1  0.50000000  0.23370000  0.50000000  1.0
+  B  B3  1  0.00000000  0.73370000  0.50000000  1.0
+  I  I4  1  0.45520000  0.23920000  0.22880000  1.0
+  I  I4  1  0.95520000  0.73920000  0.22880000  1.0
+  I  I4  1  0.54480000  0.23920000  0.77120000  1.0
+  I  I4  1  0.04480000  0.73920000  0.77120000  1.0
+  I  I5  1  0.26810000  0.99510000  0.37550000  1.0
+  I  I5  1  0.76810000  0.49510000  0.37550000  1.0
+  I  I5  1  0.73190000  0.99510000  0.62450000  1.0
+  I  I5  1  0.23190000  0.49510000  0.62450000  1.0
+  I  I6  1  0.25520000  0.76860000  0.19940000  1.0
+  I  I6  1  0.75520000  0.26860000  0.19940000  1.0
+  I  I6  1  0.74480000  0.76860000  0.80060000  1.0
+  I  I6  1  0.24480000  0.26860000  0.80060000  1.0

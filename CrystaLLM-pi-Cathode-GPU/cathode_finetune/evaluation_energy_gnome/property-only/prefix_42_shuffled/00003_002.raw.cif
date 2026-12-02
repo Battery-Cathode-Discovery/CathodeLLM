@@ -1,0 +1,52 @@
+
+data_Zr4Al1Fe1Pt7
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Zr 1.3300 1.5500 0.8600
+ Al 1.6100 1.2500 0.6750
+ Fe 1.8300 1.4000 0.8525
+ Pt 2.2800 1.3500 0.8050
+
+_symmetry_space_group_name_H-M P1
+_cell_length_a 5.4180
+_cell_length_b 5.4233
+_cell_length_c 7.8088
+_cell_angle_alpha 89.3101
+_cell_angle_beta 89.4730
+_cell_angle_gamma 89.9597
+_symmetry_Int_Tables_number 1
+_chemical_formula_structural Zr4AlFePt7
+_chemical_formula_sum 'Zr4 Al1 Fe1 Pt7'
+_cell_volume 230.6777
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Zr Zr0 1 0.0089 0.5074 0.1710 1.0
+ Zr Zr1 1 0.4920 0.9907 0.6772 1.0
+ Zr Zr2 1 0.5043 0.0047 0.3147 1.0
+ Zr Zr3 1 0.9863 0.4961 0.8286 1.0
+ Al Al4 1 0.7438 0.2430 0.0008 1.0
+ Fe Fe5 1 0.7498 0.7473 0.5007 1.0
+ Pt Pt6 1 0.2453 0.2434 0.4989 1.0
+ Pt Pt7 1 0.2491 0.7440 0.4961 1.0
+ Pt Pt8 1 0.2506 0.7424 0.9975 1.0
+ Pt Pt9 1 0.2528 0.2462 0.9937 1.0
+ Pt Pt10 1 0.7480 0.2563 0.5022 1.0
+ Pt Pt11 1 0.7492 0.7450 0.0012 1.0
+ Pt Pt12 1 0.7509 0.2532 0.2469 1.0
+

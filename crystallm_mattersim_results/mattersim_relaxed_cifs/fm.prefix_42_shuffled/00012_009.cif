@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Cs6AlTe4Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.07325677
+_cell_length_b   12.07328323
+_cell_length_c   9.30819469
+_cell_angle_alpha   89.99999978
+_cell_angle_beta   89.99996977
+_cell_angle_gamma   120.00025636
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs6AlTe4Br
+_chemical_formula_sum   'Cs12 Al2 Te8 Br2'
+_cell_volume   1175.01874294
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.53031950  0.46964675  0.31667192  1.0
+  Cs  Cs1  1  0.06066789  0.53031715  0.81667036  1.0
+  Cs  Cs2  1  0.93932658  0.46964759  0.31666990  1.0
+  Cs  Cs3  1  0.46967900  0.93932420  0.81667069  1.0
+  Cs  Cs4  1  0.53031561  0.06066485  0.31667161  1.0
+  Cs  Cs5  1  0.46965060  0.53031789  0.81667241  1.0
+  Cs  Cs6  1  0.86659733  0.73319386  0.01386926  1.0
+  Cs  Cs7  1  0.13339257  0.86659048  0.51387679  1.0
+  Cs  Cs8  1  0.86659734  0.13339274  0.01388101  1.0
+  Cs  Cs9  1  0.73319642  0.86659307  0.51386592  1.0
+  Cs  Cs10  1  0.13339607  0.26679283  0.51387760  1.0
+  Cs  Cs11  1  0.26679697  0.13339003  0.01387007  1.0
+  Al  Al12  1  0.66666388  0.33332819  0.71213187  1.0
+  Al  Al13  1  0.33333096  0.66666150  0.21213186  1.0
+  Te  Te14  1  0.78905066  0.57810332  0.61584644  1.0
+  Te  Te15  1  0.21094252  0.78904711  0.11584382  1.0
+  Te  Te16  1  0.78904774  0.21093607  0.61585127  1.0
+  Te  Te17  1  0.57810914  0.78904645  0.11585657  1.0
+  Te  Te18  1  0.21094210  0.42188237  0.11586131  1.0
+  Te  Te19  1  0.42188374  0.21093679  0.61586399  1.0
+  Te  Te20  1  0.66666636  0.33332831  0.00683352  1.0
+  Te  Te21  1  0.33332858  0.66666161  0.50683352  1.0
+  Br  Br22  1  -0.00000359  -0.00000155  0.77443915  1.0
+  Br  Br23  1  0.00000204  -0.00000161  0.27443913  1.0

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_KNaSbS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.30962103
+_cell_length_b   8.69006189
+_cell_length_c   8.83065318
+_cell_angle_alpha   89.99995625
+_cell_angle_beta   99.22352137
+_cell_angle_gamma   89.99997294
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KNaSbS3
+_chemical_formula_sum   'K4 Na4 Sb4 S12'
+_cell_volume   705.17335360
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.40613224  0.95008950  0.77477501  1.0
+  K  K1  1  0.59386758  0.04991067  0.22522499  1.0
+  K  K2  1  0.59386770  0.45008950  0.72522494  1.0
+  K  K3  1  0.40613231  0.54991059  0.27477495  1.0
+  Na  Na4  1  0.07192868  0.32272042  0.48623228  1.0
+  Na  Na5  1  0.92807133  0.67727955  0.51376740  1.0
+  Na  Na6  1  0.92807143  0.82272037  1.01376774  1.0
+  Na  Na7  1  0.07192863  0.17727968  -0.01376738  1.0
+  Sb  Sb8  1  0.20003892  0.95471489  0.34718317  1.0
+  Sb  Sb9  1  0.79996120  0.04528503  0.65281703  1.0
+  Sb  Sb10  1  0.79996115  0.45471485  0.15281679  1.0
+  Sb  Sb11  1  0.20003874  0.54528496  0.84718300  1.0
+  S  S12  1  0.03557231  0.93394683  0.73700243  1.0
+  S  S13  1  0.96442767  0.06605293  0.26299785  1.0
+  S  S14  1  0.96442769  0.43394683  0.76299760  1.0
+  S  S15  1  0.03557230  0.56605289  0.23700207  1.0
+  S  S16  1  0.27593136  0.89543929  0.10694978  1.0
+  S  S17  1  0.72406862  0.10456075  0.89305035  1.0
+  S  S18  1  0.72406864  0.39543936  0.39305032  1.0
+  S  S19  1  0.27593138  0.60456099  0.60694967  1.0
+  S  S20  1  0.34728856  0.33401304  0.95507258  1.0
+  S  S21  1  0.65271151  0.66598703  0.04492737  1.0
+  S  S22  1  0.65271151  0.83401302  0.54492749  1.0
+  S  S23  1  0.34728859  0.16598701  0.45507258  1.0

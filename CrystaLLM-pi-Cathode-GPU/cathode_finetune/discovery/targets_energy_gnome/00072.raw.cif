@@ -1,0 +1,45 @@
+
+data_Cs16Li8Y8Bi16
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Li 0.9800 1.4500 0.9000
+ Y 1.2200 1.8000 1.0400
+ Bi 2.0200 1.6000 1.0350
+
+_symmetry_space_group_name_H-M Cmce
+_cell_length_a 14.6858
+_cell_length_b 17.9634
+_cell_length_c 7.5757
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 64
+_chemical_formula_structural Cs2LiYBi2
+_chemical_formula_sum 'Cs16 Li8 Y8 Bi16'
+_cell_volume 1998.5832
+_cell_formula_units_Z 8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 8 0.0000 0.1754 0.7116 1.0
+ Cs Cs1 8 0.2500 0.1790 0.2500 1.0
+ Li Li2 8 0.1206 0.0000 0.5000 1.0
+ Y Y3 8 0.1331 0.0000 0.0000 1.0
+ Bi Bi4 8 0.0000 0.0873 0.2201 1.0
+ Bi Bi5 8 0.2500 0.0901 0.7500 1.0
+

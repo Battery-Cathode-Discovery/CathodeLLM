@@ -1,0 +1,46 @@
+
+data_Cs16Li8Sm4I32
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Li 0.9800 1.4500 0.9000
+ Sm 1.1700 1.8500 1.2290
+ I 2.6600 1.4000 1.2733
+
+_symmetry_space_group_name_H-M Ibam
+_cell_length_a 11.3517
+_cell_length_b 20.3086
+_cell_length_c 12.8353
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 72
+_chemical_formula_structural Cs4Li2SmI8
+_chemical_formula_sum 'Cs16 Li8 Sm4 I32'
+_cell_volume 2955.1546
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 8 0.0000 0.2646 0.2500 1.0
+ Cs Cs1 8 0.1407 0.0784 0.5000 1.0
+ Li Li2 8 0.2130 0.1283 0.0000 1.0
+ Sm Sm3 4 0.0000 0.5000 0.2500 1.0
+ I I4 16 0.1903 0.4128 0.3273 1.0
+ I I5 8 0.0097 0.2210 0.0000 1.0
+ I I6 8 0.2416 0.7361 0.0000 1.0
+

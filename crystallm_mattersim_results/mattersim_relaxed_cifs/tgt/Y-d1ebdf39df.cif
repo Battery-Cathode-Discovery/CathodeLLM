@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_La2TbY3Ta2O14
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.54638512
+_cell_length_b   7.65068829
+_cell_length_c   6.55266249
+_cell_angle_alpha   90.00000328
+_cell_angle_beta   108.87657974
+_cell_angle_gamma   89.99999294
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2TbY3Ta2O14
+_chemical_formula_sum   'La2 Tb1 Y3 Ta2 O14'
+_cell_volume   310.53525952
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.49988729  0.25020614  0.49985817  1.0
+  La  La1  1  0.49988759  0.74979380  0.49985848  1.0
+  Tb  Tb2  1  0.53359378  0.00000004  0.00044107  1.0
+  Y  Y3  1  0.00051960  0.49999997  0.53260558  1.0
+  Y  Y4  1  0.46728028  0.50000002  0.99946660  1.0
+  Y  Y5  1  0.99952757  -0.00000004  0.46757816  1.0
+  Ta  Ta6  1  1.00012793  0.25008448  1.00003575  1.0
+  Ta  Ta7  1  1.00012983  0.74991420  1.00003629  1.0
+  O  O8  1  0.06541666  0.28184618  0.31739178  1.0
+  O  O9  1  0.06541560  0.71815381  0.31739165  1.0
+  O  O10  1  0.31773617  0.21828154  0.06566566  1.0
+  O  O11  1  0.31773614  0.78171918  0.06566533  1.0
+  O  O12  1  0.68244331  0.28206374  0.93445153  1.0
+  O  O13  1  0.68244328  0.71793696  0.93445120  1.0
+  O  O14  1  0.93461106  0.21830888  0.68267973  1.0
+  O  O15  1  0.93461000  0.78169111  0.68267961  1.0
+  O  O16  1  0.06110359  0.49999998  0.93904748  1.0
+  O  O17  1  0.35544497  0.50000000  0.64463450  1.0
+  O  O18  1  0.36147861  -0.00000000  0.63640759  1.0
+  O  O19  1  0.63770970  0.50000000  0.36213880  1.0
+  O  O20  1  0.64449314  0.00000001  0.35660163  1.0
+  O  O21  1  0.93840388  -0.00000000  0.06091140  1.0

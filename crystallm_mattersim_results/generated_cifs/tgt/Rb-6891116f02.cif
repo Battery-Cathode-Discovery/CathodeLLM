@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Cs12RbZr2(In3As5)2
+_symmetry_space_group_name_H-M   P-1
+_cell_length_a   10.06712434
+_cell_length_b   10.09786810
+_cell_length_c   14.18568433
+_cell_angle_alpha   81.46032194
+_cell_angle_beta   78.53574299
+_cell_angle_gamma   62.84685213
+_symmetry_Int_Tables_number   2
+_chemical_formula_structural   Cs12RbZr2(In3As5)2
+_chemical_formula_sum   'Cs12 Rb1 Zr2 In6 As10'
+_cell_volume   1254.77233374
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  2  0.09388200  0.78881500  0.42895700  1.0
+  Cs  Cs1  2  0.10749600  0.14586200  0.83856700  1.0
+  Cs  Cs2  2  0.14649200  0.41327700  0.11563900  1.0
+  Cs  Cs3  2  0.24904600  0.31885800  0.40529700  1.0
+  Cs  Cs4  2  0.32097800  0.92938900  0.09023800  1.0
+  Cs  Cs5  2  0.49566100  0.86510500  0.35410100  1.0
+  Rb  Rb6  1  0.50000000  0.50000000  0.00000000  1.0
+  Zr  Zr7  2  0.37736800  0.73724900  0.77450400  1.0
+  In  In8  2  0.03726900  0.80498800  0.70778900  1.0
+  In  In9  2  0.27743400  0.44522300  0.82760300  1.0
+  In  In10  2  0.40316000  0.55566400  0.59033100  1.0
+  As  As11  2  0.13132200  0.74237600  0.89217300  1.0
+  As  As12  2  0.15017500  0.50104600  0.64852600  1.0
+  As  As13  2  0.28695300  0.86362300  0.60527400  1.0
+  As  As14  2  0.43741300  0.55123000  0.25409000  1.0
+  As  As15  2  0.49954900  0.86509500  0.84266000  1.0

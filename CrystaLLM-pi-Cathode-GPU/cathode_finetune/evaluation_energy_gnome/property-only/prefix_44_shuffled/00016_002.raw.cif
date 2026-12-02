@@ -1,0 +1,49 @@
+
+data_Cs2Na2Mn4Se8
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Na 0.9300 1.8000 1.1600
+ Mn 1.5500 1.4000 0.8775
+ Se 2.5500 1.1500 1.0133
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 6.8469
+_cell_length_b 7.0521
+_cell_length_c 10.9134
+_cell_angle_alpha 73.4885
+_cell_angle_beta 76.6962
+_cell_angle_gamma 89.3736
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural CsNa(MnSe2)2
+_chemical_formula_sum 'Cs2 Na2 Mn4 Se8'
+_cell_volume 488.3413
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.4377 0.5275 0.7430 1.0
+ Na Na1 2 0.2485 0.9672 0.9976 1.0
+ Mn Mn2 1 0.0000 0.0000 0.5000 1.0
+ Mn Mn3 1 0.0000 0.5000 0.0000 1.0
+ Mn Mn4 1 0.5000 0.0000 0.5000 1.0
+ Mn Mn5 1 0.5000 0.5000 0.0000 1.0
+ Se Se6 2 0.0208 0.6538 0.1713 1.0
+ Se Se7 2 0.1176 0.1359 0.6552 1.0
+ Se Se8 2 0.3604 0.3713 0.1077 1.0
+ Se Se9 2 0.4680 0.9067 0.6700 1.0
+

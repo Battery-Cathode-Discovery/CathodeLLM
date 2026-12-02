@@ -1,0 +1,46 @@
+
+data_Cs2K2Rb4Co4O12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ K 0.8200 2.2000 1.5200
+ Rb 0.8200 2.3500 1.6600
+ Co 1.8800 1.3500 0.7683
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M C2/m
+_cell_length_a 11.1680
+_cell_length_b 6.3195
+_cell_length_c 7.6436
+_cell_angle_alpha 90.0000
+_cell_angle_beta 119.5054
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 12
+_chemical_formula_structural CsKRb2(CoO3)2
+_chemical_formula_sum 'Cs2 K2 Rb4 Co4 O12'
+_cell_volume 469.5628
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.0000 0.0000 0.0000 1.0
+ Rb Rb1 4 0.1854 0.5000 0.3112 1.0
+ K K2 2 0.0000 0.0000 0.5000 1.0
+ Co Co3 4 0.1772 0.5000 0.7833 1.0
+ O O4 8 0.1102 0.2809 0.8057 1.0
+ O O5 4 0.2247 0.0000 0.3685 1.0
+

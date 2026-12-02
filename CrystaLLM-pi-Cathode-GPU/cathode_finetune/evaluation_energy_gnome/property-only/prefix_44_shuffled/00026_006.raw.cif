@@ -1,0 +1,49 @@
+
+data_Ca6Pr3Y12Mn12O42
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Ca 1.0000 1.8000 1.1400
+ Pr 1.1300 1.8500 1.0600
+ Y 1.2200 1.8000 1.0400
+ Mn 1.5500 1.4000 0.8775
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M R-3m
+_cell_length_a 7.3677
+_cell_length_b 7.3677
+_cell_length_c 17.8874
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 120.0000
+_symmetry_Int_Tables_number 166
+_chemical_formula_structural Ca2PrY4Mn4O14
+_chemical_formula_sum 'Ca6 Pr3 Y12 Mn12 O42'
+_cell_volume 839.9655
+_cell_formula_units_Z 3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Ca Ca0 9 0.0000 0.5000 0.5000 1.0
+ Pr Pr1 3 0.0000 0.0000 0.0000 1.0
+ Y Y2 9 0.0000 0.5000 0.0000 1.0
+ Y Y3 3 0.0000 0.0000 0.5000 1.0
+ Mn Mn4 9 0.0000 0.5000 0.5000 1.0
+ Mn Mn5 3 0.0000 0.0000 0.0000 1.0
+ O O6 18 0.0540 0.5270 0.8588 1.0
+ O O7 18 0.0546 0.5273 0.6107 1.0
+ O O8 6 0.0000 0.0000 0.3783 1.0
+

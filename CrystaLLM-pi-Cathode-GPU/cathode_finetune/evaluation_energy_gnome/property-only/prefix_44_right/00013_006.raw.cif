@@ -1,0 +1,60 @@
+
+data_Sr4Ca12Fe4Mo12O68
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Sr 0.9500 2.0000 1.3200
+ Ca 1.0000 1.8000 1.1400
+ Fe 1.8300 1.4000 0.8525
+ Mo 2.1600 1.4500 0.7750
+ O 3.4400 0.6000 1.2600
+
+_symmetry_space_group_name_H-M C2
+_cell_length_a 10.8420
+_cell_length_b 10.8401
+_cell_length_c 12.6763
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0571
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 5
+_chemical_formula_structural SrCa3FeMo3O17
+_chemical_formula_sum 'Sr4 Ca12 Fe4 Mo12 O68'
+_cell_volume 1497.3748
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Sr Sr0 4 0.1758 0.2534 0.7507 1.0
+ Ca Ca1 4 0.1634 0.7511 0.7502 1.0
+ Ca Ca2 4 0.1635 0.2497 0.2498 1.0
+ Ca Ca3 2 0.0000 0.5005 0.0000 1.0
+ Ca Ca4 2 0.0000 0.9988 0.5000 1.0
+ Fe Fe5 2 0.0000 0.5000 0.5000 1.0
+ Fe Fe6 2 0.0000 0.9999 0.0000 1.0
+ Mo Mo7 4 0.1244 0.9996 0.2498 1.0
+ Mo Mo8 4 0.2497 0.4999 0.5001 1.0
+ Mo Mo9 2 0.0000 0.2499 0.0000 1.0
+ Mo Mo10 2 0.0000 0.7498 0.5000 1.0
+ O O11 4 0.0011 0.8776 0.8635 1.0
+ O O12 4 0.0011 0.1227 0.3631 1.0
+ O O13 4 0.0017 0.8729 0.3627 1.0
+ O O14 4 0.0018 0.6275 0.3655 1.0
+ O O15 4 0.1379 0.2501 0.5016 1.0
+ O O16 4 0.1382 0.7499 0.5011 1.0
+ O O17 4 0.1382 0.4992 0.5017 1.0
+ O O18 4 0.1419 0.2495 0.0013 1.0
+ O O19 4 0.1426 0.9995 0.0012 1.0
+ O O20 4 

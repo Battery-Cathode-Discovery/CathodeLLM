@@ -1,0 +1,48 @@
+
+data_Cs4Dy2Ho10F40
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Dy 1.2200 1.7500 1.1310
+ Ho 1.2300 1.7500 1.0410
+ F 3.9800 0.5000 0.7050
+
+_symmetry_space_group_name_H-M I4mm
+_cell_length_a 8.3217
+_cell_length_b 8.3217
+_cell_length_c 11.9383
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 107
+_chemical_formula_structural Cs2DyHo5F20
+_chemical_formula_sum 'Cs4 Dy2 Ho10 F40'
+_cell_volume 825.8272
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0000 0.5000 0.2500 1.0
+ Dy Dy1 2 0.0000 0.0000 0.7597 1.0
+ Ho Ho2 8 0.2406 0.2406 0.0000 1.0
+ Ho Ho3 2 0.0000 0.0000 0.2405 1.0
+ F F4 8 0.0000 0.2207 0.1108 1.0
+ F F5 8 0.0000 0.2207 0.8914 1.0
+ F F6 8 0.0000 0.3295 0.5000 1.0
+ F F7 8 0.1647 0.8353 0.3352 1.0
+ F F8 8 0.1650 0.1650 0.6650 1.0
+

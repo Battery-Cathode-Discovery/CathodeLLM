@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LaNd3Ga2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.19070000
+_cell_length_b   9.78010000
+_cell_length_c   6.75720000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaNd3Ga2
+_chemical_formula_sum   'La2 Nd6 Ga4'
+_cell_volume   343.03307629
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.50000000  0.54920000  0.02900000  1.0
+  La  La0  1  0.50000000  0.45080000  0.52900000  1.0
+  Nd  Nd1  1  0.00000000  0.94380000  0.97390000  1.0
+  Nd  Nd1  1  0.00000000  0.05620000  0.47390000  1.0
+  Nd  Nd2  1  0.00000000  0.67450000  0.32590000  1.0
+  Nd  Nd2  1  0.00000000  0.32550000  0.82590000  1.0
+  Nd  Nd3  1  0.50000000  0.83020000  0.67250000  1.0
+  Nd  Nd3  1  0.50000000  0.16980000  0.17250000  1.0
+  Ga  Ga4  1  0.00000000  0.64870000  0.78770000  1.0
+  Ga  Ga4  1  0.00000000  0.35130000  0.28770000  1.0
+  Ga  Ga5  1  0.50000000  0.85310000  0.21010000  1.0
+  Ga  Ga5  1  0.50000000  0.14690000  0.71010000  1.0

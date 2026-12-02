@@ -1,0 +1,45 @@
+
+data_Cs4Cr4Ni4F24
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Cr 1.6600 1.4000 0.9400
+ Ni 1.9100 1.3500 0.7400
+ F 3.9800 0.5000 0.7050
+
+_symmetry_space_group_name_H-M Imma
+_cell_length_a 7.3201
+_cell_length_b 7.4330
+_cell_length_c 10.6453
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 74
+_chemical_formula_structural CsCrNiF6
+_chemical_formula_sum 'Cs4 Cr4 Ni4 F24'
+_cell_volume 579.5439
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0000 0.2500 0.6239 1.0
+ Cr Cr1 4 0.0000 0.0000 0.0000 1.0
+ Ni Ni2 4 0.2500 0.2500 0.2500 1.0
+ F F3 16 0.1853 0.0500 0.1214 1.0
+ F F4 4 0.0000 0.2500 0.3259 1.0
+ F F5 4 0.0000 0.2500 0.9380 1.0
+

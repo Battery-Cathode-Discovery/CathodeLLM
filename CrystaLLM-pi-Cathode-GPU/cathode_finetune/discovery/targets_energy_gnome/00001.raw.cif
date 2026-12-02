@@ -1,0 +1,45 @@
+
+data_K2Cr2Co2S6
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ K 0.8200 2.2000 1.5200
+ Cr 1.6600 1.4000 0.9400
+ Co 1.8800 1.3500 0.7683
+ S 2.5800 1.0000 0.8800
+
+_symmetry_space_group_name_H-M P2_1/m
+_cell_length_a 8.3431
+_cell_length_b 3.6289
+_cell_length_c 8.9428
+_cell_angle_alpha 90.0000
+_cell_angle_beta 115.3647
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 11
+_chemical_formula_structural KCrCoS3
+_chemical_formula_sum 'K2 Cr2 Co2 S6'
+_cell_volume 245.1434
+_cell_formula_units_Z 2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ K K0 2 0.2285 0.7500 0.2476 1.0
+ Cr Cr1 2 0.3190 0.2500 0.8409 1.0
+ Co Co2 2 0.0868 0.7500 0.5993 1.0
+ S S3 2 0.1264 0.7500 0.8558 1.0
+ S S4 2 0.2088 0.2500 0.5438 1.0
+ S S5 2 0.4721 0.2500 0.1391 1.0
+

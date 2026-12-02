@@ -1,0 +1,56 @@
+
+data_Cs12Rb1Zr2In6As10
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Rb 0.8200 2.3500 1.6600
+ Zr 1.3300 1.5500 0.8600
+ In 1.7800 1.5500 0.9400
+ As 2.1800 1.1500 0.6600
+
+_symmetry_space_group_name_H-M P-1
+_cell_length_a 9.5261
+_cell_length_b 9.8285
+_cell_length_c 14.8566
+_cell_angle_alpha 90.4328
+_cell_angle_beta 91.7012
+_cell_angle_gamma 90.4197
+_symmetry_Int_Tables_number 2
+_chemical_formula_structural Cs12RbZr2(In3As5)2
+_chemical_formula_sum 'Cs12 Rb1 Zr2 In6 As10'
+_cell_volume 1391.4617
+_cell_formula_units_Z 1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 2 0.1000 0.0967 0.3366 1.0
+ Cs Cs1 2 0.1170 0.4107 0.1557 1.0
+ Cs Cs2 2 0.1557 0.7467 0.4655 1.0
+ Cs Cs3 2 0.3459 0.2498 0.9654 1.0
+ Cs Cs4 2 0.3905 0.4101 0.6520 1.0
+ Cs Cs5 2 0.3961 0.0896 0.1516 1.0
+ Rb Rb6 1 0.0000 0.0000 0.0000 1.0
+ Zr Zr7 2 0.3448 0.7514 0.7522 1.0
+ In In8 2 0.0698 0.4225 0.8365 1.0
+ In In9 2 0.1587 0.7518 0.1613 1.0
+ In In10 2 0.3424 0.7489 0.9864 1.0
+ As As11 2 0.1683 0.5720 0.7237 1.0
+ As As12 2 0.1855 0.9172 0.7707 1.0
+ As As13 2 0.2047 0.5774 0.9169 1.0
+ As As14 2 0.3139 0.2483 0.4172 1.0
+ As As15 2 0.4215 0.9235 0.6356 1.0
+

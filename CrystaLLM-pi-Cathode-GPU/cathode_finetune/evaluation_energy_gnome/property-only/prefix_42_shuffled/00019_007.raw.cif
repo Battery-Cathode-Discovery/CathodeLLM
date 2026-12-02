@@ -1,0 +1,47 @@
+
+data_Cs20Al4Sb12
+loop_
+ _atom_type_symbol
+ _atom_type_electronegativity
+ _atom_type_radius
+ _atom_type_ionic_radius
+
+ Cs 0.7900 2.6000 1.8100
+ Al 1.6100 1.2500 0.6750
+ Sb 2.0500 1.4500 0.8300
+
+_symmetry_space_group_name_H-M Pnma
+_cell_length_a 16.0466
+_cell_length_b 6.2316
+_cell_length_c 17.8598
+_cell_angle_alpha 90.0000
+_cell_angle_beta 90.0000
+_cell_angle_gamma 90.0000
+_symmetry_Int_Tables_number 62
+_chemical_formula_structural Cs5AlSb3
+_chemical_formula_sum 'Cs20 Al4 Sb12'
+_cell_volume 1797.6276
+_cell_formula_units_Z 4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+ 1 'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+
+ Cs Cs0 4 0.0455 0.2500 0.1978 1.0
+ Cs Cs1 4 0.0532 0.7500 0.5919 1.0
+ Cs Cs2 4 0.1682 0.2500 0.9563 1.0
+ Cs Cs3 4 0.2216 0.2500 0.3452 1.0
+ Cs Cs4 4 0.2308 0.7500 0.1773 1.0
+ Al Al5 4 0.0818 0.7500 0.9779 1.0
+ Sb Sb6 4 0.0482 0.2500 0.6488 1.0
+ Sb Sb7 4 0.1101 0.7500 0.8357 1.0
+ Sb Sb8 4 0.2050 0.7500 0.4800 1.0
+

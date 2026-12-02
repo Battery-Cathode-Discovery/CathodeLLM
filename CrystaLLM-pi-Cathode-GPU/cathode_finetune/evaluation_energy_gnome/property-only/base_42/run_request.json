@@ -1,0 +1,10 @@
+{
+  "dataset_manifest_sha256": "2b7d5ac5d6b1ba857bcd0269cafea5d050f6f99ac12d1280fc0235a0845f6c5a",
+  "checkpoint": null,
+  "control": "right",
+  "prompt_mode": "property-only",
+  "split": "test",
+  "seed": 10042,
+  "samples": 10,
+  "max_targets": 32
+}
